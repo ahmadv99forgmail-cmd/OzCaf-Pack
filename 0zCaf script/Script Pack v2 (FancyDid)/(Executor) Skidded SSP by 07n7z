@@ -1,0 +1,306 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local main = Instance.new("Frame")
+local Frame = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local TextLabel_2 = Instance.new("TextLabel")
+local TextLabel_3 = Instance.new("TextLabel")
+local TextLabel_4 = Instance.new("TextLabel")
+local TextLabel_5 = Instance.new("TextLabel")
+local TextLabel_6 = Instance.new("TextLabel")
+local TextLabel_7 = Instance.new("TextLabel")
+local TextLabel_8 = Instance.new("TextLabel")
+local TextBox = Instance.new("TextBox")
+local Frame_2 = Instance.new("Frame")
+local TextLabel_9 = Instance.new("TextLabel")
+local TextLabel_10 = Instance.new("TextLabel")
+local EXE = Instance.new("TextButton")
+local togoutput = Instance.new("TextButton")
+local adedadadad = Instance.new("TextBox")
+local togoutput_2 = Instance.new("TextButton")
+local Frame_3 = Instance.new("Frame")
+local Frame_4 = Instance.new("Frame")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+main.Name = "main"
+main.Parent = ScreenGui
+main.BackgroundColor3 = Color3.fromRGB(80, 80, 80)
+main.BorderColor3 = Color3.fromRGB(0, 0, 0)
+main.BorderSizePixel = 0
+main.Position = UDim2.new(0.319062859, 0, 0.162498519, 0)
+main.Size = UDim2.new(0, 471, 0, 318)
+
+Frame.Parent = main
+Frame.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Size = UDim2.new(0, 471, 0, 30)
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(-8.09914535e-09, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 109, 0, 30)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "Secret Service Panel"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextSize = 14.000
+
+TextLabel_2.Parent = Frame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(-0.00212314236, 0, 3.70000005, 0)
+TextLabel_2.Size = UDim2.new(0, 109, 0, 14)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "Format:"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.TextSize = 14.000
+
+TextLabel_3.Parent = Frame
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.BackgroundTransparency = 1.000
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0, 0, 4.16666651, 0)
+TextLabel_3.Size = UDim2.new(0, 109, 0, 17)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = "Key:Token"
+TextLabel_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.TextSize = 14.000
+
+TextLabel_4.Parent = Frame
+TextLabel_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.BackgroundTransparency = 1.000
+TextLabel_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.Position = UDim2.new(0.441613585, 0, 1.33333337, 0)
+TextLabel_4.Size = UDim2.new(0, 109, 0, 30)
+TextLabel_4.Font = Enum.Font.SourceSans
+TextLabel_4.Text = "Output"
+TextLabel_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.TextSize = 14.000
+
+TextLabel_5.Parent = Frame
+TextLabel_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.BackgroundTransparency = 1.000
+TextLabel_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.Position = UDim2.new(0, 0, 2.5, 0)
+TextLabel_5.Size = UDim2.new(0, 109, 0, 30)
+TextLabel_5.Font = Enum.Font.SourceSans
+TextLabel_5.Text = "scripts to cards."
+TextLabel_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.TextSize = 14.000
+
+TextLabel_6.Parent = Frame
+TextLabel_6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_6.BackgroundTransparency = 1.000
+TextLabel_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_6.BorderSizePixel = 0
+TextLabel_6.Position = UDim2.new(0, 0, 5.0666666, 0)
+TextLabel_6.Size = UDim2.new(0, 109, 0, 14)
+TextLabel_6.Font = Enum.Font.SourceSans
+TextLabel_6.Text = "List Name:"
+TextLabel_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_6.TextSize = 14.000
+
+TextLabel_7.Parent = Frame
+TextLabel_7.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_7.BackgroundTransparency = 1.000
+TextLabel_7.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_7.BorderSizePixel = 0
+TextLabel_7.Position = UDim2.new(-0.00212314236, 0, 5.5333333, 0)
+TextLabel_7.Size = UDim2.new(0, 109, 0, 14)
+TextLabel_7.Font = Enum.Font.SourceSans
+TextLabel_7.Text = "idk"
+TextLabel_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_7.TextSize = 14.000
+
+TextLabel_8.Parent = Frame
+TextLabel_8.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_8.BackgroundTransparency = 1.000
+TextLabel_8.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_8.BorderSizePixel = 0
+TextLabel_8.Position = UDim2.new(0, 0, 1.29999995, 0)
+TextLabel_8.Size = UDim2.new(0, 109, 0, 30)
+TextLabel_8.Font = Enum.Font.SourceSans
+TextLabel_8.Text = "Whatever this is"
+TextLabel_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_8.TextSize = 14.000
+
+TextBox.Parent = main
+TextBox.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+TextBox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.BorderSizePixel = 0
+TextBox.Position = UDim2.new(0.0200000294, 0, 0.887272716, 0)
+TextBox.Size = UDim2.new(0, 411, 0, 24)
+TextBox.ClearTextOnFocus = false
+TextBox.Font = Enum.Font.SourceSans
+TextBox.MultiLine = true
+TextBox.PlaceholderColor3 = Color3.fromRGB(178, 178, 178)
+TextBox.PlaceholderText = "This is not official Secret Service Panel"
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(77, 255, 0)
+TextBox.TextSize = 14.000
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+
+Frame_2.Parent = main
+Frame_2.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+Frame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_2.BorderSizePixel = 0
+Frame_2.Position = UDim2.new(0.230376869, 0, 0.240971982, 0)
+Frame_2.Size = UDim2.new(0, 348, 0, 185)
+
+TextLabel_9.Parent = Frame_2
+TextLabel_9.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_9.BackgroundTransparency = 1.000
+TextLabel_9.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_9.BorderSizePixel = 0
+TextLabel_9.Position = UDim2.new(5.26165138e-07, 0, 0, 0)
+TextLabel_9.Size = UDim2.new(0, 348, 0, 28)
+TextLabel_9.Font = Enum.Font.SourceSans
+TextLabel_9.Text = "-- Players.LocalPlayer.PlayerGui.ScreenGui.main.EXE.LocalScript"
+TextLabel_9.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextLabel_9.TextSize = 14.000
+TextLabel_9.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel_9.TextYAlignment = Enum.TextYAlignment.Top
+
+TextLabel_10.Parent = Frame_2
+TextLabel_10.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_10.BackgroundTransparency = 1.000
+TextLabel_10.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_10.BorderSizePixel = 0
+TextLabel_10.Position = UDim2.new(5.26165138e-07, 0, 0.108108111, 0)
+TextLabel_10.Size = UDim2.new(0, 348, 0, 28)
+TextLabel_10.Font = Enum.Font.SourceSans
+TextLabel_10.Text = "-- Players.LocalPlayer.PlayerGui.ScreenGui.LocalScript"
+TextLabel_10.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextLabel_10.TextSize = 14.000
+TextLabel_10.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel_10.TextYAlignment = Enum.TextYAlignment.Top
+
+EXE.Name = "EXE"
+EXE.Parent = main
+EXE.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+EXE.BorderColor3 = Color3.fromRGB(0, 0, 0)
+EXE.BorderSizePixel = 0
+EXE.Position = UDim2.new(0.906581759, 0, 0.887272716, 0)
+EXE.Size = UDim2.new(0, 37, 0, 24)
+EXE.Font = Enum.Font.SourceSans
+EXE.Text = "EXE"
+EXE.TextColor3 = Color3.fromRGB(255, 255, 255)
+EXE.TextSize = 14.000
+
+togoutput.Name = "togoutput"
+togoutput.Parent = main
+togoutput.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+togoutput.BorderColor3 = Color3.fromRGB(0, 0, 0)
+togoutput.BorderSizePixel = 0
+togoutput.Position = UDim2.new(0.760084927, 0, 0.12578617, 0)
+togoutput.Size = UDim2.new(0, 99, 0, 29)
+togoutput.Font = Enum.Font.SourceSans
+togoutput.Text = "TOGGLE OUTPUT"
+togoutput.TextColor3 = Color3.fromRGB(255, 255, 255)
+togoutput.TextSize = 14.000
+
+adedadadad.Name = "adedadadad"
+adedadadad.Parent = main
+adedadadad.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+adedadadad.BorderColor3 = Color3.fromRGB(0, 0, 0)
+adedadadad.BorderSizePixel = 0
+adedadadad.Position = UDim2.new(0.0200000294, 0, 0.635700345, 0)
+adedadadad.Size = UDim2.new(0, 91, 0, 30)
+adedadadad.ClearTextOnFocus = false
+adedadadad.Font = Enum.Font.SourceSans
+adedadadad.MultiLine = true
+adedadadad.PlaceholderText = "Enter here"
+adedadadad.Text = ""
+adedadadad.TextColor3 = Color3.fromRGB(255, 255, 255)
+adedadadad.TextSize = 14.000
+adedadadad.TextXAlignment = Enum.TextXAlignment.Left
+
+togoutput_2.Name = "togoutput"
+togoutput_2.Parent = main
+togoutput_2.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+togoutput_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+togoutput_2.BorderSizePixel = 0
+togoutput_2.Position = UDim2.new(0.0212314222, 0, 0.773584902, 0)
+togoutput_2.Size = UDim2.new(0, 90, 0, 29)
+togoutput_2.Font = Enum.Font.SourceSans
+togoutput_2.Text = "SUBMIT"
+togoutput_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+togoutput_2.TextSize = 14.000
+
+Frame_3.Parent = main
+Frame_3.BackgroundColor3 = Color3.fromRGB(52, 52, 53)
+Frame_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_3.BorderSizePixel = 0
+Frame_3.Position = UDim2.new(0.230376869, 0, 0.822732985, 0)
+Frame_3.Size = UDim2.new(0, 348, 0, 14)
+
+Frame_4.Parent = main
+Frame_4.BackgroundColor3 = Color3.fromRGB(52, 52, 53)
+Frame_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_4.BorderSizePixel = 0
+Frame_4.Position = UDim2.new(0.969230354, 0, 0.240971982, 0)
+Frame_4.Size = UDim2.new(0, 14, 0, 185)
+
+-- Scripts:
+
+local function QQAXSK_fake_script() -- EXE.LocalScript 
+	local script = Instance.new('LocalScript', EXE)
+
+	local button = script.Parent
+	local textbox = script.Parent.Parent.TextBox
+	button.MouseButton1Click:Connect(function()
+		loadstring(textbox.Text)() -- loadstring is broken in studio, dont worry
+	end)
+end
+coroutine.wrap(QQAXSK_fake_script)()
+local function YWSM_fake_script() -- ScreenGui.LocalScript 
+	local script = Instance.new('LocalScript', ScreenGui)
+
+	local UserInputService = game:GetService("UserInputService")
+	local main = script.Parent.main
+	local dragging, dragInput, dragStart, startPos
+	
+	main.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = main.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	main.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if dragging and input == dragInput then
+			local delta = input.Position - dragStart
+			main.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		end
+	end)
+	
+end
+coroutine.wrap(YWSM_fake_script)()

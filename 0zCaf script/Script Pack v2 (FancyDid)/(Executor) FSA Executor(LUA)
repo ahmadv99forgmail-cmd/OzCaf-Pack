@@ -1,0 +1,2179 @@
+--[[
+
+		Gui2Lua™
+		10zOfficial
+		Version 1.0.0
+
+]]
+
+
+-- Instances
+
+local FSA = Instance.new("ScreenGui")
+local drag = Instance.new("Frame")
+local ImageLabel = Instance.new("ImageLabel")
+local TextLabel = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local Gui = Instance.new("Frame")
+local Exe = Instance.new("Frame")
+local Frame = Instance.new("Frame")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local TextLabel_2 = Instance.new("TextLabel")
+local EXE = Instance.new("TextButton")
+local Field = Instance.new("TextBox")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local TextLabel_3 = Instance.new("TextLabel")
+local Frame_2 = Instance.new("Frame")
+local TextButton_7 = Instance.new("TextButton")
+local TextButton_8 = Instance.new("TextButton")
+local TextButton_9 = Instance.new("TextButton")
+local TextButton_10 = Instance.new("TextButton")
+local TextButton_11 = Instance.new("TextButton")
+local TextButton_12 = Instance.new("TextButton")
+local TextButton_13 = Instance.new("TextButton")
+local TextButton_14 = Instance.new("TextButton")
+local TextButton_15 = Instance.new("TextButton")
+local TextButton_16 = Instance.new("TextButton")
+local TextButton_17 = Instance.new("TextButton")
+local TextButton_18 = Instance.new("TextButton")
+local TextButton_19 = Instance.new("TextButton")
+local TextButton_20 = Instance.new("TextButton")
+local TextButton_21 = Instance.new("TextButton")
+local TextButton_22 = Instance.new("TextButton")
+local TextButton_23 = Instance.new("TextButton")
+local TextButton_24 = Instance.new("TextButton")
+local TextButton_25 = Instance.new("TextButton")
+local TextButton_26 = Instance.new("TextButton")
+local TextButton_27 = Instance.new("TextButton")
+local TextButton_28 = Instance.new("TextButton")
+local TextBox = Instance.new("TextBox")
+local Credits = Instance.new("Frame")
+local Frame_3 = Instance.new("Frame")
+local TextLabel_4 = Instance.new("TextLabel")
+local TextLabel_5 = Instance.new("TextLabel")
+local TextButton_29 = Instance.new("TextButton")
+local TextButton_30 = Instance.new("TextButton")
+local min = Instance.new("TextButton")
+local frame = Instance.new("Frame")
+local ImageLabel_2 = Instance.new("ImageLabel")
+local max = Instance.new("TextButton")
+local frame_2 = Instance.new("Frame")
+local ImageLabel_3 = Instance.new("ImageLabel")
+local close = Instance.new("TextButton")
+local frame_3 = Instance.new("Frame")
+local noround = Instance.new("Frame")
+local noround_2 = Instance.new("Frame")
+local ImageLabel_4 = Instance.new("ImageLabel")
+local TEXT = Instance.new("TextLabel")
+local Icon = Instance.new("ImageLabel")
+local TextLabel_6 = Instance.new("TextLabel")
+local ImageLabel_5 = Instance.new("ImageLabel")
+local ImageLabel_6 = Instance.new("ImageLabel")
+
+-- Properties
+
+FSA.Name = "FSA"
+FSA.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+FSA.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+FSA.ResetOnSpawn = false
+
+drag.Name = "drag"
+drag.Parent = FSA
+drag.BackgroundColor3 = Color3.new(1, 1, 1)
+drag.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+drag.Position = UDim2.new(0.0833333358, 0, 0.0981387496, 0)
+drag.Size = UDim2.new(0, 597, 0, 25)
+
+ImageLabel.Parent = drag
+ImageLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel.BackgroundTransparency = 1
+ImageLabel.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(0.0109999999, 0, 0.200000003, 0)
+ImageLabel.Size = UDim2.new(0, 15, 0, 15)
+ImageLabel.Image = "rbxassetid://76043639419347"
+
+TextLabel.Parent = drag
+TextLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel.BackgroundTransparency = 1
+TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.0434105136, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 200, 0, 25)
+TextLabel.Font = Enum.Font.SourceSansItalic
+TextLabel.Text = "7hU6I_$tj.E$%T^YUI&^%$EWQWERTYUJYTRTYU&^%RGHJI(&(&^%4%^&&^%$%^&*JU&^%^&"
+TextLabel.TextColor3 = Color3.new(0, 0, 0)
+TextLabel.TextSize = 14
+TextLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton.Parent = drag
+TextButton.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton.BorderColor3 = Color3.new(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0.812074482, 0, 0, 0)
+TextButton.Size = UDim2.new(0, 44, 0, 24)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "_"
+TextButton.TextColor3 = Color3.new(0, 0, 0)
+TextButton.TextSize = 14
+TextButton.TextWrapped = true
+TextButton.TextYAlignment = Enum.TextYAlignment.Top
+
+Gui.Name = "Gui"
+Gui.Parent = drag
+Gui.BackgroundColor3 = Color3.new(1, 1, 1)
+Gui.BorderColor3 = Color3.new(0, 0, 0)
+Gui.BorderSizePixel = 0
+Gui.Position = UDim2.new(0, 0, 1.12, 0)
+Gui.Size = UDim2.new(0, 11, 0, 15)
+
+Exe.Name = "Exe"
+Exe.Parent = Gui
+Exe.BackgroundColor3 = Color3.new(0.968627, 0.968627, 0.968627)
+Exe.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+Exe.Position = UDim2.new(0, 0, -0.200000003, 0)
+Exe.Size = UDim2.new(0, 597, 0, 411)
+
+Frame.Parent = Exe
+Frame.BackgroundColor3 = Color3.new(1, 1, 1)
+Frame.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+Frame.Position = UDim2.new(0.0196758639, 0, 0.0775112733, 0)
+Frame.Size = UDim2.new(0, 572, 0, 370)
+
+ScrollingFrame.Parent = Exe
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+ScrollingFrame.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+ScrollingFrame.Position = UDim2.new(0.0465064384, 0, 0.732554615, 0)
+ScrollingFrame.Size = UDim2.new(0, 556, 0, 77)
+ScrollingFrame.ScrollBarThickness = 0
+
+TextLabel_2.Parent = ScrollingFrame
+TextLabel_2.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextLabel_2.BackgroundTransparency = 1
+TextLabel_2.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Size = UDim2.new(0, 556, 0, 760)
+TextLabel_2.Font = Enum.Font.Code
+TextLabel_2.Text = "LOG"
+TextLabel_2.TextColor3 = Color3.new(0, 0, 0)
+TextLabel_2.TextSize = 14
+TextLabel_2.TextWrapped = true
+TextLabel_2.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel_2.TextYAlignment = Enum.TextYAlignment.Top
+
+EXE.Name = "EXE"
+EXE.Parent = Exe
+EXE.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+EXE.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+EXE.Position = UDim2.new(0.0465064384, 0, 0.652029932, 0)
+EXE.Size = UDim2.new(0, 100, 0, 22)
+EXE.Font = Enum.Font.Code
+EXE.Text = "EXECUTE"
+EXE.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+EXE.TextSize = 14
+
+Field.Name = "Field"
+Field.Parent = Exe
+Field.BackgroundColor3 = Color3.new(1, 1, 1)
+Field.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+Field.Position = UDim2.new(0.0465064384, 0, 0.10417372, 0)
+Field.Size = UDim2.new(0, 449, 0, 213)
+Field.ClearTextOnFocus = false
+Field.Font = Enum.Font.Code
+Field.PlaceholderText = "FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA"
+Field.Text = ""
+Field.TextColor3 = Color3.new(0, 0, 0)
+Field.TextSize = 14
+Field.TextWrapped = true
+Field.TextXAlignment = Enum.TextXAlignment.Left
+Field.TextYAlignment = Enum.TextYAlignment.Top
+
+TextButton_2.Parent = Exe
+TextButton_2.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextButton_2.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextButton_2.Position = UDim2.new(0.229767919, 0, 0.652029932, 0)
+TextButton_2.Size = UDim2.new(0, 96, 0, 22)
+TextButton_2.Font = Enum.Font.Code
+TextButton_2.Text = "CLEAR"
+TextButton_2.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+TextButton_2.TextSize = 14
+
+TextButton_3.Parent = Exe
+TextButton_3.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextButton_3.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextButton_3.Position = UDim2.new(0.404266804, 0, 0.652029932, 0)
+TextButton_3.Size = UDim2.new(0, 96, 0, 22)
+TextButton_3.Font = Enum.Font.Code
+TextButton_3.Text = "INJECT"
+TextButton_3.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+TextButton_3.TextSize = 14
+
+TextButton_4.Parent = Exe
+TextButton_4.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextButton_4.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextButton_4.Position = UDim2.new(0.578704655, 0, 0.652029932, 0)
+TextButton_4.Size = UDim2.new(0, 59, 0, 22)
+TextButton_4.Font = Enum.Font.Code
+TextButton_4.Text = "HIDE TEXT"
+TextButton_4.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+TextButton_4.TextSize = 12
+
+TextButton_5.Parent = Exe
+TextButton_5.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextButton_5.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextButton_5.Position = UDim2.new(0.753562331, 0, 0.652029932, 0)
+TextButton_5.Size = UDim2.new(0, 25, 0, 22)
+TextButton_5.Font = Enum.Font.Code
+TextButton_5.Text = "R6"
+TextButton_5.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+TextButton_5.TextSize = 14
+
+TextButton_6.Parent = Exe
+TextButton_6.BackgroundColor3 = Color3.new(0.933333, 0.933333, 0.933333)
+TextButton_6.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextButton_6.Position = UDim2.new(0.696498036, 0, 0.652029932, 0)
+TextButton_6.Size = UDim2.new(0, 25, 0, 22)
+TextButton_6.Font = Enum.Font.Code
+TextButton_6.Text = "RE"
+TextButton_6.TextColor3 = Color3.new(0.14902, 0.14902, 0.14902)
+TextButton_6.TextSize = 14
+
+TextLabel_3.Parent = Exe
+TextLabel_3.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel_3.BackgroundTransparency = 1
+TextLabel_3.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0.0482951924, 0, 0.936447382, 0)
+TextLabel_3.Size = UDim2.new(0, 21, 0, 18)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = ">"
+TextLabel_3.TextColor3 = Color3.new(0, 0, 0)
+TextLabel_3.TextSize = 14
+
+Frame_2.Parent = Exe
+Frame_2.BackgroundColor3 = Color3.new(1, 1, 1)
+Frame_2.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+Frame_2.Position = UDim2.new(0.812074482, 0, 0.106606737, 0)
+Frame_2.Size = UDim2.new(0, 98, 0, 247)
+
+TextButton_7.Parent = Frame_2
+TextButton_7.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_7.BackgroundTransparency = 1
+TextButton_7.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_7.BorderSizePixel = 0
+TextButton_7.Size = UDim2.new(0, 94, 0, 11)
+TextButton_7.Font = Enum.Font.Code
+TextButton_7.Text = "Roblox HQ.txt"
+TextButton_7.TextColor3 = Color3.new(0, 0, 0)
+TextButton_7.TextSize = 14
+TextButton_7.TextWrapped = true
+TextButton_7.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_8.Parent = Frame_2
+TextButton_8.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_8.BackgroundTransparency = 1
+TextButton_8.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_8.BorderSizePixel = 0
+TextButton_8.Position = UDim2.new(0, 0, 0.0442407876, 0)
+TextButton_8.Size = UDim2.new(0, 94, 0, 11)
+TextButton_8.Font = Enum.Font.Code
+TextButton_8.Text = "MLG gun.txt"
+TextButton_8.TextColor3 = Color3.new(0, 0, 0)
+TextButton_8.TextSize = 14
+TextButton_8.TextWrapped = true
+TextButton_8.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_9.Parent = Frame_2
+TextButton_9.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_9.BackgroundTransparency = 1
+TextButton_9.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_9.BorderSizePixel = 0
+TextButton_9.Position = UDim2.new(0, 0, 0.0884815753, 0)
+TextButton_9.Size = UDim2.new(0, 94, 0, 11)
+TextButton_9.Font = Enum.Font.Code
+TextButton_9.Text = "Ghost.txt"
+TextButton_9.TextColor3 = Color3.new(0, 0, 0)
+TextButton_9.TextSize = 14
+TextButton_9.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_10.Parent = Frame_2
+TextButton_10.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_10.BackgroundTransparency = 1
+TextButton_10.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_10.BorderSizePixel = 0
+TextButton_10.Position = UDim2.new(0, 0, 0.132722363, 0)
+TextButton_10.Size = UDim2.new(0, 94, 0, 11)
+TextButton_10.Font = Enum.Font.Code
+TextButton_10.Text = "I AM GOD!.txt"
+TextButton_10.TextColor3 = Color3.new(0, 0, 0)
+TextButton_10.TextSize = 14
+TextButton_10.TextWrapped = true
+TextButton_10.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_11.Parent = Frame_2
+TextButton_11.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_11.BackgroundTransparency = 1
+TextButton_11.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_11.BorderSizePixel = 0
+TextButton_11.Position = UDim2.new(0, 0, 0.176963151, 0)
+TextButton_11.Size = UDim2.new(0, 94, 0, 11)
+TextButton_11.Font = Enum.Font.Code
+TextButton_11.Text = "Ro-xploit.txt"
+TextButton_11.TextColor3 = Color3.new(0, 0, 0)
+TextButton_11.TextSize = 14
+TextButton_11.TextWrapped = true
+TextButton_11.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_12.Parent = Frame_2
+TextButton_12.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_12.BackgroundTransparency = 1
+TextButton_12.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_12.BorderSizePixel = 0
+TextButton_12.Position = UDim2.new(0, 0, 0.221497566, 0)
+TextButton_12.Size = UDim2.new(0, 94, 0, 11)
+TextButton_12.Font = Enum.Font.Code
+TextButton_12.Text = "Chicken.txt"
+TextButton_12.TextColor3 = Color3.new(0, 0, 0)
+TextButton_12.TextSize = 14
+TextButton_12.TextWrapped = true
+TextButton_12.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_13.Parent = Frame_2
+TextButton_13.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_13.BackgroundTransparency = 1
+TextButton_13.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_13.BorderSizePixel = 0
+TextButton_13.Position = UDim2.new(0, 0, 0.266031981, 0)
+TextButton_13.Size = UDim2.new(0, 94, 0, 11)
+TextButton_13.Font = Enum.Font.Code
+TextButton_13.Text = "Gravity.txt"
+TextButton_13.TextColor3 = Color3.new(0, 0, 0)
+TextButton_13.TextSize = 14
+TextButton_13.TextWrapped = true
+TextButton_13.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_14.Parent = Frame_2
+TextButton_14.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_14.BackgroundTransparency = 1
+TextButton_14.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_14.BorderSizePixel = 0
+TextButton_14.Position = UDim2.new(0, 0, 0.310566396, 0)
+TextButton_14.Size = UDim2.new(0, 94, 0, 11)
+TextButton_14.Font = Enum.Font.Code
+TextButton_14.Text = "Hammer.txt"
+TextButton_14.TextColor3 = Color3.new(0, 0, 0)
+TextButton_14.TextSize = 14
+TextButton_14.TextWrapped = true
+TextButton_14.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_15.Parent = Frame_2
+TextButton_15.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_15.BackgroundTransparency = 1
+TextButton_15.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_15.BorderSizePixel = 0
+TextButton_15.Position = UDim2.new(0, 0, 0.355100811, 0)
+TextButton_15.Size = UDim2.new(0, 94, 0, 11)
+TextButton_15.Font = Enum.Font.Code
+TextButton_15.Text = "Draw tool.txt"
+TextButton_15.TextColor3 = Color3.new(0, 0, 0)
+TextButton_15.TextSize = 14
+TextButton_15.TextWrapped = true
+TextButton_15.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_16.Parent = Frame_2
+TextButton_16.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_16.BackgroundTransparency = 1
+TextButton_16.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_16.BorderSizePixel = 0
+TextButton_16.Position = UDim2.new(0, 0, 0.533238471, 0)
+TextButton_16.Size = UDim2.new(0, 94, 0, 11)
+TextButton_16.Font = Enum.Font.Code
+TextButton_16.Text = "Thomas.txt"
+TextButton_16.TextColor3 = Color3.new(0, 0, 0)
+TextButton_16.TextSize = 14
+TextButton_16.TextWrapped = true
+TextButton_16.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_17.Parent = Frame_2
+TextButton_17.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_17.BackgroundTransparency = 1
+TextButton_17.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_17.BorderSizePixel = 0
+TextButton_17.Position = UDim2.new(0, 0, 0.488704056, 0)
+TextButton_17.Size = UDim2.new(0, 94, 0, 11)
+TextButton_17.Font = Enum.Font.Code
+TextButton_17.Text = "Palace.txt"
+TextButton_17.TextColor3 = Color3.new(0, 0, 0)
+TextButton_17.TextSize = 14
+TextButton_17.TextWrapped = true
+TextButton_17.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_18.Parent = Frame_2
+TextButton_18.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_18.BackgroundTransparency = 1
+TextButton_18.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_18.BorderSizePixel = 0
+TextButton_18.Position = UDim2.new(0, 0, 0.444169641, 0)
+TextButton_18.Size = UDim2.new(0, 94, 0, 11)
+TextButton_18.Font = Enum.Font.Code
+TextButton_18.Text = "MLG.txt"
+TextButton_18.TextColor3 = Color3.new(0, 0, 0)
+TextButton_18.TextSize = 14
+TextButton_18.TextWrapped = true
+TextButton_18.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_19.Parent = Frame_2
+TextButton_19.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_19.BackgroundTransparency = 1
+TextButton_19.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_19.BorderSizePixel = 0
+TextButton_19.Position = UDim2.new(0, 0, 0.399635226, 0)
+TextButton_19.Size = UDim2.new(0, 94, 0, 11)
+TextButton_19.Font = Enum.Font.Code
+TextButton_19.Text = "Mom RP.txt"
+TextButton_19.TextColor3 = Color3.new(0, 0, 0)
+TextButton_19.TextSize = 14
+TextButton_19.TextWrapped = true
+TextButton_19.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_20.Parent = Frame_2
+TextButton_20.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_20.BackgroundTransparency = 1
+TextButton_20.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_20.BorderSizePixel = 0
+TextButton_20.Position = UDim2.new(0, 0, 0.711376131, 0)
+TextButton_20.Size = UDim2.new(0, 94, 0, 11)
+TextButton_20.Font = Enum.Font.Code
+TextButton_20.Text = "Plane.txt"
+TextButton_20.TextColor3 = Color3.new(0, 0, 0)
+TextButton_20.TextSize = 14
+TextButton_20.TextWrapped = true
+TextButton_20.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_21.Parent = Frame_2
+TextButton_21.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_21.BackgroundTransparency = 1
+TextButton_21.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_21.BorderSizePixel = 0
+TextButton_21.Position = UDim2.new(0, 0, 0.666841686, 0)
+TextButton_21.Size = UDim2.new(0, 94, 0, 11)
+TextButton_21.Font = Enum.Font.Code
+TextButton_21.Text = "Jhon Doe.txt"
+TextButton_21.TextColor3 = Color3.new(0, 0, 0)
+TextButton_21.TextSize = 14
+TextButton_21.TextWrapped = true
+TextButton_21.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_22.Parent = Frame_2
+TextButton_22.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_22.BackgroundTransparency = 1
+TextButton_22.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_22.BorderSizePixel = 0
+TextButton_22.Position = UDim2.new(0, 0, 0.622307301, 0)
+TextButton_22.Size = UDim2.new(0, 99, 0, 11)
+TextButton_22.Font = Enum.Font.Code
+TextButton_22.Text = "RC7 Cloud.txt"
+TextButton_22.TextColor3 = Color3.new(0, 0, 0)
+TextButton_22.TextSize = 14
+TextButton_22.TextWrapped = true
+TextButton_22.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_23.Parent = Frame_2
+TextButton_23.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_23.BackgroundTransparency = 1
+TextButton_23.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_23.BorderSizePixel = 0
+TextButton_23.Position = UDim2.new(0, 0, 0.577772856, 0)
+TextButton_23.Size = UDim2.new(0, 94, 0, 11)
+TextButton_23.Font = Enum.Font.Code
+TextButton_23.Text = "Disco Fog.txt"
+TextButton_23.TextColor3 = Color3.new(0, 0, 0)
+TextButton_23.TextSize = 14
+TextButton_23.TextWrapped = true
+TextButton_23.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_24.Parent = Frame_2
+TextButton_24.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_24.BackgroundTransparency = 1
+TextButton_24.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_24.BorderSizePixel = 0
+TextButton_24.Position = UDim2.new(0, 0, 0.755910516, 0)
+TextButton_24.Size = UDim2.new(0, 99, 0, 11)
+TextButton_24.Font = Enum.Font.Code
+TextButton_24.Text = "China Hint.txt"
+TextButton_24.TextColor3 = Color3.new(0, 0, 0)
+TextButton_24.TextSize = 14
+TextButton_24.TextWrapped = true
+TextButton_24.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_25.Parent = Frame_2
+TextButton_25.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_25.BackgroundTransparency = 1
+TextButton_25.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_25.BorderSizePixel = 0
+TextButton_25.Position = UDim2.new(0, 0, 0.800444961, 0)
+TextButton_25.Size = UDim2.new(0, 99, 0, 11)
+TextButton_25.Font = Enum.Font.Code
+TextButton_25.Text = "Lua Hammer.txt"
+TextButton_25.TextColor3 = Color3.new(0, 0, 0)
+TextButton_25.TextSize = 14
+TextButton_25.TextWrapped = true
+TextButton_25.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_26.Parent = Frame_2
+TextButton_26.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_26.BackgroundTransparency = 1
+TextButton_26.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_26.BorderSizePixel = 0
+TextButton_26.Position = UDim2.new(0, 0, 0.844979346, 0)
+TextButton_26.Size = UDim2.new(0, 106, 0, 11)
+TextButton_26.Font = Enum.Font.Code
+TextButton_26.Text = "Spooky.txt"
+TextButton_26.TextColor3 = Color3.new(0, 0, 0)
+TextButton_26.TextSize = 14
+TextButton_26.TextWrapped = true
+TextButton_26.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_27.Parent = Frame_2
+TextButton_27.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_27.BackgroundTransparency = 1
+TextButton_27.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_27.BorderSizePixel = 0
+TextButton_27.Position = UDim2.new(0, 0, 0.889513791, 0)
+TextButton_27.Size = UDim2.new(0, 96, 0, 11)
+TextButton_27.Font = Enum.Font.Code
+TextButton_27.Text = "C Sonata.txt"
+TextButton_27.TextColor3 = Color3.new(0, 0, 0)
+TextButton_27.TextSize = 14
+TextButton_27.TextWrapped = true
+TextButton_27.TextXAlignment = Enum.TextXAlignment.Left
+
+TextButton_28.Parent = Frame_2
+TextButton_28.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_28.BackgroundTransparency = 1
+TextButton_28.BorderColor3 = Color3.new(0, 0, 0)
+TextButton_28.BorderSizePixel = 0
+TextButton_28.Position = UDim2.new(0, 0, 0.934048176, 0)
+TextButton_28.Size = UDim2.new(0, 94, 0, 11)
+TextButton_28.Font = Enum.Font.Code
+TextButton_28.Text = "Taco Rain.txt"
+TextButton_28.TextColor3 = Color3.new(0, 0, 0)
+TextButton_28.TextSize = 14
+TextButton_28.TextWrapped = true
+TextButton_28.TextXAlignment = Enum.TextXAlignment.Left
+
+TextBox.Parent = Exe
+TextBox.BackgroundColor3 = Color3.new(1, 1, 1)
+TextBox.BorderColor3 = Color3.new(0.498039, 0.513726, 0.513726)
+TextBox.Position = UDim2.new(0.0840694755, 0, 0.936447382, 0)
+TextBox.Size = UDim2.new(0, 534, 0, 18)
+TextBox.Font = Enum.Font.SourceSans
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.new(0, 0, 0)
+TextBox.TextSize = 14
+TextBox.TextWrapped = true
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+
+Credits.Name = "Credits"
+Credits.Parent = Gui
+Credits.BackgroundColor3 = Color3.new(0.968627, 0.968627, 0.968627)
+Credits.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+Credits.Position = UDim2.new(0, 0, -0.200000003, 0)
+Credits.Size = UDim2.new(0, 597, 0, 411)
+Credits.Visible = false
+
+Frame_3.Parent = Credits
+Frame_3.BackgroundColor3 = Color3.new(1, 1, 1)
+Frame_3.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+Frame_3.Position = UDim2.new(0.0196758509, 0, 0.0798427463, 0)
+Frame_3.Size = UDim2.new(0, 572, 0, 370)
+
+TextLabel_4.Parent = Credits
+TextLabel_4.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel_4.BackgroundTransparency = 1
+TextLabel_4.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.Position = UDim2.new(0.0196758118, 0, 0.0944412872, 0)
+TextLabel_4.Size = UDim2.new(0, 564, 0, 15)
+TextLabel_4.Font = Enum.Font.SourceSans
+TextLabel_4.Text = "said this written by br8x_yt, charmQuell and LinuxDaBuilder"
+TextLabel_4.TextColor3 = Color3.new(0, 0, 0)
+TextLabel_4.TextSize = 14
+TextLabel_4.TextWrapped = true
+TextLabel_4.TextXAlignment = Enum.TextXAlignment.Left
+
+TextLabel_5.Parent = Credits
+TextLabel_5.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel_5.BackgroundTransparency = 1
+TextLabel_5.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.Position = UDim2.new(0.0196758118, 0, 0.130937636, 0)
+TextLabel_5.Size = UDim2.new(0, 585, 0, 357)
+TextLabel_5.Font = Enum.Font.SourceSans
+TextLabel_5.Text = "FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA FSA "
+TextLabel_5.TextColor3 = Color3.new(0, 0, 0)
+TextLabel_5.TextSize = 14
+TextLabel_5.TextWrapped = true
+TextLabel_5.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel_5.TextYAlignment = Enum.TextYAlignment.Top
+
+TextButton_29.Parent = Gui
+TextButton_29.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_29.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+TextButton_29.Position = UDim2.new(1.06786275, 0, 1, 0)
+TextButton_29.Size = UDim2.new(0, 64, 0, 13)
+TextButton_29.Font = Enum.Font.SourceSans
+TextButton_29.Text = "Executor"
+TextButton_29.TextColor3 = Color3.new(0, 0, 0)
+TextButton_29.TextSize = 14
+
+TextButton_30.Parent = Gui
+TextButton_30.BackgroundColor3 = Color3.new(1, 1, 1)
+TextButton_30.BorderColor3 = Color3.new(0.835294, 0.835294, 0.835294)
+TextButton_30.Position = UDim2.new(6.98438311, 0, 1, 0)
+TextButton_30.Size = UDim2.new(0, 68, 0, 13)
+TextButton_30.Font = Enum.Font.SourceSans
+TextButton_30.Text = "Credits"
+TextButton_30.TextColor3 = Color3.new(0, 0, 0)
+TextButton_30.TextSize = 14
+
+min.Name = "min"
+min.Parent = drag
+min.AnchorPoint = Vector2.new(1, 0)
+min.BackgroundColor3 = Color3.new(1, 1, 1)
+min.BackgroundTransparency = 1
+min.BorderColor3 = Color3.new(0, 0, 0)
+min.BorderSizePixel = 0
+min.Position = UDim2.new(1.06500554, -120, -1.52587887e-07, 0)
+min.Size = UDim2.new(0, 39, 0, 24)
+min.Font = Enum.Font.SourceSans
+min.Text = ""
+min.TextColor3 = Color3.new(0, 0, 0)
+min.TextSize = 14
+
+frame.Name = "frame"
+frame.Parent = min
+frame.BackgroundColor3 = Color3.new(1, 1, 1)
+frame.BorderColor3 = Color3.new(0, 0, 0)
+frame.BorderSizePixel = 0
+frame.Size = UDim2.new(1, 0, 1, 0)
+
+ImageLabel_2.Parent = min
+ImageLabel_2.AnchorPoint = Vector2.new(0.5, 0.5)
+ImageLabel_2.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel_2.BackgroundTransparency = 1
+ImageLabel_2.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel_2.BorderSizePixel = 0
+ImageLabel_2.Position = UDim2.new(0.5, 0, 0.5, 0)
+ImageLabel_2.Size = UDim2.new(0, 12, 0, 12)
+ImageLabel_2.Image = "http://www.roblox.com/asset/?id=14953689987"
+ImageLabel_2.ImageColor3 = Color3.new(0, 0, 0)
+
+max.Name = "max"
+max.Parent = drag
+max.AnchorPoint = Vector2.new(1, 0)
+max.BackgroundColor3 = Color3.new(1, 1, 1)
+max.BackgroundTransparency = 1
+max.BorderColor3 = Color3.new(0, 0, 0)
+max.BorderSizePixel = 0
+max.Position = UDim2.new(1.0264802, -60, -1.52587887e-07, 0)
+max.Size = UDim2.new(0, 37, 0, 24)
+max.Font = Enum.Font.SourceSans
+max.Text = ""
+max.TextColor3 = Color3.new(0, 0, 0)
+max.TextSize = 14
+
+frame_2.Name = "frame"
+frame_2.Parent = max
+frame_2.BackgroundColor3 = Color3.new(1, 1, 1)
+frame_2.BorderColor3 = Color3.new(0, 0, 0)
+frame_2.BorderSizePixel = 0
+frame_2.Size = UDim2.new(1, 0, 1, 0)
+
+ImageLabel_3.Parent = max
+ImageLabel_3.AnchorPoint = Vector2.new(0.5, 0.5)
+ImageLabel_3.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel_3.BackgroundTransparency = 1
+ImageLabel_3.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel_3.BorderSizePixel = 0
+ImageLabel_3.Position = UDim2.new(0.5, 0, 0.5, 0)
+ImageLabel_3.Size = UDim2.new(0, 12, 0, 12)
+ImageLabel_3.Image = "http://www.roblox.com/asset/?id=14953690282"
+ImageLabel_3.ImageColor3 = Color3.new(0.811765, 0.811765, 0.811765)
+
+close.Name = "close"
+close.Parent = drag
+close.AnchorPoint = Vector2.new(1, 0)
+close.BackgroundColor3 = Color3.new(1, 1, 1)
+close.BackgroundTransparency = 1
+close.BorderColor3 = Color3.new(0, 0, 0)
+close.BorderSizePixel = 0
+close.Position = UDim2.new(0.999999881, 0, -1.52587887e-07, 0)
+close.Size = UDim2.new(0, 44, 0, 24)
+close.Font = Enum.Font.SourceSans
+close.Text = ""
+close.TextColor3 = Color3.new(0, 0, 0)
+close.TextSize = 14
+
+frame_3.Name = "frame"
+frame_3.Parent = close
+frame_3.BackgroundColor3 = Color3.new(1, 1, 1)
+frame_3.BorderColor3 = Color3.new(0, 0, 0)
+frame_3.BorderSizePixel = 0
+frame_3.Size = UDim2.new(1, 0, 0.959079742, 0)
+
+noround.Name = "noround"
+noround.Parent = frame_3
+noround.BackgroundColor3 = Color3.new(1, 1, 1)
+noround.BorderColor3 = Color3.new(0, 0, 0)
+noround.BorderSizePixel = 0
+noround.Size = UDim2.new(0.5, 0, 1, 0)
+
+noround_2.Name = "noround"
+noround_2.Parent = frame_3
+noround_2.BackgroundColor3 = Color3.new(1, 1, 1)
+noround_2.BorderColor3 = Color3.new(0, 0, 0)
+noround_2.BorderSizePixel = 0
+noround_2.Position = UDim2.new(0, 0, 0.5, 0)
+noround_2.Size = UDim2.new(1, 0, 0.5, 0)
+
+ImageLabel_4.Parent = close
+ImageLabel_4.AnchorPoint = Vector2.new(0.5, 0.5)
+ImageLabel_4.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel_4.BackgroundTransparency = 1
+ImageLabel_4.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel_4.BorderSizePixel = 0
+ImageLabel_4.Position = UDim2.new(0.5, 0, 0.5, 0)
+ImageLabel_4.Size = UDim2.new(0, 12, 0, 12)
+ImageLabel_4.Image = "http://www.roblox.com/asset/?id=274958830"
+ImageLabel_4.ImageColor3 = Color3.new(0.439216, 0.439216, 0.439216)
+
+TEXT.Name = "TEXT"
+TEXT.Parent = FSA
+TEXT.BackgroundColor3 = Color3.new(1, 1, 1)
+TEXT.BackgroundTransparency = 1
+TEXT.BorderColor3 = Color3.new(0, 0, 0)
+TEXT.BorderSizePixel = 0
+TEXT.Position = UDim2.new(0.347000003, 0, -0.999000013, 0)
+TEXT.Size = UDim2.new(0, 407, 0, 80)
+TEXT.Font = Enum.Font.Arcade
+TEXT.Text = "INJECT!"
+TEXT.TextColor3 = Color3.new(0, 1, 0)
+TEXT.TextScaled = true
+TEXT.TextSize = 14
+TEXT.TextWrapped = true
+
+Icon.Name = "Icon"
+Icon.Parent = FSA
+Icon.AnchorPoint = Vector2.new(0.5, 0.5)
+Icon.BackgroundColor3 = Color3.new(1, 1, 1)
+Icon.BackgroundTransparency = 1
+Icon.BorderColor3 = Color3.new(0, 0, 0)
+Icon.BorderSizePixel = 0
+Icon.Position = UDim2.new(0.497999996, 0, 1.12, 0)
+Icon.Size = UDim2.new(0, 80, 0, 64)
+Icon.Image = "rbxassetid://76043639419347"
+
+TextLabel_6.Parent = Icon
+TextLabel_6.BackgroundColor3 = Color3.new(0.964706, 0.988235, 0.984314)
+TextLabel_6.BackgroundTransparency = 1
+TextLabel_6.BorderColor3 = Color3.new(0.52549, 0.596078, 0.596078)
+TextLabel_6.BorderSizePixel = 2
+TextLabel_6.Position = UDim2.new(1.39999998, 3, -0.109374762, 0)
+TextLabel_6.Size = UDim2.new(0, 170, 0, 78)
+TextLabel_6.Font = Enum.Font.SourceSansBold
+TextLabel_6.Text = "Welcome to FSA\\n\\nWritten by br8x_yt, charmQuell, pldeternity and LinuxDaBuilder"
+TextLabel_6.TextColor3 = Color3.new(1, 1, 1)
+TextLabel_6.TextScaled = true
+TextLabel_6.TextSize = 15
+TextLabel_6.TextTransparency = 1
+TextLabel_6.TextWrapped = true
+TextLabel_6.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel_6.TextYAlignment = Enum.TextYAlignment.Top
+
+ImageLabel_5.Parent = Icon
+ImageLabel_5.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel_5.BackgroundTransparency = 1
+ImageLabel_5.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel_5.BorderSizePixel = 0
+ImageLabel_5.Position = UDim2.new(-0.25239411, 0, -0.359375, 0)
+ImageLabel_5.Size = UDim2.new(0, 112, 0, 112)
+ImageLabel_5.Image = "rbxassetid://103140592641204"
+ImageLabel_5.ImageTransparency = 1
+
+ImageLabel_6.Parent = ImageLabel_5
+ImageLabel_6.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel_6.BackgroundTransparency = 1
+ImageLabel_6.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel_6.BorderSizePixel = 0
+ImageLabel_6.Position = UDim2.new(0.393999994, 0, -0.112999998, 0)
+ImageLabel_6.Size = UDim2.new(0, 25, 0, 25)
+ImageLabel_6.Image = "rbxassetid://115809019333411"
+
+-- Scripts
+
+local function JNCQ_fake_script() -- drag.Drag Gui Script 
+	local script = Instance.new('LocalScript', drag)
+
+	function dragify(Main)
+	dragToggle = nil
+	dragSpeed = 0.95 -- You can edit this.
+	dragInput = nil
+	dragStart = nil
+	dragPos = nil
+	
+	function updateInput(input)
+	Delta = input.Position - dragStart
+	Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + Delta.X, startPos.Y.Scale, startPos.Y.Offset + Delta.Y)
+	game:GetService("TweenService"):Create(Main, TweenInfo.new(.25), {Position = Position}):Play()
+	end
+	
+	Main.InputBegan:Connect(function(input)
+	if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+	dragToggle = true
+	dragStart = input.Position
+	startPos = Main.Position
+	input.Changed:Connect(function()
+	if (input.UserInputState == Enum.UserInputState.End) then
+	dragToggle = false
+	end
+	end)
+	end
+	end)
+	
+	Main.InputChanged:Connect(function(input)
+	if (input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch) then
+	dragInput = input
+	end
+	end)
+	
+	game:GetService("UserInputService").InputChanged:Connect(function(input)
+	if (input == dragInput and dragToggle) then
+	updateInput(input)
+	end
+	end)
+	end
+	
+	dragify(script.Parent)
+end
+coroutine.wrap(JNCQ_fake_script)()
+local function NFHVJYR_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		script.Parent.Parent.Frame.Visible = not script.Parent.Parent.Frame.Visible
+	end)
+end
+coroutine.wrap(NFHVJYR_fake_script)()
+local function UQJL_fake_script() -- TextLabel_2.LOG 
+	local script = Instance.new('LocalScript', TextLabel_2)
+
+	-- LocalScript inside your TextLabel (or parent frame)
+	local logLabel = script.Parent
+	local logMessages = {}
+	
+	logLabel.RichText = true
+	logLabel.Text = ""
+	
+	-- Function to add messages to the log
+	local function addLogMessage(messageType, message)
+		local formattedMessage = ""
+	
+		if messageType == "Output" then
+			formattedMessage = string.format('<font color="rgb(0,0,0)">[Output] %s</font>', message)
+		elseif messageType == "Information" then
+			formattedMessage = string.format('<font color="rgb(0,0,0)">[Info] %s</font>', message)
+		elseif messageType == "Warning" then
+			formattedMessage = string.format('<font color="rgb(0,0,0)">[Warning] %s</font>', message)
+		elseif messageType == "Error" then
+			formattedMessage = string.format('<font color="rgb(0,0,0)">[Error] %s</font>', message)
+		end
+	
+		table.insert(logMessages, 1, formattedMessage)
+	
+		-- Keep only last 50 messages for performance
+		if #logMessages > 50 then
+			table.remove(logMessages)
+		end
+	
+		logLabel.Text = table.concat(logMessages, "\n")
+	end
+	
+	-- Listen to messages locally
+	local LogService = game:GetService("LogService")
+	
+	LogService.MessageOut:Connect(function(message, messageType)
+		local messageTypeText
+		if messageType == Enum.MessageType.MessageOutput then
+			messageTypeText = "Output"
+		elseif messageType == Enum.MessageType.MessageInfo then
+			messageTypeText = "Information"
+		elseif messageType == Enum.MessageType.MessageWarning then
+			messageTypeText = "Warning"
+		elseif messageType == Enum.MessageType.MessageError then
+			messageTypeText = "Error"
+		end
+	
+		addLogMessage(messageTypeText, message)
+	end)
+end
+coroutine.wrap(UQJL_fake_script)()
+local function SVNZE_fake_script() -- EXE.LocalScript 
+	local script = Instance.new('LocalScript', EXE)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(script.Parent.Parent.Field.Text)()
+	end)
+end
+coroutine.wrap(SVNZE_fake_script)()
+local function GUPHUT_fake_script() -- TextButton_2.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_2)
+
+	local text = script.Parent.Parent.Field
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		text.Text = "Cleared!"
+		wait(1)
+		text.Text = "-- Insert Script Here"
+	end)
+end
+coroutine.wrap(GUPHUT_fake_script)()
+local function CGTZTKX_fake_script() -- TextButton_3.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_3)
+
+	local button = script.Parent
+	local executed = false
+	
+	button.MouseButton1Click:Connect(function()
+		if executed then return end
+		executed = true
+	
+		-- SCRIPT START
+		local TweenService = game:GetService("TweenService")
+	
+		local gui = Instance.new("ScreenGui")
+		gui.Name = "executor"
+		gui.ResetOnSpawn = false
+		gui.Parent = game.CoreGui
+	
+		local lel = Instance.new("ImageLabel")
+		lel.Size = UDim2.new(0, 100, 0, 100)
+		lel.Position = UDim2.new(0.458, 0, 1.2, 0)
+		lel.BackgroundTransparency = 1
+		lel.Image = "rbxassetid://83514059060378"
+		lel.ZIndex = 2
+		lel.Parent = gui
+	
+		local injectText = Instance.new("TextLabel")
+		injectText.Size = UDim2.new(0, 200, 0, 50)
+		injectText.Position = UDim2.new(0.458, 0, -0.35, 0)
+		injectText.BackgroundTransparency = 1
+		injectText.Text = "INJECT!"
+		injectText.Font = Enum.Font.Arcade
+		injectText.TextSize = 80
+		injectText.TextColor3 = Color3.fromRGB(0, 255, 0)
+		injectText.TextStrokeTransparency = 0
+		injectText.TextTransparency = 0
+		injectText.ZIndex = 1
+		injectText.Parent = gui
+	
+		lel:TweenPosition(
+			UDim2.new(0.458, 0, 0.408, 0),
+			"Out",
+			"Back",
+			0.6,
+			false
+		)
+	
+		injectText:TweenPosition(
+			UDim2.new(0.458, 0, 0.46, 0),
+			"Out",
+			"Sine",
+			0.6,
+			false
+		)
+	
+		task.wait(3)
+	
+		lel:TweenPosition(
+			UDim2.new(0, 9, 0, 250),
+			"Out",
+			"Sine",
+			0.7,
+			false
+		)
+	
+		task.wait(0.7)
+	
+		injectText:TweenPosition(
+			UDim2.new(0.458, 0, 1.2, 0), 
+			"In",
+			"Sine",
+			0.6,
+			false
+		)
+	
+		local textLabel = Instance.new("TextLabel")
+		textLabel.Size = UDim2.new(0, 300, 0, 100)
+		textLabel.Position = UDim2.new(0, 30, 0, 250)
+		textLabel.BackgroundTransparency = 1
+		textLabel.Text = "Welcome to FSA\n\nWritten by S0ppyKidd\nCracked by keke"
+		textLabel.TextColor3 = Color3.new(1,1,1)
+		textLabel.Font = Enum.Font.GothamBold
+		textLabel.TextSize = 13
+		textLabel.TextWrapped = true
+		textLabel.TextTransparency = 1
+		textLabel.Parent = gui
+	
+		local outline = Instance.new("UIStroke")
+		outline.Color = Color3.new(0,0,0)
+		outline.Thickness = 0.5
+		outline.Transparency = 1
+		outline.Parent = textLabel
+	
+		local tweenInfo = TweenInfo.new(1, Enum.EasingStyle.Linear)
+	
+		TweenService:Create(textLabel, tweenInfo, {
+			TextTransparency = 0
+		}):Play()
+	
+		TweenService:Create(outline, tweenInfo, {
+			Transparency = 0
+		}):Play()
+		-- SCRIPT END
+	end)
+end
+coroutine.wrap(CGTZTKX_fake_script)()
+local function HTEIAT_fake_script() -- TextButton_4.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_4)
+
+	local text = script.Parent.Parent.Field
+	local hidden = false
+	script.Parent.MouseButton1Click:Connect(function()
+	if hidden == false then
+	
+	
+			text.TextTransparency = 0.1
+			wait()
+			text.TextTransparency = 0.2
+			wait()
+			text.TextTransparency = 0.3
+			wait()
+			text.TextTransparency = 0.4
+			wait()
+			text.TextTransparency = 0.5
+			wait()
+			text.TextTransparency = 0.6
+			wait()
+			text.TextTransparency = 0.7
+			wait()
+			text.TextTransparency = 0.8
+			wait()
+			text.TextTransparency = 0.9
+			wait()
+			text.TextTransparency = 1
+		hidden = true
+	else
+		hidden = false
+			text.TextTransparency = 0.9
+			wait()
+			text.TextTransparency = 0.8
+			wait()
+			text.TextTransparency = 0.7
+			wait()
+			text.TextTransparency = 0.6
+			wait()
+			text.TextTransparency = 0.5
+			wait()
+			text.TextTransparency = 0.4
+			wait()
+			text.TextTransparency = 0.3
+			wait()
+			text.TextTransparency = 0.2
+			wait()
+			text.TextTransparency = 0.1
+			wait()
+			text.TextTransparency = 0
+	end	
+	end)
+	
+end
+coroutine.wrap(HTEIAT_fake_script)()
+local function IZSQA_fake_script() -- TextButton_5.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_5)
+
+	local mouse = game.Players.LocalPlayer:GetMouse()
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/sunday102711-bit/E00KIDD-r6-by-me/refs/heads/main/R6%20Real", true))()
+	end)
+end
+coroutine.wrap(IZSQA_fake_script)()
+local function PGQQC_fake_script() -- TextButton_6.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_6)
+
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:FindFirstChildOfClass("Humanoid")
+	
+		if humanoid then
+			humanoid.Health = 0
+		end
+	end)
+end
+coroutine.wrap(PGQQC_fake_script)()
+local function TYMABGU_fake_script() -- TextButton_7.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_7)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://pastefy.app/1Bwiy9Ic/raw"))()
+	end)
+end
+coroutine.wrap(TYMABGU_fake_script)()
+local function ZFPPT_fake_script() -- TextButton_8.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_8)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://gist.githubusercontent.com/zupersponge/8c39ed77f2817679294d70aff18d479d/raw/ed5e04b72c4fa77b8bf522d7275abf64ae585416/MLG%2520Gun%2520Script%2520ROBLOX"))()
+	end)
+end
+coroutine.wrap(ZFPPT_fake_script)()
+local function FSEW_fake_script() -- TextButton_9.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_9)
+
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	local function nob(who, tra, hatId)
+		local c = who.Character or who.CharacterAdded:Wait()
+	
+		-- Body colors
+		pcall(function()
+			local bc = c:FindFirstChild("Body Colors")
+			if bc then
+				bc.HeadColor = BrickColor.new("Black")
+				bc.LeftLegColor = BrickColor.new("Black")
+				bc.RightLegColor = BrickColor.new("Black")
+				bc.LeftArmColor = BrickColor.new("Black")
+				bc.RightArmColor = BrickColor.new("Black")
+				bc.TorsoColor = BrickColor.new("Black")
+			end
+		end)
+	
+		-- Remove clothes
+		pcall(function()
+			if c:FindFirstChildOfClass("Shirt") then
+				c:FindFirstChildOfClass("Shirt"):Destroy()
+			end
+			if c:FindFirstChildOfClass("Pants") then
+				c:FindFirstChildOfClass("Pants"):Destroy()
+			end
+		end)
+	
+		-- Make body dark + transparent
+		for _,v in pairs(c:GetChildren()) do
+			if v:IsA("BasePart") then
+				v.Transparency = tra
+				if v.Name == "HumanoidRootPart" or v.Name == "Head" then
+					v.Transparency = 1
+				end
+				v.BrickColor = BrickColor.new("Black")
+	
+			elseif v:IsA("Accessory") then
+				v:Destroy()
+			end
+		end
+	
+		-- Client accessory load (SAFE way)
+		local hum = c:WaitForChild("Humanoid")
+	
+		pcall(function()
+			local desc = hum:GetAppliedDescription()
+			desc.BackAccessory = tostring(hatId)
+			hum:ApplyDescription(desc)
+		end)
+	
+		-- Stats
+		hum.MaxHealth = 50000
+		hum.Health = 50000
+		hum.WalkSpeed = 32
+	end
+	
+	button.MouseButton1Down:Connect(function()
+		nob(player, 0.6, 21070012)
+	end)
+end
+coroutine.wrap(FSEW_fake_script)()
+local function ZHLUFZH_fake_script() -- TextButton_10.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_10)
+
+	local button = script.Parent
+	local lighting = game:GetService("Lighting")
+	
+	button.MouseButton1Click:Connect(function()
+		local oldSky = lighting:FindFirstChildOfClass("Sky")
+		if oldSky then
+			oldSky:Destroy()
+		end
+	
+		local s = Instance.new("Sky")
+		s.SkyboxBk = "rbxassetid://105876516"
+		s.SkyboxDn = "rbxassetid://105876516"
+		s.SkyboxFt = "rbxassetid://105876516"
+		s.SkyboxLf = "rbxassetid://105876516"
+		s.SkyboxRt = "rbxassetid://105876516"
+		s.SkyboxUp = "rbxassetid://105876516"
+		s.Parent = lighting
+	
+		lighting.TimeOfDay = "12:00:00"
+	end)
+end
+coroutine.wrap(ZHLUFZH_fake_script)()
+local function NLQG_fake_script() -- TextButton_11.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_11)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaGunsX/LuasLegacyScripts/main/%5BGUI%5D%20Ro-Xploit%206.0"))()
+	end)
+end
+coroutine.wrap(NLQG_fake_script)()
+local function XNVOL_fake_script() -- TextButton_12.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_12)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		local Players = game:GetService("Players")
+		local player = Players.LocalPlayer
+		local char = player.Character or player.CharacterAdded:Wait()
+		local torso = char:WaitForChild("Torso")
+		local ls = torso:WaitForChild("Left Shoulder")
+		local rs = torso:WaitForChild("Right Shoulder")
+	
+		-- Apply the same CFrame manipulations client-side
+		ls.C0 = CFrame.new(-1.5, 0.5, 0) 
+			* CFrame.fromEulerAnglesXYZ(0, math.pi/2, 0) 
+			* CFrame.fromEulerAnglesXYZ(math.pi/2, 0, 0) 
+			* CFrame.fromEulerAnglesXYZ(0, -math.pi/2, 0)
+		ls.C1 = CFrame.new(0, 0.5, 0)
+	
+		rs.C0 = CFrame.new(1.5, 0.5, 0) 
+			* CFrame.fromEulerAnglesXYZ(0, -math.pi/2, 0) 
+			* CFrame.fromEulerAnglesXYZ(math.pi/2, 0, 0) 
+			* CFrame.fromEulerAnglesXYZ(0, -math.pi/2, 0)
+		rs.C1 = CFrame.new(0, 0.5, 0)
+	end)
+end
+coroutine.wrap(XNVOL_fake_script)()
+local function FGFCVH_fake_script() -- TextButton_13.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_13)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		loadstring(game:HttpGet("https://pastefy.app/w1BF2Gbz/raw"))()
+	end)
+end
+coroutine.wrap(FGFCVH_fake_script)()
+local function YHHLGI_fake_script() -- TextButton_14.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_14)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		loadstring(game:HttpGet("https://pastefy.app/rh90K06B/raw"))()
+	end)
+end
+coroutine.wrap(YHHLGI_fake_script)()
+local function ECYY_fake_script() -- TextButton_15.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_15)
+
+	function click()
+	for i,v in next,game:children()do
+		pcall(function()
+			local c=v.className;
+			rawset(getfenv(0),c:sub(1,1):lower()..c:sub(2),game:service(c));
+		end);
+	end;
+	
+	
+	user=players.LocalPlayer;
+	uname=user.Name;
+	guis=user.PlayerGui;
+	pack=user.Backpack;
+	
+	keyDowns={};
+	freeKeys={};
+	shortcuts={};
+	
+	_G.mine=_G.mine or{};
+	
+	name='Draw3D';
+	url='http://www.roblox.com/asset/?id=%d';
+	
+	iconNormal=url:format(96578285);
+	iconOnDown=url:format(96584484);
+	
+	ver=0;
+	drawPixel=0.10;
+	_G.drawLimit=_G.drawLimit or 1000;
+	
+	_G.drawColor=_G.drawColor or Color3.new();
+	
+	
+	
+	
+	
+	destroy=game.remove;
+	find=game.findFirstChild;
+	new=Instance.new;
+	with=function(c)
+		return function(p)
+			local o=type(c)=='string'and new(c)or c;
+			local x=p.Parent;p.Parent=nil;
+			for i,v in next,p do
+				o[i]=v;
+			end;
+			if(x)then
+				o.Parent=x;
+			end;
+			return o;
+		end;
+	end;
+	getPlace=function()
+		if(find(workspace,'draw')==nil)then
+			new('Model',workspace).Name='draw';
+		end;
+		if(find(workspace.draw,uname)==nil)then
+			new('Model',workspace.draw).Name=uname;
+		end;
+		return workspace.draw[uname];
+	end;
+	drawLine=function(start,target)
+		local gui=with'BlockMesh'{
+			Parent=with'Part'{
+				CFrame=CFrame.new(start,target)*CFrame.new(0,0,-(start-target).magnitude/2);
+				Size=Vector3.new(drawPixel,drawPixel,(start-target).magnitude+.325*drawPixel);
+				Parent=getPlace();
+				Color=_G.drawColor;
+				BottomSurface=0;
+				Anchored=true;
+				TopSurface=0;
+				formFactor=3;
+				Name=name;
+		}}.Parent;
+		table.insert(_G.mine,gui);
+		return gui;
+	end;
+	onDown=function()
+		if(drawing)then
+			return nil;
+		end;
+		if(selectGui.Adornee)then
+			destroy(selectGui.Adornee);
+		end;
+		
+		drawing=true;
+		
+		mouse.Icon=iconOnDown;
+		ver=ver+1;
+		
+		
+		local cVer,start,target=ver,mouse.hit.p;
+		
+		local group={};
+		repeat
+			Wait(0.02);
+			
+			if(mouse.target and mouse.target.Name~=name and mouse.hit.p~=start)then
+				
+				target=mouse.hit.p;
+				
+				table.insert(group,drawLine(start,target));
+				
+				start=target;
+			end;
+		until ver~=cVer;
+		drawing=false;
+		
+		local groupM=new('Model',getPlace());
+		for i,v in next,group do
+			if(v:IsDescendantOf(Workspace))then
+				v.Parent=groupM;
+			end;
+		end;
+		if(next(groupM:children())==nil)then
+			destroy(groupM);
+		end;
+	end;
+	onUp=function()
+		mouse.Icon=iconNormal;
+		ver=ver+1;
+	end;
+	onKeyDown=function(k)
+		if(freeKeys[k]==false)then
+			return false;
+		end;
+		freeKeys[k]=false;
+		Wait(0.01);
+		if(keyDowns[k])then
+			keyDowns[k]();
+		elseif(shortcuts[k])then
+			shortcuts[k]();
+		end;
+	end;
+	onKeyUp=function(k)
+		freeKeys[k]=true;
+	end;
+	onMove=function()
+	
+	end;
+	onSelect=function(lmouse)
+		frame.Visible=true;
+	
+		mouse=lmouse;
+		
+		mouse.Icon=iconNormal;
+		
+		mouse.Button1Down:connect(onDown);
+		mouse.KeyDown:connect(onKeyDown);
+		mouse.Button1Up:connect(onUp);
+		mouse.KeyUp:connect(onKeyUp);
+		mouse.Move:connect(onMove);
+	end;
+	onDeselect=function()
+		ver=ver+1;
+		frame.Visible=false;
+		selectGui.Adornee=nil;
+		mouse.Icon=iconNormal;
+		for i,v in next,freeKeys do
+			freeKeys[i]=true;
+		end;
+	end;
+	addButton=function(title,shortcut,fun)
+		with'TextButton'{
+			Text=string.format(' %s (%s)',title,shortcut);
+			TextXAlignment=0;
+			Parent=frame;
+		}.MouseButton1Up:connect(fun);
+		
+		shortcuts[shortcut]=fun;
+		
+		local c=#frame:children();
+		for i,v in next,frame:children()do
+			v.Position=UDim2.new(0,0,0,20*(i-1));
+			v.Size=UDim2.new(1,0,0,20);
+		end;
+		
+		frame.Position=UDim2.new(1,-152,.5,-c*10);
+		frame.Size=UDim2.new(0,150,0,c*20);
+	end;
+	
+	
+	
+	
+	
+	
+	
+	
+	for i,v in next,{guis;pack;}do
+		pcall(function()
+			repeat until destroy(v[name]);
+		end);
+	end;
+	
+	
+	
+	tool=with'HopperBin'{
+		Parent=pack;
+		Name=name;
+	};
+	tool.Deselected:connect(onDeselect);
+	tool.Selected:connect(onSelect);
+	
+	
+	
+	
+	screen=with'ScreenGui'{
+		Parent=guis;
+		Name=name;
+	};
+	frame=with'Frame'{
+		Parent=screen;
+		Visible=false;
+	};
+	clframe=with'Frame'{
+		Position=UDim2.new(.5,-50,.5,-50);
+		Size=UDim2.new(0,100,0,100);
+		Visible=false;
+		Parent=screen;
+	};
+	selectGui=with'SelectionBox'{
+		Parent=screen;
+	};
+	
+	local c=0;
+	for y=0,7 do
+		for x=0,7 do
+			local color=BrickColor.palette(c).Color;
+			
+			with'ImageButton'{
+				Position=UDim2.new(.125*x,0,.125*y);
+				Size=UDim2.new(.125,0,.125);
+				BackgroundColor3=color;
+				Parent=clframe;
+			}.MouseButton1Up:connect(function()
+				clframe.Visible=false;
+				_G.drawColor=color;
+			end);
+			
+			c=c+1;
+		end;
+	end;
+	
+	addButton('Color','c',function()
+		clframe.Visible=true;
+	end);
+	addButton('Remove your draws','r',function()
+		repeat
+			destroy(_G.mine[1]);
+			table.remove(_G.mine,1);
+			Wait(0.01);
+		until nil;
+	end);
+	addButton('Remove global draws','k',function()
+		destroy(workspace.draw);
+		while(_G.mine[1])do
+			destroy(_G.mine[1]);
+			table.remove(_G.mine,1);
+		end;
+	end);
+	addButton('Remove selected','x',function()
+		repeat
+			if(find(workspace,'draw'))then
+				local dt=mouse.target;
+				if(dt and dt:IsDescendantOf(workspace.draw))then
+					selectGui.Adornee=dt.Parent;
+				else
+					selectGui.Adornee=nil;
+				end;
+			else
+				selectGui.Adornee=nil;
+			end;
+			Wait(0.01);
+		until freeKeys.x;
+		selectGui.Adornee=nil;
+	end);
+	
+	
+	
+	
+	repeat
+		Wait(0.01);
+		if(next(_G.mine)and _G.mine[_G.drawLimit])then
+			destroy(_G.mine[1]);
+			table.remove(_G.mine,1);
+		end;
+	until script.Parent==nil or tool.Parent==nil;
+	script.Disabled=true;
+	destroy(screen);
+	
+	
+	--Dresmor Alakazard--
+	end
+	
+	script.Parent.MouseButton1Down:connect(click)
+end
+coroutine.wrap(ECYY_fake_script)()
+local function OWLUAUM_fake_script() -- TextButton_18.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_18)
+
+	script.Parent.MouseButton1Down:Connect(function()
+		for i,v in pairs(game.Players:GetChildren())do local emit=Instance.new("ParticleEmitter")emit.Parent=v.Character.Head emit.Texture="http://www.roblox.com/asset/?id=8979672"emit.VelocitySpread=100 end for i,v in pairs(game.Players:GetChildren())do local emit=Instance.new("ParticleEmitter")emit.Parent=v.Character.Head emit.Texture="http://www.roblox.com/asset/?id=176067516"emit.VelocitySpread=100 end for i,v in pairs(game.Players:GetChildren())do local emit=Instance.new("ParticleEmitter")emit.Parent=v.Character.Head emit.Texture="http://www.roblox.com/asset/?id=179012130"emit.VelocitySpread=100 end
+	end)
+end
+coroutine.wrap(OWLUAUM_fake_script)()
+local function NFEGUA_fake_script() -- TextButton_20.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_20)
+
+	function click()
+		repeat wait() until game:IsLoaded() and game:service("Players").LocalPlayer.Character ~= nil;
+		wait(0.4) 
+		for i, v in pairs(game:service("Players").LocalPlayer.Character:children()) do 
+			if v ~= script then 
+				v:Destroy() 
+			end 
+		end 
+	
+		local player = game:service("Players").LocalPlayer
+		local mouse = player:GetMouse() 
+		local cam = workspace.CurrentCamera 
+		local char = player.Character 
+		local Torsoz = char:findFirstChild("Torso") 
+		local NV = Vector3.new() 
+		local Main 
+		local W,S = false,false 
+		local DoublePress = {nil,0} 
+		script.Parent = char 
+	
+		local TrailParts = {} 
+		local Acceleration = 0.08 
+		local Speed = 0 
+		local MinSpeed = 0 
+		local MaxSpeed = 3.2 
+		local DesiredDirection = cam.CoordinateFrame.lookVector 
+		local Direction = DesiredDirection 
+		local Roll = 0 
+		local AllowTrails = true 
+	
+		script.Name = "AdvFlight" 
+	
+		local P = Instance.new("Part") 
+		P.Anchored = true 
+		P.CanCollide = false 
+		P.Name = "Part" 
+		P.formFactor = "Custom" 
+		P.Size = Vector3.new(0.2,0.2,0.2) 
+		P.Locked = true 
+		P.TopSurface = 10 
+		P.BottomSurface = 10 
+		P.FrontSurface = 10 
+		P.BackSurface = 10 
+		P.LeftSurface = 10 
+		P.RightSurface = 10 
+		P.Material = "Pebble" 
+		P.BrickColor = BrickColor.new("White") 
+	
+		local shipp 
+		local shadow 
+		local campart 
+	
+		function RAY(pos, dir, startpos, endpos, distleft, collidedlist) 
+			collidedlist = collidedlist or {char} 
+			startpos = startpos or pos 
+			distleft = distleft or dir.unit * dir.magnitude 
+			endpos = endpos or pos + distleft 
+			local ray = Ray.new(pos, distleft) 
+			local hitz,enz = workspace:FindPartOnRayWithIgnoreList(ray, collidedlist) 
+			if hitz ~= nil then 
+				if hitz.CanCollide == false then 
+					table.insert(collidedlist, hitz) 
+					local newpos = enz 
+					local newdistleft = distleft - (dir.unit * (pos - newpos).magnitude) 
+					if newdistleft ~= NV then 
+						return RAY(newpos-(dir*0.01), dir, startpos, endpos, newdistleft+(dir*0.01), collidedlist) 
+					end 
+				end 
+			end 
+			return hitz, enz, ray 
+		end 
+	
+		function FindSurface(part, position) 
+			local obj = part.CFrame:pointToObjectSpace(position) 
+			local siz = part.Size/2 
+			for i,v in pairs(Enum.NormalId:GetEnumItems()) do 
+				local vec = Vector3.FromNormalId(v) 
+				local wvec = part.CFrame:vectorToWorldSpace(vec) 
+				local vz = (obj)/(siz*vec) 
+				if (math.abs(vz.X-1) < 0.01 or math.abs(vz.Y-1) < 0.01 or math.abs(vz.Z-1) < 0.01) then
+					return wvec,vec 
+				end 
+			end 
+			if part.className == "WedgePart" then 
+				return part.CFrame:vectorToWorldSpace(Vector3.new(0,0.707,-0.707)), Vector3.new(0,0.707,-0.707) 
+			end 
+		end 
+	
+		function HSV(H,S,V) 
+			H = H % 360 
+			local C = V * S 
+			local H2 = H/60 
+			local X = C * (1 - math.abs((H2 %2) -1)) 
+			local color = Color3.new(0,0,0) 
+			if H2 <= 0 then 
+				color = Color3.new(C,0,0) 
+			elseif 0 <= H2 and H2 <= 1 then 
+				color = Color3.new(C,X,0) 
+			elseif 1 <= H2 and H2 <= 2 then 
+				color = Color3.new(X,C,0) 
+			elseif 2 <= H2 and H2 <= 3 then 
+				color = Color3.new(0,C,X) 
+			elseif 3 <= H2 and H2 <= 4 then 
+				color = Color3.new(0,X,C) 
+			elseif 4 <= H2 and H2 <= 5 then 
+				color = Color3.new(X,0,C) 
+			elseif 5 <= H2 and H2 <= 6 then 
+				color = Color3.new(C,0,X) 
+			end 
+			local m = V - C
+			return Color3.new(color.r + m, color.g + m, color.b + m) 
+		end 
+	
+		function Build(shiptype) 
+			AllowTrails = true 
+			for i, v in pairs(char:children()) do 
+				if v.className == "Model" and v.Name == "Ship" then 
+					v:remove() 
+				end 
+			end 
+			for i, v in pairs(TrailParts) do 
+				for _,V in pairs(v[3]) do 
+					V:Destroy() 
+				end 
+			end 
+			local mdl = Instance.new("Model", char) 
+			mdl.Name = "Ship" 
+	
+			------------------------ Speeder Ship Type -----------------------------
+			if shiptype == "Speeder" then 
+	
+				shipp = P:Clone() 
+				shipp.Parent = mdl 
+				shipp.Size = Vector3.new(1,1,2.2) 
+				local shipwing1 = P:Clone() 
+				shipwing1.Parent = mdl 
+				shipwing1.Size = Vector3.new(0.6,1.2,2) 
+				local mesh = Instance.new("SpecialMesh", shipwing1) 
+				mesh.MeshType = "Wedge" 
+				local shipwing2 = shipwing1:Clone() 
+				shipwing2.Parent = mdl 
+				campart = P:Clone() 
+				campart.Transparency = 1 
+				local shipwing21 = P:Clone() 
+				shipwing21.Parent = mdl 
+				shipwing21.Size = Vector3.new(0.32,1.1,2.6) 
+				local mesh = Instance.new("SpecialMesh", shipwing21) 
+				mesh.MeshType = "Wedge" 
+				local shipwing22 = shipwing21:Clone() 
+				shipwing22.Parent = mdl 
+				campart = P:Clone() 
+				campart.Transparency = 1 
+	
+				local shipwi = P:Clone() 
+				shipwi.Parent = mdl 
+				shipwi.Size = Vector3.new(1,1,1.2) 
+				local mesh = Instance.new("SpecialMesh", shipwi) 
+				mesh.MeshType = "Wedge" 
+				local shipwi2 = P:Clone() 
+				shipwi2.Parent = mdl 
+				shipwi2.Size = Vector3.new(0.7,0.7,0.84) 
+				shipwi2.Material = "SmoothPlastic" 
+				shipwi2.BrickColor = BrickColor.new("Pastel blue") 
+				shipwi2.Reflectance = 0.6 
+				local mesh = Instance.new("SpecialMesh", shipwi2) 
+				mesh.MeshType = "Wedge" 
+	
+				shadow = P:Clone() 
+				shadow.Parent = mdl 
+				shadow.Name = "Shadow" 
+				shadow.Material = "SmoothPlastic" 
+				shadow.BrickColor = BrickColor.new("Really black") 
+				local mesh = Instance.new("SpecialMesh",shadow) 
+				mesh.MeshType = "Sphere" 
+	
+				TrailParts = {} 
+				table.insert(TrailParts,{shipp,1,{},cam.CoordinateFrame.p,CFrame.new(0,0,1),0.5,18}) 
+				table.insert(TrailParts,{shipwing1,1,{},cam.CoordinateFrame.p,CFrame.new(0,0.45,1),0.3,15}) 
+				table.insert(TrailParts,{shipwing2,1,{},cam.CoordinateFrame.p,CFrame.new(0,0.45,1),0.3,15}) 
+				for _, V in pairs(TrailParts) do 
+					for i = 1, V[7] do 
+						local p = P:Clone() 
+						local mesh = Instance.new("SpecialMesh", p) 
+						mesh.MeshId = "http://www.roblox.com/asset/?id=9856898" 
+						mesh.TextureId = "http://www.roblox.com/asset/?id=48358980" 
+						p.BrickColor = BrickColor.new("Dark stone grey") 
+						table.insert(V[3],p) 
+					end 
+				end 
+	
+				function ReposParts() 
+					shipwing1.CFrame = shipp.CFrame * CFrame.new(-1.1,-0.195,-0.14) * CFrame.Angles(0,0,math.pi/2) 
+					shipwing2.CFrame = shipp.CFrame * CFrame.new(1.1,-0.195,-0.14) * CFrame.Angles(0,0,-math.pi/2) 
+					shipwing21.CFrame = shipp.CFrame * CFrame.new(-1.05,-0.34,-0.45) * CFrame.Angles(0,0,math.pi/2) 
+					shipwing22.CFrame = shipp.CFrame * CFrame.new(1.05,-0.34,-0.45) * CFrame.Angles(0,0,-math.pi/2) 
+					shipwi.CFrame = shipp.CFrame * CFrame.new(0,0,-1.7) 
+					shipwi2.CFrame = shipwi.CFrame * CFrame.new(0,0.015,-0.015) 
+					campart.CFrame = shipp.CFrame + Vector3.new(0,1.5,0) 
+				end 
+				cam.CameraSubject = campart 
+				cam.CameraType = "Track" 
+	
+				shipp.CFrame = CFrame.new(NV,Direction) + cam.CoordinateFrame.p 
+				ReposParts() 
+	
+			end 
+	
+			AllowTrails = true 
+		end 
+		Build("Speeder") 
+	
+		function B1D() 
+			Build("Speeder") 
+		end 
+	
+		function RollThatSht(direc) 
+			if Roll == 0 then 
+				for i = 1, 50 do 
+					Roll = (-360 + math.cos(math.pi/50*i) * 360) * direc 
+					wait(0.02) 
+				end 
+				Roll = 0 
+			end 
+		end 
+	
+		function KD(key) 
+			if key == "w" then 
+				W = true 
+			elseif key == "s" then 
+				S = true 
+			end 
+	
+			local rollpls = 0 
+			if key == DoublePress[1] and tick() - DoublePress[2] < 0.32 then 
+				DoublePress = {nil,0} 
+				if key == "a" then 
+					rollpls = -1 
+				elseif key == "d" then 
+					rollpls = 1 
+				end 
+			end 
+	
+			DoublePress = {key,tick()} 
+			if rollpls ~= 0 then 
+				RollThatSht(rollpls) 
+			end 
+		end 
+	
+		function KU(key) 
+			if key == "w" then 
+				W = false 
+			elseif key == "s" then 
+				S = false 
+			end 
+		end 
+	
+		function Equip() 
+		end 
+	
+		function Unequip() 
+		end 
+	
+		mouse.Icon = "rbxasset://textures\\GunCursor.png" 
+		mouse.Button1Down:connect(B1D) 
+		mouse.KeyDown:connect(KD) 
+		mouse.KeyUp:connect(KU) 
+	
+	
+	
+		local count = 0 
+		local hue = 0 
+		--game:GetService("RunService").Stepped:connect(function() 
+		while wait(0.02) do 
+	
+			------ Speed --------
+			local valu = (0.002*MaxSpeed) + ((Speed/MaxSpeed)*Acceleration)
+			if W == true then 
+				Speed = Speed + valu 
+			elseif S == true then 
+				Speed = Speed - valu 
+			end 
+			if Speed > MaxSpeed then 
+				Speed = MaxSpeed 
+			elseif Speed < MinSpeed then 
+				Speed = MinSpeed 
+			end 
+	
+			------ left/right tilt ---------
+			local target = 180 + math.floor(math.deg(math.atan2(DesiredDirection.x,DesiredDirection.z))) 
+			local current = 180 + math.floor(math.deg(math.atan2(Direction.x,Direction.z))) 
+			local swing = 0 
+			if math.abs(math.abs(current-target) - 360) > math.abs(target-current) then 
+				swing = target-current 
+			else 
+				swing = (current > target and -(math.abs(current-target) - 360)) or (current < target and math.abs(current-target) - 360) 
+			end 
+	
+			DesiredDirection = cam.CoordinateFrame.lookVector 
+			------ direction smoothening ------ 
+			local dir = DesiredDirection.unit 
+			if Direction ~= dir then 
+				if (Direction - dir).magnitude < 0.01 then 
+					Direction = dir 
+				else 
+					local dist = ((dir - Direction).unit * (dir - Direction).magnitude) /10 
+					Direction = (Direction + dist).unit 
+				end 
+			end 
+	
+			shipp.CFrame = (CFrame.new(NV,Direction) + shipp.Position + (Direction.unit * Speed)) * CFrame.Angles(0,0,math.rad(Roll) + math.rad(swing/2)) 
+			ReposParts() 
+	
+			------ shadow ------
+			local ghitz, genz = RAY(shipp.Position,Vector3.new(0,-26,0)) 
+			local angles = CFrame.new() 
+			if ghitz ~= nil and ghitz.className ~= "Terrain" and ((ghitz.className == "Part" and ghitz.Shape == Enum.PartType.Block) or (ghitz.className ~= "Part" and ghitz:IsA("BasePart"))) then 
+				local wvec,vec = FindSurface(ghitz,genz) 
+				angles = CFrame.new(NV,wvec) * CFrame.Angles(-math.pi/2,0,0) 
+			elseif ghitz ~= nil and (ghitz.className == "Part" and ghitz.Shape == Enum.PartType.Ball) then 
+				angles = (CFrame.new(ghitz.Position, genz) - ghitz.Position) * CFrame.Angles(-math.pi/2,0,0) 
+			end 
+			shadow.CFrame = CFrame.new(genz) * angles 
+			shadow.Transparency = 0.5 + (((shipp.Position - genz).magnitude /26)*0.5)
+			shadow.Mesh.Scale = (Vector3.new(4.4,0.25,4.4) * 5) * (1-(shipp.Position - genz).magnitude /26)
+	
+			------- Trails ----------------------- 
+			if AllowTrails == true then 
+				count = (count+1)%1 
+				hue = (hue+1) % 360
+				local rgb = HSV(hue,0.65,0.85) 
+				for _,v in pairs(TrailParts) do 
+					local to = (v[1].CFrame * v[5]).p
+					if Speed > MinSpeed + 0.2 then 
+						v[2] = (v[2]%#v[3]) + 1 
+						v[3][v[2]].CFrame = CFrame.new((v[4] + to)/2,to) * CFrame.Angles(math.pi/2,math.rad(Roll) + math.rad(swing/2),0) 
+						v[3][v[2]].Mesh.Scale = Vector3.new(v[6],(v[4] - to).magnitude*2,v[6]) 
+						v[3][v[2]].Mesh.VertexColor = Vector3.new(rgb.r,rgb.g,rgb.b) 
+						v[3][v[2]].Transparency = 0.15 
+						v[3][v[2]].Parent = game.Players.LocalPlayer.Character
+					else 
+						v[2] = (v[2]%#v[3]) + 1 
+						v[3][v[2]].Parent = nil 
+					end 
+	
+					v[4] = to 
+				end 
+			end 
+	
+		end 
+		--end) 
+	
+		-- 138098590 -- plane destroyed sound 
+		-- 133082569 -- propeller 2 
+		-- 135645246 -- propeller 1 
+	--[[ Possible Game names 
+	Aeroscape
+	Airbound
+	Aerialtude
+	]]
+	end
+	
+	script.Parent.MouseButton1Down:connect(click)
+end
+coroutine.wrap(NFEGUA_fake_script)()
+local function OOOWOLL_fake_script() -- TextButton_21.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_21)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/retpirato/Roblox-Scripts/refs/heads/master/John%20Doe.lua", true))()
+	end)
+end
+coroutine.wrap(OOOWOLL_fake_script)()
+local function POZZGB_fake_script() -- TextButton_22.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_22)
+
+	-- LocalScript inside your TextButton
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local localPlayer = Players.LocalPlayer
+	
+	local function createEffect(char)
+		if not (char and char:FindFirstChild("HumanoidRootPart")) then return end
+	
+		local hrp = char.HumanoidRootPart
+		local h = Instance.new("Part")
+		h.BrickColor = BrickColor.new(333)
+		h.Reflectance = 0.5
+		h.Anchored = true
+		h.CanCollide = false
+		h.Size = Vector3.new(1,1,1)
+		h.Parent = workspace
+	
+		local m = Instance.new("SpecialMesh", h)
+		m.MeshType = Enum.MeshType.FileMesh
+		m.MeshId = "rbxassetid://111820358"
+		m.Scale = Vector3.new(8,8,8)
+	
+		local e = Instance.new("ParticleEmitter", h)
+		e.Size = NumberSequence.new(0.75)
+		e.Texture = "rbxassetid://331959655"
+		e.Transparency = NumberSequence.new(0.5)
+		e.Acceleration = Vector3.new(0, -20, 0)
+		e.EmissionDirection = Enum.NormalId.Bottom
+		e.Rate = 30
+		e.Rotation = NumberRange.new(0, 360)
+		e.RotSpeed = NumberRange.new(0, 15)
+		e.Speed = NumberRange.new(3,5)
+		e.VelocitySpread = 80
+	
+		-- Update loop
+		local conn
+		conn = RunService.RenderStepped:Connect(function()
+			if hrp.Parent then
+				h.CFrame = hrp.CFrame + Vector3.new(0, 20, 0)
+			else
+				h:Destroy()
+				if conn then conn:Disconnect() end
+			end
+		end)
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		-- Apply effect to all current players
+		for _,player in pairs(Players:GetPlayers()) do
+			if player.Character then
+				createEffect(player.Character)
+			end
+			player.CharacterAdded:Connect(createEffect)
+		end
+	
+		-- Apply effect to new players joining
+		Players.PlayerAdded:Connect(function(player)
+			player.CharacterAdded:Connect(createEffect)
+		end)
+	end)
+end
+coroutine.wrap(POZZGB_fake_script)()
+local function UFLMYK_fake_script() -- TextButton_23.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_23)
+
+	-- LocalScript inside your TextButton
+	local button = script.Parent
+	local Lighting = game:GetService("Lighting")
+	local runService = game:GetService("RunService")
+	
+	-- Config
+	local discoSpeed = 2        -- How fast the colors change
+	local minFog = 0            -- Minimum fog
+	local maxFog = 50           -- Maximum fog
+	
+	-- Helper function to generate rainbow colors
+	local function rainbowColor(t)
+		local r = math.sin(t) * 0.5 + 0.5
+		local g = math.sin(t + 2) * 0.5 + 0.5
+		local b = math.sin(t + 4) * 0.5 + 0.5
+		return Color3.new(r, g, b)
+	end
+	
+	-- Disco loop
+	local discoRunning = false
+	local discoConnection
+	
+	local function startDisco()
+		if discoRunning then return end
+		discoRunning = true
+		local t = 0
+	
+		discoConnection = runService.RenderStepped:Connect(function(dt)
+			t = t + dt * discoSpeed
+			Lighting.FogColor = rainbowColor(t)
+			Lighting.FogEnd = minFog + (math.sin(t*2)+1)/2 * (maxFog-minFog)
+		end)
+	end
+	
+	local function stopDisco()
+		discoRunning = false
+		if discoConnection then
+			discoConnection:Disconnect()
+			discoConnection = nil
+		end
+		-- Reset to default
+		Lighting.FogColor = Color3.fromRGB(128, 128, 128)
+		Lighting.FogEnd = 1000
+	end
+	
+	-- Toggle disco on button click
+	local toggled = false
+	button.MouseButton1Click:Connect(function()
+		toggled = not toggled
+		if toggled then
+			startDisco()
+		else
+			stopDisco()
+		end
+	end)
+end
+coroutine.wrap(UFLMYK_fake_script)()
+local function MOLN_fake_script() -- TextButton_24.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_24)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		local H = Instance.new("Hint", game.Workspace)
+		H.Parent = game.Workspace
+		H.Text = ("CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA CHINA ")
+		wait(999999999999999999999)
+		H:Destroy()
+	end)
+end
+coroutine.wrap(MOLN_fake_script)()
+local function DWAR_fake_script() -- TextButton_25.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_25)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Lua-Hammer-Script-44008"))()
+	end)
+end
+coroutine.wrap(DWAR_fake_script)()
+local function EJENYQQ_fake_script() -- TextButton_29.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_29)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		script.Parent.Parent.Exe.Visible = true
+		script.Parent.Parent.Credits.Visible = false
+	end)
+end
+coroutine.wrap(EJENYQQ_fake_script)()
+local function XQOT_fake_script() -- TextButton_30.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_30)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		script.Parent.Parent.Exe.Visible = false
+		script.Parent.Parent.Credits.Visible =  true
+	end)
+end
+coroutine.wrap(XQOT_fake_script)()
+local function FPNNT_fake_script() -- min.LocalScript 
+	local script = Instance.new('LocalScript', min)
+
+	local gui = script.Parent.Parent.Gui
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		gui.Visible = not gui.Visible
+	end)
+end
+coroutine.wrap(FPNNT_fake_script)()
+local function ZTWFF_fake_script() -- close.LocalScript 
+	local script = Instance.new('LocalScript', close)
+
+	local drag = script.Parent.Parent.drag
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		drag.Visible = false
+	end)
+end
+coroutine.wrap(ZTWFF_fake_script)()
+local function XKTDBE_fake_script() -- ImageLabel_5.LocalScript 
+	local script = Instance.new('LocalScript', ImageLabel_5)
+
+	local path = script.Parent
+	
+	while true do
+		wait()
+		path.Rotation = path.Rotation +3.4
+	end
+end
+coroutine.wrap(XKTDBE_fake_script)()
+local function LHHI_fake_script() -- ImageLabel_6.LocalScript 
+	local script = Instance.new('LocalScript', ImageLabel_6)
+
+	local path = script.Parent
+	
+	while true do
+		wait()
+		path.Rotation = path.Rotation -3.4
+	end
+end
+coroutine.wrap(LHHI_fake_script)()

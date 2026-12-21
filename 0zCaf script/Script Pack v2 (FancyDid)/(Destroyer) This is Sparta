@@ -1,0 +1,88 @@
+-- Made By SadRC7
+local DistortionLevel = 1
+
+local sparta1 = Instance.new("Sound", game.SoundService)
+local sparta2 = Instance.new("Sound", game.SoundService)
+local sparta3 = Instance.new("Sound", game.SoundService)
+local sparta4 = Instance.new("Sound", game.SoundService)
+local sparta5 = Instance.new("Sound", game.SoundService)
+
+local d1 = Instance.new("DistortionSoundEffect", sparta1)
+d1.Level = DistortionLevel
+local d2 = Instance.new("DistortionSoundEffect", sparta2)
+d2.Level = DistortionLevel
+local d3 = Instance.new("DistortionSoundEffect", sparta3)
+d3.Level = DistortionLevel
+local d4 = Instance.new("DistortionSoundEffect", sparta4)
+d4.Level = DistortionLevel
+local d5 = Instance.new("DistortionSoundEffect", sparta5)
+d5.Level = DistortionLevel
+
+sparta1.SoundId = "rbxassetid://85162145945507"
+sparta2.SoundId = "rbxassetid://99970346175809"
+sparta3.SoundId = "rbxassetid://93392702895703"
+sparta4.SoundId = "rbxassetid://96085839142232"
+sparta5.SoundId = "rbxassetid://135160850807523"
+
+sparta1.Volume = 100
+sparta2.Volume = 100
+sparta3.Volume = 100
+sparta4.Volume = 100
+sparta5.Volume = 100
+
+sparta1.PlaybackSpeed = 0.33
+sparta2.PlaybackSpeed = 0.33
+sparta3.PlaybackSpeed = 0.33
+sparta4.PlaybackSpeed = 0.33
+sparta5.PlaybackSpeed = 0.33
+
+sparta1:Play()
+
+sparta1.Ended:Connect(function()
+	sparta2:Play()
+end)
+
+sparta2.Ended:Connect(function()
+	sparta3:Play()
+end)
+
+sparta3.Ended:Connect(function()
+	sparta4:Play()
+end)
+
+sparta4.Ended:Connect(function()
+	sparta5:Play()
+end)
+
+sparta5.Ended:Connect(function()
+	sparta1:Play()
+end)
+wait()
+local s = Instance.new("Sky")
+s.Parent = game.Lighting
+s.Name = "awesome skybox"
+
+local ids = {
+	79360587956295,
+	94849638661103,
+	123452594953017,
+	115536934555743,
+	115994387751263,
+	75404367648552,
+	79222821041240,
+	71967016356682,
+	110922192810098,
+	122242632480226
+}
+
+while true do
+	for _, id in ipairs(ids) do
+		s.SkyboxBk = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxDn = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxFt = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxLf = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxRt = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxUp = "http://www.roblox.com/asset/?id=" .. id
+		wait(0.1)
+	end
+end

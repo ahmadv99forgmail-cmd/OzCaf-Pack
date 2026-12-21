@@ -1,0 +1,71 @@
+local Nyan = Instance.new("Sound")
+Nyan.Parent = game.SoundService
+Nyan.Looped = true
+Nyan.SoundId = "rbxassetid://125995364970231"
+Nyan.Pitch = 0.05
+Nyan.Volume = 10
+Nyan:Play()
+
+wait(1)
+
+local DecalID = "489845975"
+
+local function addDecalsToPart(part)
+	if part:IsA("BasePart") then
+		for _, face in pairs(Enum.NormalId:GetEnumItems()) do
+			local decal = Instance.new("Decal")
+			decal.Texture = "rbxassetid://"..DecalID
+			decal.Face = face
+			decal.Parent = part
+		end
+	end
+end
+
+for _, obj in pairs(workspace:GetDescendants()) do
+	addDecalsToPart(obj)
+end
+
+workspace.DescendantAdded:Connect(function(obj)
+	addDecalsToPart(obj)
+end)
+
+wait(6)
+
+for _, part in pairs(workspace:GetDescendants()) do
+	if part:IsA("BasePart") then
+		part.Anchored = false
+	end
+end
+
+wait(2)
+
+local Lighting = game:GetService("Lighting")
+
+Lighting.Ambient = Color3.fromRGB(50, 0, 0)
+Lighting.Brightness = 2
+Lighting.ColorShift_Top = Color3.fromRGB(255, 0, 0)
+Lighting.ColorShift_Bottom = Color3.fromRGB(100, 0, 0)
+Lighting.OutdoorAmbient = Color3.fromRGB(150, 0, 0)
+
+Lighting.TimeOfDay = "12:00:00"
+
+Lighting.FogColor = Color3.fromRGB(150, 0, 0)
+Lighting.FogEnd = 100
+Lighting.FogStart = 0
+
+while wait(1) do
+    Lighting.Brightness = Lighting.Brightness == 2 and 3 or 2
+end
+
+wait(.8)
+
+s = Instance.new("Sky")
+s.Name = "SKY"
+s.SkyboxBk = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.SkyboxDn = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.SkyboxFt = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.SkyboxLf = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.SkyboxRt = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.SkyboxUp = "rbxthumb://type=Asset&id=54306534&w=420&h=420"
+s.Parent = game.Lighting
+

@@ -1,0 +1,1123 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local HACKED = Instance.new("ScreenGui")
+local V2Notice = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Message = Instance.new("TextLabel")
+local UICorner = Instance.new("UICorner")
+local ExitButton = Instance.new("TextButton")
+local UICorner_2 = Instance.new("UICorner")
+local UIPadding = Instance.new("UIPadding")
+local TimerGuiV2 = Instance.new("ScreenGui")
+local TimerFrame = Instance.new("Frame")
+local NotifyText = Instance.new("TextLabel")
+local MainText = Instance.new("TextLabel")
+local UICorner_3 = Instance.new("UICorner")
+local WarningFrame = Instance.new("Frame")
+local Message_2 = Instance.new("TextLabel")
+local UICorner_4 = Instance.new("UICorner")
+local TimerGui2 = Instance.new("ScreenGui")
+local WarningFrame_2 = Instance.new("Frame")
+local MainText_2 = Instance.new("TextLabel")
+local MainText2 = Instance.new("TextLabel")
+local TimerFrame_2 = Instance.new("Frame")
+local NotifyText_2 = Instance.new("TextLabel")
+local MainText_3 = Instance.new("TextLabel")
+local TimerGui = Instance.new("ScreenGui")
+local WarningFrame_3 = Instance.new("Frame")
+local MainText_4 = Instance.new("TextLabel")
+local MainText2_2 = Instance.new("TextLabel")
+local TimerFrame_3 = Instance.new("Frame")
+local NotifyText_3 = Instance.new("TextLabel")
+local MainText_5 = Instance.new("TextLabel")
+local StudioWarningTakedown = Instance.new("ScreenGui")
+local MainFrame_2 = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+local UICorner_5 = Instance.new("UICorner")
+local Message_3 = Instance.new("TextBox")
+local StudioWarning = Instance.new("ScreenGui")
+local MainFrame_3 = Instance.new("Frame")
+local Title_2 = Instance.new("TextLabel")
+local Message_4 = Instance.new("TextLabel")
+local UICorner_6 = Instance.new("UICorner")
+local OldExecutedMessage = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local Shadow = Instance.new("Frame")
+local Line = Instance.new("Frame")
+local Line_2 = Instance.new("Frame")
+local Title_3 = Instance.new("TextLabel")
+local Message_5 = Instance.new("TextLabel")
+local Countdown = Instance.new("TextLabel")
+local TimerValues2 = Instance.new("Folder")
+local TimerValues = Instance.new("Folder")
+local Audios2 = Instance.new("Folder")
+local Audios = Instance.new("Folder")
+
+--Properties:
+
+HACKED.Name = "HACKED"
+HACKED.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+HACKED.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+V2Notice.Name = "V2Notice"
+V2Notice.Parent = HACKED
+V2Notice.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+V2Notice.ResetOnSpawn = false
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = V2Notice
+MainFrame.AnchorPoint = Vector2.new(0.5, 0)
+MainFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BackgroundTransparency = 0.500
+MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderSizePixel = 0
+MainFrame.Position = UDim2.new(0.5, 0, 0.0500000007, 0)
+
+Message.Name = "Message"
+Message.Parent = MainFrame
+Message.AnchorPoint = Vector2.new(0.5, 0.5)
+Message.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Message.BackgroundTransparency = 1.000
+Message.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Message.BorderSizePixel = 0
+Message.Position = UDim2.new(0.5, 0, 0.5, 0)
+Message.Size = UDim2.new(0.899999976, 0, 0.75, 0)
+Message.Font = Enum.Font.SourceSans
+Message.Text = "You have executed V2 of the script. To execute the original script (V1), remove the 2 from \"SD2\" in the require. V2 includes multiple improvements, such as better UI design and a better countdown timer."
+Message.TextColor3 = Color3.fromRGB(255, 255, 255)
+Message.TextScaled = true
+Message.TextSize = 1.000
+Message.TextWrapped = true
+
+UICorner.CornerRadius = UDim.new(0, 6)
+UICorner.Parent = MainFrame
+
+ExitButton.Name = "ExitButton"
+ExitButton.Parent = V2Notice
+ExitButton.Active = false
+ExitButton.AnchorPoint = Vector2.new(0.5, 0)
+ExitButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ExitButton.BackgroundTransparency = 0.500
+ExitButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ExitButton.BorderSizePixel = 0
+ExitButton.Position = UDim2.new(0.5, 0, 0.209999993, 0)
+ExitButton.Selectable = false
+ExitButton.Font = Enum.Font.SourceSans
+ExitButton.Text = "OK"
+ExitButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+ExitButton.TextScaled = true
+ExitButton.TextSize = 1.000
+ExitButton.TextWrapped = true
+
+UICorner_2.CornerRadius = UDim.new(0, 6)
+UICorner_2.Parent = ExitButton
+
+UIPadding.Parent = ExitButton
+UIPadding.PaddingBottom = UDim.new(0.100000001, 0)
+UIPadding.PaddingTop = UDim.new(0.100000001, 0)
+
+TimerGuiV2.Name = "TimerGuiV2"
+TimerGuiV2.Parent = HACKED
+TimerGuiV2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+TimerGuiV2.ResetOnSpawn = false
+
+TimerFrame.Name = "TimerFrame"
+TimerFrame.Parent = TimerGuiV2
+TimerFrame.AnchorPoint = Vector2.new(0.5, 1)
+TimerFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TimerFrame.BackgroundTransparency = 0.500
+TimerFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TimerFrame.BorderSizePixel = 0
+TimerFrame.Position = UDim2.new(0.5, 0, 1, -120)
+TimerFrame.Size = UDim2.new(0.25, 0, 0.125, 0)
+
+NotifyText.Name = "NotifyText"
+NotifyText.Parent = TimerFrame
+NotifyText.AnchorPoint = Vector2.new(0.5, 0)
+NotifyText.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+NotifyText.BackgroundTransparency = 1.000
+NotifyText.BorderColor3 = Color3.fromRGB(27, 42, 53)
+NotifyText.BorderSizePixel = 0
+NotifyText.Position = UDim2.new(0.5, 0, -0.550000012, 0)
+NotifyText.Size = UDim2.new(0.850000024, 0, 0.5, 0)
+NotifyText.Font = Enum.Font.SourceSansSemibold
+NotifyText.Text = "Warhead detonation in:"
+NotifyText.TextColor3 = Color3.fromRGB(255, 0, 0)
+NotifyText.TextScaled = true
+NotifyText.TextSize = 14.000
+NotifyText.TextWrapped = true
+
+MainText.Name = "MainText"
+MainText.Parent = TimerFrame
+MainText.AnchorPoint = Vector2.new(0, 0.5)
+MainText.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText.BackgroundTransparency = 1.000
+MainText.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText.BorderSizePixel = 0
+MainText.Position = UDim2.new(0, 0, 0.5, 0)
+MainText.Size = UDim2.new(1, 0, 1, 0)
+MainText.Font = Enum.Font.SourceSansBold
+MainText.Text = ""
+MainText.TextColor3 = Color3.fromRGB(255, 0, 0)
+MainText.TextScaled = true
+MainText.TextSize = 14.000
+MainText.TextWrapped = true
+
+UICorner_3.CornerRadius = UDim.new(0, 6)
+UICorner_3.Parent = TimerFrame
+
+WarningFrame.Name = "WarningFrame"
+WarningFrame.Parent = TimerGuiV2
+WarningFrame.AnchorPoint = Vector2.new(0.5, 0)
+WarningFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WarningFrame.BackgroundTransparency = 0.500
+WarningFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+WarningFrame.BorderSizePixel = 0
+WarningFrame.Position = UDim2.new(0.5, 0, 0, 15)
+WarningFrame.Size = UDim2.new(0.300000012, 0, 0.0500000007, 0)
+
+Message_2.Name = "Message"
+Message_2.Parent = WarningFrame
+Message_2.AnchorPoint = Vector2.new(0.5, 0.5)
+Message_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Message_2.BackgroundTransparency = 1.000
+Message_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Message_2.BorderSizePixel = 0
+Message_2.Position = UDim2.new(0.5, 0, 0.5, 0)
+Message_2.Size = UDim2.new(0.899999976, 0, 0.75, 0)
+Message_2.Font = Enum.Font.SourceSansSemibold
+Message_2.Text = "Nuclear warheads have been engaged!"
+Message_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+Message_2.TextScaled = true
+Message_2.TextSize = 1.000
+Message_2.TextWrapped = true
+
+UICorner_4.CornerRadius = UDim.new(0, 6)
+UICorner_4.Parent = WarningFrame
+
+TimerGui2.Name = "TimerGui2"
+TimerGui2.Parent = HACKED
+TimerGui2.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+TimerGui2.ResetOnSpawn = false
+
+WarningFrame_2.Name = "WarningFrame"
+WarningFrame_2.Parent = TimerGui2
+WarningFrame_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WarningFrame_2.BackgroundTransparency = 0.500
+WarningFrame_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+WarningFrame_2.BorderSizePixel = 0
+WarningFrame_2.Position = UDim2.new(1, 0, 0.400000006, 0)
+WarningFrame_2.Size = UDim2.new(1, 0, 0.200000003, 0)
+WarningFrame_2.Visible = false
+
+MainText_2.Name = "MainText"
+MainText_2.Parent = WarningFrame_2
+MainText_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText_2.BackgroundTransparency = 1.000
+MainText_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText_2.BorderSizePixel = 0
+MainText_2.Position = UDim2.new(0, 0, 0.100000001, 0)
+MainText_2.Size = UDim2.new(1, 0, 0.400000006, 0)
+MainText_2.Font = Enum.Font.SourceSansBold
+MainText_2.Text = "! WARNING !"
+MainText_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+MainText_2.TextScaled = true
+MainText_2.TextSize = 14.000
+MainText_2.TextWrapped = true
+
+MainText2.Name = "MainText2"
+MainText2.Parent = WarningFrame_2
+MainText2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText2.BackgroundTransparency = 1.000
+MainText2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText2.BorderSizePixel = 0
+MainText2.Position = UDim2.new(0, 0, 0.400000006, 0)
+MainText2.Size = UDim2.new(1, 0, 0.600000024, 0)
+MainText2.Font = Enum.Font.SourceSansBold
+MainText2.Text = "Core containment is critically unstable. Evacuate now."
+MainText2.TextColor3 = Color3.fromRGB(255, 255, 255)
+MainText2.TextScaled = true
+MainText2.TextSize = 14.000
+MainText2.TextWrapped = true
+
+TimerFrame_2.Name = "TimerFrame"
+TimerFrame_2.Parent = TimerGui2
+TimerFrame_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TimerFrame_2.BackgroundTransparency = 0.250
+TimerFrame_2.BorderColor3 = Color3.fromRGB(255, 0, 0)
+TimerFrame_2.BorderSizePixel = 5
+TimerFrame_2.Position = UDim2.new(0.324999988, 0, 1.20000005, 0)
+TimerFrame_2.Size = UDim2.new(0.349999994, 0, 0.150000006, 0)
+
+NotifyText_2.Name = "NotifyText"
+NotifyText_2.Parent = TimerFrame_2
+NotifyText_2.AnchorPoint = Vector2.new(0.5, 0)
+NotifyText_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+NotifyText_2.BackgroundTransparency = 1.000
+NotifyText_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+NotifyText_2.BorderSizePixel = 0
+NotifyText_2.Position = UDim2.new(0.5, 0, 1.10000002, 0)
+NotifyText_2.Size = UDim2.new(1, 0, 0.5, 0)
+NotifyText_2.Font = Enum.Font.SourceSansBold
+NotifyText_2.Text = "EVACUATE IMMEDIATELY"
+NotifyText_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+NotifyText_2.TextScaled = true
+NotifyText_2.TextSize = 14.000
+NotifyText_2.TextWrapped = true
+
+MainText_3.Name = "MainText"
+MainText_3.Parent = TimerFrame_2
+MainText_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText_3.BackgroundTransparency = 1.000
+MainText_3.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText_3.BorderSizePixel = 0
+MainText_3.Position = UDim2.new(0, 0, 0.200000003, 0)
+MainText_3.Size = UDim2.new(1, 0, 0.600000024, 0)
+MainText_3.Font = Enum.Font.SourceSansBold
+MainText_3.Text = ""
+MainText_3.TextColor3 = Color3.fromRGB(255, 0, 0)
+MainText_3.TextScaled = true
+MainText_3.TextSize = 14.000
+MainText_3.TextWrapped = true
+
+TimerGui.Name = "TimerGui"
+TimerGui.Parent = HACKED
+TimerGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+TimerGui.ResetOnSpawn = false
+
+WarningFrame_3.Name = "WarningFrame"
+WarningFrame_3.Parent = TimerGui
+WarningFrame_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WarningFrame_3.BackgroundTransparency = 0.500
+WarningFrame_3.BorderColor3 = Color3.fromRGB(27, 42, 53)
+WarningFrame_3.BorderSizePixel = 0
+WarningFrame_3.Position = UDim2.new(1, 0, 0.400000006, 0)
+WarningFrame_3.Size = UDim2.new(1, 0, 0.200000003, 0)
+
+MainText_4.Name = "MainText"
+MainText_4.Parent = WarningFrame_3
+MainText_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText_4.BackgroundTransparency = 1.000
+MainText_4.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText_4.BorderSizePixel = 0
+MainText_4.Position = UDim2.new(0, 0, 0.100000001, 0)
+MainText_4.Size = UDim2.new(1, 0, 0.400000006, 0)
+MainText_4.Font = Enum.Font.SourceSansBold
+MainText_4.Text = "! WARNING !"
+MainText_4.TextColor3 = Color3.fromRGB(255, 0, 0)
+MainText_4.TextScaled = true
+MainText_4.TextSize = 14.000
+MainText_4.TextWrapped = true
+
+MainText2_2.Name = "MainText2"
+MainText2_2.Parent = WarningFrame_3
+MainText2_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText2_2.BackgroundTransparency = 1.000
+MainText2_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText2_2.BorderSizePixel = 0
+MainText2_2.Position = UDim2.new(0, 0, 0.400000006, 0)
+MainText2_2.Size = UDim2.new(1, 0, 0.600000024, 0)
+MainText2_2.Font = Enum.Font.SourceSansBold
+MainText2_2.Text = "Core containment is critically unstable. Evacuate now."
+MainText2_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+MainText2_2.TextScaled = true
+MainText2_2.TextSize = 14.000
+MainText2_2.TextWrapped = true
+
+TimerFrame_3.Name = "TimerFrame"
+TimerFrame_3.Parent = TimerGui
+TimerFrame_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TimerFrame_3.BackgroundTransparency = 0.250
+TimerFrame_3.BorderColor3 = Color3.fromRGB(255, 0, 0)
+TimerFrame_3.BorderSizePixel = 5
+TimerFrame_3.Position = UDim2.new(0.324999988, 0, 1.20000005, 0)
+TimerFrame_3.Size = UDim2.new(0.349999994, 0, 0.150000006, 0)
+
+NotifyText_3.Name = "NotifyText"
+NotifyText_3.Parent = TimerFrame_3
+NotifyText_3.AnchorPoint = Vector2.new(0.5, 0)
+NotifyText_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+NotifyText_3.BackgroundTransparency = 1.000
+NotifyText_3.BorderColor3 = Color3.fromRGB(27, 42, 53)
+NotifyText_3.BorderSizePixel = 0
+NotifyText_3.Position = UDim2.new(0.5, 0, 1.10000002, 0)
+NotifyText_3.Size = UDim2.new(1, 0, 0.5, 0)
+NotifyText_3.Font = Enum.Font.SourceSansBold
+NotifyText_3.Text = "EVACUATE IMMEDIATELY"
+NotifyText_3.TextColor3 = Color3.fromRGB(255, 0, 0)
+NotifyText_3.TextScaled = true
+NotifyText_3.TextSize = 14.000
+NotifyText_3.TextWrapped = true
+
+MainText_5.Name = "MainText"
+MainText_5.Parent = TimerFrame_3
+MainText_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MainText_5.BackgroundTransparency = 1.000
+MainText_5.BorderColor3 = Color3.fromRGB(27, 42, 53)
+MainText_5.BorderSizePixel = 0
+MainText_5.Position = UDim2.new(0, 0, 0.200000003, 0)
+MainText_5.Size = UDim2.new(1, 0, 0.600000024, 0)
+MainText_5.Font = Enum.Font.SourceSansBold
+MainText_5.Text = ""
+MainText_5.TextColor3 = Color3.fromRGB(255, 0, 0)
+MainText_5.TextScaled = true
+MainText_5.TextSize = 14.000
+MainText_5.TextWrapped = true
+
+StudioWarningTakedown.Name = "StudioWarningTakedown"
+StudioWarningTakedown.Parent = HACKED
+StudioWarningTakedown.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+StudioWarningTakedown.ResetOnSpawn = false
+
+MainFrame_2.Name = "MainFrame"
+MainFrame_2.Parent = StudioWarningTakedown
+MainFrame_2.AnchorPoint = Vector2.new(0.5, 0.5)
+MainFrame_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame_2.BackgroundTransparency = 0.500
+MainFrame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame_2.BorderSizePixel = 0
+MainFrame_2.Position = UDim2.new(0.5, 0, 0.5, 0)
+
+Title.Name = "Title"
+Title.Parent = MainFrame_2
+Title.AnchorPoint = Vector2.new(0.5, 0.5)
+Title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title.BackgroundTransparency = 1.000
+Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Title.BorderSizePixel = 0
+Title.Position = UDim2.new(0.5, 0, 0.25, 0)
+Title.Size = UDim2.new(1, 0, 0.25, 0)
+Title.Font = Enum.Font.SourceSans
+Title.Text = "Not permitted"
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.TextScaled = true
+Title.TextSize = 1.000
+Title.TextWrapped = true
+
+UICorner_5.CornerRadius = UDim.new(0, 6)
+UICorner_5.Parent = MainFrame_2
+
+Message_3.Name = "Message"
+Message_3.Parent = MainFrame_2
+Message_3.AnchorPoint = Vector2.new(0.5, 0.5)
+Message_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Message_3.BackgroundTransparency = 1.000
+Message_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Message_3.BorderSizePixel = 0
+Message_3.Position = UDim2.new(0.5, 0, 0.600000024, 0)
+Message_3.Selectable = false
+Message_3.Size = UDim2.new(0.800000012, 0, 0.400000006, 0)
+Message_3.ClearTextOnFocus = false
+Message_3.Font = Enum.Font.SourceSans
+Message_3.Text = ""
+Message_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+Message_3.TextScaled = true
+Message_3.TextSize = 1.000
+Message_3.TextWrapped = true
+
+StudioWarning.Name = "StudioWarning"
+StudioWarning.Parent = HACKED
+StudioWarning.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+StudioWarning.ResetOnSpawn = false
+
+MainFrame_3.Name = "MainFrame"
+MainFrame_3.Parent = StudioWarning
+MainFrame_3.AnchorPoint = Vector2.new(0.5, 0.5)
+MainFrame_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame_3.BackgroundTransparency = 0.500
+MainFrame_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame_3.BorderSizePixel = 0
+MainFrame_3.Position = UDim2.new(0.5, 0, 0.5, 0)
+
+Title_2.Name = "Title"
+Title_2.Parent = MainFrame_3
+Title_2.AnchorPoint = Vector2.new(0.5, 0.5)
+Title_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title_2.BackgroundTransparency = 1.000
+Title_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Title_2.BorderSizePixel = 0
+Title_2.Position = UDim2.new(0.5, 0, 0.25, 0)
+Title_2.Size = UDim2.new(1, 0, 0.25, 0)
+Title_2.Font = Enum.Font.SourceSans
+Title_2.Text = "Not permitted"
+Title_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title_2.TextScaled = true
+Title_2.TextSize = 1.000
+Title_2.TextWrapped = true
+
+Message_4.Name = "Message"
+Message_4.Parent = MainFrame_3
+Message_4.AnchorPoint = Vector2.new(0.5, 0.5)
+Message_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Message_4.BackgroundTransparency = 1.000
+Message_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Message_4.BorderSizePixel = 0
+Message_4.Position = UDim2.new(0.5, 0, 0.600000024, 0)
+Message_4.Size = UDim2.new(0.800000012, 0, 0.400000006, 0)
+Message_4.Font = Enum.Font.SourceSans
+Message_4.Text = ""
+Message_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+Message_4.TextScaled = true
+Message_4.TextSize = 1.000
+Message_4.TextWrapped = true
+
+UICorner_6.CornerRadius = UDim.new(0, 6)
+UICorner_6.Parent = MainFrame_3
+
+OldExecutedMessage.Name = "OldExecutedMessage"
+OldExecutedMessage.Parent = HACKED
+
+Frame.Parent = OldExecutedMessage
+Frame.AnchorPoint = Vector2.new(0.5, 0.5)
+Frame.BackgroundColor3 = Color3.fromRGB(33, 33, 33)
+Frame.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.5, 0, -1, 0)
+Frame.Size = UDim2.new(0, 300, 0, 200)
+Frame.ZIndex = 2
+
+Shadow.Name = "Shadow"
+Shadow.Parent = Frame
+Shadow.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Shadow.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Shadow.BorderSizePixel = 0
+Shadow.Position = UDim2.new(0, -5, 0, -5)
+Shadow.Size = UDim2.new(1, 10, 1, 10)
+Shadow.Style = Enum.FrameStyle.DropShadow
+
+Line.Name = "Line"
+Line.Parent = Frame
+Line.AnchorPoint = Vector2.new(0.5, 1)
+Line.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
+Line.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Line.BorderSizePixel = 0
+Line.Position = UDim2.new(0.5, 0, 1, 0)
+Line.Size = UDim2.new(1, 0, 0, 3)
+Line.ZIndex = 2
+
+Line_2.Name = "Line"
+Line_2.Parent = Frame
+Line_2.AnchorPoint = Vector2.new(0.5, 0)
+Line_2.BackgroundColor3 = Color3.fromRGB(0, 0, 255)
+Line_2.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Line_2.BorderSizePixel = 0
+Line_2.Position = UDim2.new(0.5, 0, 0, 0)
+Line_2.Size = UDim2.new(1, 0, 0, 3)
+Line_2.ZIndex = 2
+
+Title_3.Name = "Title"
+Title_3.Parent = Frame
+Title_3.AnchorPoint = Vector2.new(0.5, 0)
+Title_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title_3.BackgroundTransparency = 1.000
+Title_3.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Title_3.Position = UDim2.new(0.5, 0, 0, 10)
+Title_3.Size = UDim2.new(0, 100, 0, 25)
+Title_3.ZIndex = 2
+Title_3.Font = Enum.Font.SourceSansBold
+Title_3.Text = "Message"
+Title_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title_3.TextSize = 18.000
+
+Message_5.Name = "Message"
+Message_5.Parent = Frame
+Message_5.AnchorPoint = Vector2.new(0.5, 0.5)
+Message_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Message_5.BackgroundTransparency = 1.000
+Message_5.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Message_5.Position = UDim2.new(0.5, 0, 0.5, 0)
+Message_5.Size = UDim2.new(0, 250, 0, 100)
+Message_5.ZIndex = 2
+Message_5.Font = Enum.Font.SourceSans
+Message_5.Text = ""
+Message_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+Message_5.TextSize = 17.000
+Message_5.TextWrapped = true
+
+Countdown.Name = "Countdown"
+Countdown.Parent = Frame
+Countdown.AnchorPoint = Vector2.new(0.5, 1)
+Countdown.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Countdown.BackgroundTransparency = 1.000
+Countdown.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Countdown.Position = UDim2.new(0.5, 0, 1, -10)
+Countdown.Size = UDim2.new(0, 100, 0, 25)
+Countdown.ZIndex = 2
+Countdown.Font = Enum.Font.SourceSans
+Countdown.Text = "Closing in: 5"
+Countdown.TextColor3 = Color3.fromRGB(255, 255, 255)
+Countdown.TextSize = 12.000
+Countdown.TextTransparency = 0.500
+Countdown.TextYAlignment = Enum.TextYAlignment.Bottom
+
+TimerValues2.Name = "TimerValues2"
+TimerValues2.Parent = HACKED
+
+TimerValues.Name = "TimerValues"
+TimerValues.Parent = HACKED
+
+Audios2.Name = "Audios2"
+Audios2.Parent = HACKED
+
+Audios.Name = "Audios"
+Audios.Parent = HACKED
+
+-- Scripts:
+
+local function ZJEELO_fake_script() -- MainFrame.MainScript 
+	local script = Instance.new('LocalScript', MainFrame)
+
+	
+	script.Parent:TweenSize(UDim2.new(0.3, 0, 0.15, 0), nil, nil, 0.25)
+	task.wait(0.125)
+	script.Parent.Parent.ExitButton:TweenSize(UDim2.new(0.15, 0, 0.05, 0), nil, nil, 0.25)
+	task.wait(0.125)
+	script.Parent.Parent.ExitButton.MouseButton1Click:Wait()
+	script.Parent.Parent.ExitButton:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.25)
+	task.wait(0.125)
+	script.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.25)
+	task.wait(0.25)
+	script.Parent.Parent:Destroy()
+end
+coroutine.wrap(ZJEELO_fake_script)()
+local function LMDIL_fake_script() -- TimerFrame.FlashScript 
+	local script = Instance.new('LocalScript', TimerFrame)
+
+	local identifier = script.Parent.Parent:WaitForChild("Identifier").Value
+	while true do
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value < 30 then
+			break
+		end
+		task.wait(0.1)
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.1), { Color = Color3.fromRGB(255, 255, 255) }):Play()
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value < 30 then
+			break
+		end
+		task.wait(0.1)
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.1), { Color = Color3.fromRGB(255, 0, 0) }):Play()
+	end
+	
+	while true do
+		task.wait(0.25)
+		game:GetService("TweenService"):Create(script.Parent, TweenInfo.new(0.25), { BackgroundColor3 = Color3.fromRGB(255, 255, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame, TweenInfo.new(0.25), { BackgroundColor3 = Color3.fromRGB(255, 255, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.MainText, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(0, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.NotifyText, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(255, 255, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.Message, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(0, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.Message.UIStroke, TweenInfo.new(0.25), { Thickness = 0 }):Play()
+		--game:GetService("TweenService"):Create(script.Parent.MainText.UIStroke, TweenInfo.new(0.25), { Thickness = 1 }):Play()
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.25), { Color = Color3.fromRGB(255, 255, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.UIStroke, TweenInfo.new(0.25), { Color = Color3.fromRGB(255, 255, 0) }):Play()
+		task.wait(0.25)
+		game:GetService("TweenService"):Create(script.Parent, TweenInfo.new(0.25), { BackgroundColor3 = Color3.fromRGB(0, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame, TweenInfo.new(0.25), { BackgroundColor3 = Color3.fromRGB(0, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.MainText, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(255, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.NotifyText, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(255, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.Message, TweenInfo.new(0.25), { TextColor3 = Color3.fromRGB(255, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.Message.UIStroke, TweenInfo.new(0.25), { Thickness = 1 }):Play()
+		--game:GetService("TweenService"):Create(script.Parent.MainText.UIStroke, TweenInfo.new(0.25), { Thickness = 0 }):Play()
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.25), { Color = Color3.fromRGB(0, 0, 0) }):Play()
+		game:GetService("TweenService"):Create(script.Parent.Parent.WarningFrame.UIStroke, TweenInfo.new(0.25), { Color = Color3.fromRGB(0, 0, 0) }):Play()
+	end
+end
+coroutine.wrap(LMDIL_fake_script)()
+local function PZWN_fake_script() -- MainText.MainScript 
+	local script = Instance.new('LocalScript', MainText)
+
+	local identifier = script.Parent.Parent.Parent:WaitForChild("Identifier").Value
+	task.spawn(function()
+		task.wait(0.1)
+		local destroyEvent = script.Parent.Parent.Parent.DestroyEvent
+		destroyEvent.RenameEvent:FireServer()
+		destroyEvent:FireServer(script.Parent.Parent.Parent.Identifier)
+	end)
+	script.Parent.Parent.Size = UDim2.new(0, 0, 0, 0)
+	script.Parent.Parent.UIStroke.Thickness = 0
+	script.Parent.Parent:TweenSize(UDim2.new(0.25, 0, 0.125, 0), nil, nil, 0.5)
+	game:GetService("TweenService"):Create(script.Parent.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 3 }):Play()
+	script.Parent.Parent.Visible = true
+	while true do task.wait()
+		if string.len(tostring(identifier.Seconds.Value)) >= 2 then
+			script.Parent.Text = identifier.Minutes.Value..":"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if string.len(tostring(identifier.Seconds.Value)) < 2 then
+			script.Parent.Text = identifier.Minutes.Value..":0"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value <= 0 and identifier.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.5)
+			game:GetService("TweenService"):Create(script.Parent.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 0 }):Play()
+			task.wait(0.5)
+			script.Parent.Parent.Visible = false
+			break
+		end
+	end
+end
+coroutine.wrap(PZWN_fake_script)()
+-- TimerGuiV2.ScreenShake is disabled.
+-- TimerGuiV2.ScreenShake2 is disabled.
+local function AIITID_fake_script() -- WarningFrame.MainScript 
+	local script = Instance.new('LocalScript', WarningFrame)
+
+	local identifier = script.Parent.Parent:WaitForChild("Identifier").Value
+	if not script.Parent.NewPlayer.Value then
+		script.Parent.Size = UDim2.new(0, 0, 0, 0)
+		script.Parent.UIStroke.Thickness = 0
+		script.Parent:TweenSize(UDim2.new(0.3, 0, 0.05, 0), nil, nil, 0.5)
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 3 }):Play()
+		task.wait(5.5)
+		script.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.5)
+		game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 0 }):Play()
+		task.wait(0.5)
+		script.Parent.Visible = false
+	end
+	script.Parent.Size = UDim2.new(0, 0, 0, 0)
+	script.Parent.UIStroke.Thickness = 0
+	repeat task.wait() until identifier.Minutes.Value <= 0 and identifier.Seconds.Value < 30
+	script.Parent.Visible = true
+	script.Parent.Message.Text = "Detonation imminent!"
+	script.Parent:TweenSize(UDim2.new(0.3, 0, 0.05, 0), nil, nil, 0.5)
+	game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 3 }):Play()
+	task.wait(5.5)
+	script.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.5)
+	game:GetService("TweenService"):Create(script.Parent.UIStroke, TweenInfo.new(0.5), { Thickness = 0 }):Play()
+	task.wait(0.5)
+	script.Parent.Visible = false
+end
+coroutine.wrap(AIITID_fake_script)()
+local function MVUAO_fake_script() -- TimerGui2.MainScript 
+	local script = Instance.new('LocalScript', TimerGui2)
+
+	--[[repeat wait() until workspace.MD.Meltdown.DisplayMessage.Value == true
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(0,0,0.4,0))
+	wait(3.5)
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(1,0,0.4,0))]]
+	script.Parent.TimerFrame:TweenPosition(UDim2.new(0.325,0,0.65,0))
+	script.Parent.TimerFrame.Visible = true
+	script.Parent.WarningFrame.MainText.Text = "NUCLEAR DETONATION IN:"
+	script.Parent.WarningFrame.MainText.TextColor3 = Color3.fromRGB(255,255,255)
+	script.Parent.WarningFrame.MainText2.Text = ""
+	script.Parent.WarningFrame.MainText2.TextColor3 = Color3.fromRGB(255,0,0)
+	script.Parent.WarningFrame.MainText2.Position = UDim2.new(0,0,0.4,0)
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(0,0,0.4,0))
+	wait(2)
+	for i = 1,5 do
+		wait(0.25)
+		script.Parent.WarningFrame.MainText2.Text = ""
+		wait(0.25)
+		script.Parent.WarningFrame.MainText2.Text = "2 MINUTES"
+	end
+	wait(2)
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(1,0,0.4,0))
+	repeat wait() until game.ReplicatedStorage.TimerValues.Minutes.Value < 1 and game.ReplicatedStorage.TimerValues.Seconds.Value < 30
+	while true do
+		script.Parent.TimerFrame.MainText.TextColor3 = Color3.fromRGB(255,255,0)
+		wait(0.25)
+		script.Parent.TimerFrame.MainText.TextColor3 = Color3.fromRGB(255,0,0)
+		wait(0.25)
+	end
+end
+coroutine.wrap(MVUAO_fake_script)()
+local function WQDOTOP_fake_script() -- NotifyText_2.Main 
+	local script = Instance.new('LocalScript', NotifyText_2)
+
+	local function check()
+		while true do wait()
+			if game.ReplicatedStorage.TimerValues.Minutes.Value <= 0 and game.ReplicatedStorage.TimerValues.Seconds.Value <= 0 and game.ReplicatedStorage.TimerValues.MSeconds.Value < 1 then
+				script.Parent.Parent:TweenPosition(UDim2.new(0.325,0,1.2,0))
+				wait(2)
+				script.Parent.Parent.Visible = false
+				while true do wait() end
+			end
+		end
+	end
+end
+coroutine.wrap(WQDOTOP_fake_script)()
+local function FBUEFPM_fake_script() -- TimerFrame_2.Flash 
+	local script = Instance.new('LocalScript', TimerFrame_2)
+
+	while true do
+		wait(0.1)
+		script.Parent.BorderColor3 = Color3.fromRGB(255,255,255)
+		wait(0.1)
+		script.Parent.BorderColor3 = Color3.fromRGB(255,0,0)
+	end
+end
+coroutine.wrap(FBUEFPM_fake_script)()
+local function RVQCWL_fake_script() -- MainText_3.Main 
+	local script = Instance.new('LocalScript', MainText_3)
+
+	while true do wait()
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) >= 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) < 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":0"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if game.ReplicatedStorage.TimerValues.Minutes.Value <= 1 and game.ReplicatedStorage.TimerValues.Seconds.Value <= 29 then
+			break
+		end
+		if game.ReplicatedStorage.TimerValues.Minutes.Value <= 0 and game.ReplicatedStorage.TimerValues.Seconds.Value <= 0 and game.ReplicatedStorage.TimerValues.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325,0,1.2,0))
+			wait(2)
+			script.Parent.Parent.Visible = false
+			while true do wait() end
+		end
+	end
+	while true do wait()
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) >= 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) < 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":0"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if game.ReplicatedStorage.TimerValues.Minutes.Value <= 0 and game.ReplicatedStorage.TimerValues.Seconds.Value < 30 then
+			break
+		end
+		if game.ReplicatedStorage.TimerValues.Minutes.Value <= 0 and game.ReplicatedStorage.TimerValues.Seconds.Value <= 0 and game.ReplicatedStorage.TimerValues.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325,0,1.2,0))
+			wait(2)
+			script.Parent.Parent.Visible = false
+			while true do wait() end
+		end
+	end
+	while true do wait()
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) >= 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if string.len(tostring(game.ReplicatedStorage.TimerValues.Seconds.Value)) < 2 then
+			script.Parent.Text = game.ReplicatedStorage.TimerValues.Minutes.Value..":0"..game.ReplicatedStorage.TimerValues.Seconds.Value.."."..game.ReplicatedStorage.TimerValues.MSeconds.Value
+		end
+		if game.ReplicatedStorage.TimerValues.Minutes.Value <= 0 and game.ReplicatedStorage.TimerValues.Seconds.Value <= 0 and game.ReplicatedStorage.TimerValues.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325,0,1.2,0))
+			wait(2)
+			script.Parent.Parent.Visible = false
+			while true do wait() end
+		end
+	end
+end
+coroutine.wrap(RVQCWL_fake_script)()
+-- TimerGui2.ScreenShake is disabled.
+-- TimerGui2.ScreenShake2 is disabled.
+local function DMXGLXI_fake_script() -- TimerGui.MainScript 
+	local script = Instance.new('LocalScript', TimerGui)
+
+	local identifier = script.Parent:WaitForChild("Identifier").Value
+	task.spawn(function()
+		task.wait(0.1)
+		local destroyEvent = script.Parent.DestroyEvent
+		destroyEvent.RenameEvent:FireServer()
+		destroyEvent:FireServer(script.Parent.Identifier)
+	end)
+	script.Parent.TimerFrame:TweenPosition(UDim2.new(0.325, 0, 0.65, 0))
+	script.Parent.TimerFrame.Visible = true
+	script.Parent.WarningFrame.MainText.Text = "NUCLEAR DETONATION IN:"
+	script.Parent.WarningFrame.MainText.TextColor3 = Color3.fromRGB(255, 255, 255)
+	script.Parent.WarningFrame.MainText2.Text = ""
+	script.Parent.WarningFrame.MainText2.TextColor3 = Color3.fromRGB(255, 0, 0)
+	script.Parent.WarningFrame.MainText2.Position = UDim2.new(0, 0, 0.4, 0)
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(0, 0, 0.4, 0))
+	task.wait(2)
+	for i = 1,5 do
+		task.wait(0.25)
+		script.Parent.WarningFrame.MainText2.Text = ""
+		task.wait(0.25)
+		script.Parent.WarningFrame.MainText2.Text = "2 MINUTES"
+	end
+	task.wait(2)
+	script.Parent.WarningFrame:TweenPosition(UDim2.new(1, 0, 0.4, 0))
+	repeat task.wait() until identifier.Minutes.Value < 1 and identifier.Seconds.Value < 30
+	script.Parent.TimerFrame.NotifyText.Text = "DETONATION IMMINENT"
+	while true do
+		script.Parent.TimerFrame.MainText.TextColor3 = Color3.fromRGB(255, 255, 0)
+		task.wait(0.25)
+		script.Parent.TimerFrame.MainText.TextColor3 = Color3.fromRGB(255, 0, 0)
+		task.wait(0.25)
+	end
+end
+coroutine.wrap(DMXGLXI_fake_script)()
+local function EUBXC_fake_script() -- NotifyText_3.Main 
+	local script = Instance.new('LocalScript', NotifyText_3)
+
+	local identifier = script.Parent.Parent.Parent:WaitForChild("Identifier").Value
+	local function check()
+		while true do task.wait()
+			if identifier.Minutes.Value <= 0 and identifier.Seconds.Value <= 0 and identifier.MSeconds.Value < 1 then
+				script.Parent.Parent:TweenPosition(UDim2.new(0.325,0,1.2,0))
+				task.wait(2)
+				script.Parent.Parent.Visible = false
+				while true do task.wait() end
+			end
+		end
+	end
+end
+coroutine.wrap(EUBXC_fake_script)()
+local function ICWV_fake_script() -- TimerFrame_3.Flash 
+	local script = Instance.new('LocalScript', TimerFrame_3)
+
+	while true do
+		task.wait(0.1)
+		script.Parent.BorderColor3 = Color3.fromRGB(255,255,255)
+		task.wait(0.1)
+		script.Parent.BorderColor3 = Color3.fromRGB(255,0,0)
+	end
+end
+coroutine.wrap(ICWV_fake_script)()
+local function FVWCTAA_fake_script() -- MainText_5.Main 
+	local script = Instance.new('LocalScript', MainText_5)
+
+	local identifier = script.Parent.Parent.Parent:WaitForChild("Identifier").Value
+	while true do task.wait()
+		if string.len(tostring(identifier.Seconds.Value)) >= 2 then
+			script.Parent.Text = identifier.Minutes.Value..":"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if string.len(tostring(identifier.Seconds.Value)) < 2 then
+			script.Parent.Text = identifier.Minutes.Value..":0"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if identifier.Minutes.Value <= 1 and identifier.Seconds.Value <= 29 then
+			break
+		end
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value <= 0 and identifier.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325, 0, 1.2, 0))
+			task.wait(2)
+			script.Parent.Parent.Visible = false
+			while true do task.wait() end
+		end
+	end
+	while true do task.wait()
+		if string.len(tostring(identifier.Seconds.Value)) >= 2 then
+			script.Parent.Text = identifier.Minutes.Value..":"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if string.len(tostring(identifier.Seconds.Value)) < 2 then
+			script.Parent.Text = identifier.Minutes.Value..":0"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value < 30 then
+			break
+		end
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value <= 0 and identifier.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325, 0, 1.2, 0))
+			task.wait(2)
+			script.Parent.Parent.Visible = false
+			while true do task.wait() end
+		end
+	end
+	while true do task.wait()
+		if string.len(tostring(identifier.Seconds.Value)) >= 2 then
+			script.Parent.Text = identifier.Minutes.Value..":"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if string.len(tostring(identifier.Seconds.Value)) < 2 then
+			script.Parent.Text = identifier.Minutes.Value..":0"..identifier.Seconds.Value.."."..identifier.MSeconds.Value
+		end
+		if identifier.Minutes.Value <= 0 and identifier.Seconds.Value <= 0 and identifier.MSeconds.Value < 1 then
+			script.Parent.Parent:TweenPosition(UDim2.new(0.325, 0, 1.2, 0))
+			task.wait(2)
+			script.Parent.Parent.Visible = false
+			while true do task.wait() end
+		end
+	end
+end
+coroutine.wrap(FVWCTAA_fake_script)()
+-- TimerGui.ScreenShake is disabled.
+-- TimerGui.ScreenShake2 is disabled.
+local function TOYE_fake_script() -- MainFrame_2.MainScript 
+	local script = Instance.new('LocalScript', MainFrame_2)
+
+	
+	local message = script.Parent.Parent.Message.Value
+	
+	script.Parent.Message.Text = message
+	script.Parent:TweenSize(UDim2.new(0.3, 0, 0.25, 0), nil, nil, 0.5)
+	task.wait(5.5)
+	script.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.5)
+	task.wait(0.5)
+	script.Parent.Parent:Destroy()
+end
+coroutine.wrap(TOYE_fake_script)()
+local function KFODCB_fake_script() -- MainFrame_3.MainScript 
+	local script = Instance.new('LocalScript', MainFrame_3)
+
+	
+	local message = script.Parent.Parent.Message.Value
+	
+	script.Parent.Message.Text = message
+	script.Parent:TweenSize(UDim2.new(0.3, 0, 0.25, 0), nil, nil, 0.5)
+	task.wait(5.5)
+	script.Parent:TweenSize(UDim2.new(0, 0, 0, 0), nil, nil, 0.5)
+	task.wait(0.5)
+	script.Parent.Parent:Destroy()
+end
+coroutine.wrap(KFODCB_fake_script)()
+local function CIEHF_fake_script() -- Frame.LocalScript 
+	local script = Instance.new('LocalScript', Frame)
+
+	wait()
+	local Message = script.Parent.Parent.Message.Value
+	
+	local Frame = script.Parent
+	local Msg = Frame.Message
+	local Countdown = Frame.Countdown
+	
+	Frame:TweenPosition(UDim2.new(0.5, 0, 0.5, 0), Enum.EasingDirection.In, Enum.EasingStyle.Quad, 0.75)
+	wait(1)
+	
+	for i = 1, #Message do
+		wait()
+		Msg.Text = Msg.Text .. string.sub(Message, i, i)
+	end
+	
+	for i = 1, 4 do
+		wait(1)
+		Countdown.Text = "Closing in: ".. 5-i
+	end
+	wait(1)
+	
+	Frame:TweenPosition(UDim2.new(0.5, 0, -1, 0), Enum.EasingDirection.Out, Enum.EasingStyle.Quad, 0.75)
+	wait(1)
+	Frame.Parent:Destroy()
+end
+coroutine.wrap(CIEHF_fake_script)()
+local function DJQDW_fake_script() -- HACKED.ShockwaveShake 
+	local script = Instance.new('LocalScript', HACKED)
+
+	local identifier = script:WaitForChild("Identifier").Value
+	local destroyEvent = script.DestroyEvent
+	destroyEvent.RenameEvent:FireServer()
+	destroyEvent:FireServer(script.Identifier)
+	task.wait(1.65)
+	local camerashaker = require(identifier)
+	local cam = workspace.CurrentCamera
+	local player = game.Players.LocalPlayer
+	function UpdateCamera()
+		local primary = (player.Character and player.Character.PrimaryPart)
+		if (primary) then
+			cam.CFrame = CFrame.new(primary.Position + Vector3.new(20,20,20), primary.Position)
+		end
+	end
+	
+	function UpdateShake(shakeCFrame)
+		cam.CFrame = cam.CFrame * shakeCFrame
+	end
+	
+	local camShake = camerashaker.new(Enum.RenderPriority.Camera.Value, UpdateShake)
+	
+	camShake:Start()
+	
+	local shaking = false
+	for i = 1,10 do
+		if (shaking) then return end
+		shaking = true
+		local shake = camShake:Shake(camShake.Presets.Explosion)
+		local mousepos = game:GetService("UserInputService"):GetMouseLocation()
+		local unitray = cam:ViewportPointToRay(mousepos.X,mousepos.Y)
+		local ray = Ray.new(unitray.Origin, unitray.Direction * 999)
+		local hit,pos = workspace:FindPartOnRay(ray)
+		wait(0.1)
+		shaking = false
+	end
+	
+	camShake:Stop()
+	
+end
+coroutine.wrap(DJQDW_fake_script)()
+local function AZMQQGM_fake_script() -- HACKED.ScreenShake2 
+	local script = Instance.new('LocalScript', HACKED)
+
+	local identifier = script:WaitForChild("Identifier").Value
+	local identifier2 = script:WaitForChild("Identifier2").Value
+	local destroyEvent = script.DestroyEvent
+	destroyEvent.RenameEvent:FireServer()
+	destroyEvent:FireServer(script.Identifier)
+	destroyEvent:FireServer(script.Identifier2)
+	repeat task.wait() until identifier2.Minutes.Value <= 0 and identifier2.Seconds.Value <= 0 and identifier2.MSeconds.Value < 1
+	local camerashaker = require(identifier)
+	local cam = workspace.CurrentCamera
+	local player = game.Players.LocalPlayer
+	function UpdateCamera()
+		local primary = (player.Character and player.Character.PrimaryPart)
+		if (primary) then
+			cam.CFrame = CFrame.new(primary.Position + Vector3.new(20,20,20), primary.Position)
+		end
+	end
+	
+	function UpdateShake(shakeCFrame)
+		cam.CFrame = cam.CFrame * shakeCFrame
+	end
+	
+	local camShake = camerashaker.new(Enum.RenderPriority.Camera.Value, UpdateShake)
+	
+	camShake:Start()
+	
+	local shaking = false
+	while true do wait()
+		if (shaking) then return end
+		shaking = true
+		local shake = camShake:Shake(camShake.Presets.Explosion)
+		local mousepos = game:GetService("UserInputService"):GetMouseLocation()
+		local unitray = cam:ViewportPointToRay(mousepos.X,mousepos.Y)
+		local ray = Ray.new(unitray.Origin, unitray.Direction * 999)
+		local hit,pos = workspace:FindPartOnRay(ray)
+		task.wait(0.1)
+		shaking = false
+	end
+	
+	StartCamera()
+	while task.wait() do
+		UpdateCamera()
+	end
+	
+end
+coroutine.wrap(AZMQQGM_fake_script)()
+local function OBDETPJ_fake_script() -- HACKED.ScreenShake 
+	local script = Instance.new('LocalScript', HACKED)
+
+	local identifier = script:WaitForChild("Identifier").Value
+	local identifier2 = script:WaitForChild("Identifier2").Value
+	local destroyEvent = script.DestroyEvent
+	destroyEvent.RenameEvent:FireServer()
+	destroyEvent:FireServer(script.Identifier)
+	destroyEvent:FireServer(script.Identifier2)
+	local camerashaker = require(identifier)
+	local cam = workspace.CurrentCamera
+	local player = game.Players.LocalPlayer
+	function UpdateCamera()
+		local primary = (player.Character and player.Character.PrimaryPart)
+		if (primary) then
+			cam.CFrame = CFrame.new(primary.Position + Vector3.new(20,20,20), primary.Position)
+		end
+	end
+	
+	function UpdateShake(shakeCFrame)
+		cam.CFrame = cam.CFrame * shakeCFrame
+	end
+	
+	local camShake = camerashaker.new(Enum.RenderPriority.Camera.Value, UpdateShake)
+	
+	camShake:Start()
+	
+	local shaking = false
+	while true do task.wait()
+		if (shaking) then return end
+		shaking = true
+		local shake = camShake:Shake(camShake.Presets.Vibration)
+		local mousepos = game:GetService("UserInputService"):GetMouseLocation()
+		local unitray = cam:ViewportPointToRay(mousepos.X,mousepos.Y)
+		local ray = Ray.new(unitray.Origin, unitray.Direction * 999)
+		local hit,pos = workspace:FindPartOnRay(ray)
+		task.wait(0.1)
+		shaking = false
+	end
+	
+	StartCamera()
+	while task.wait() do
+		UpdateCamera()
+		if identifier2.Minutes.Value <= 0 and identifier2.Seconds.Value <= 0 and identifier2.MSeconds.Value < 1 then
+			break
+		end
+	end
+	
+end
+coroutine.wrap(OBDETPJ_fake_script)()
+-- TimerValues2.Count is disabled.
+-- TimerValues.Count is disabled.

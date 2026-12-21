@@ -1,0 +1,14 @@
+-- Crea un skybox con el mismo asset en todas las direcciones
+
+local sky = Instance.new("Sky")
+sky.Name = "CustomSky"
+local assetId = "rbxassetid://6862780932" -- Aunque es un Mesh, lo usamos igual para el ejemplo
+
+sky.SkyboxBk = assetId
+sky.SkyboxDn = assetId
+sky.SkyboxFt = assetId
+sky.SkyboxLf = assetId
+sky.SkyboxRt = assetId
+sky.SkyboxUp = assetId
+
+sky.Parent = game.Lighting

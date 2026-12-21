@@ -1,0 +1,75 @@
+wait(0.1)
+
+local SoundID = 1332644289
+local DecalID = "14726883331"
+local SkyboxID = "2577916730"
+
+local function changeSkybox()
+    local existingSky = game.Lighting:FindFirstChildOfClass("Sky")
+    if existingSky then
+        existingSky:Destroy()
+    end
+
+    local sky = Instance.new("Sky")
+    sky.SkyboxBk = "rbxassetid://" .. SkyboxID
+    sky.SkyboxDn = "rbxassetid://" .. SkyboxID
+    sky.SkyboxFt = "rbxassetid://" .. SkyboxID
+    sky.SkyboxLf = "rbxassetid://" .. SkyboxID
+    sky.SkyboxRt = "rbxassetid://" .. SkyboxID
+    sky.SkyboxUp = "rbxassetid://" .. SkyboxID
+    sky.Parent = game.Lighting
+end
+
+local function playSound()
+    local sound = Instance.new("Sound")
+    sound.SoundId = "rbxassetid://" .. SoundID
+    sound.Volume = 2
+    sound.Looped = false
+    sound.Pitch = 1
+    sound.Parent = workspace
+    sound:Play()
+end
+
+local function playSound2()
+ Spooky = Instance.new("Sound", game.Workspace)
+Spooky.Name = "Spooky"
+Spooky.SoundId = "rbxassetid://9039981149"
+Spooky.Volume = 3
+Spooky.Looped = true
+Spooky.Pitch = 1
+Spooky:Play()
+end
+
+local function applyDecalToPart(part)
+    for _, face in ipairs(Enum.NormalId:GetEnumItems()) do
+        local decal = Instance.new("Decal")
+        decal.Texture = "rbxassetid://" .. DecalID
+        decal.Face = face
+        decal.Parent = part
+    end
+end
+
+local function decalSpam()
+    for _, obj in ipairs(workspace:GetDescendants()) do
+        if obj:IsA("BasePart") then
+            applyDecalToPart(obj)
+        end
+    end
+
+    for _, player in ipairs(game.Players:GetPlayers()) do
+        if player.Character then
+            for _, part in ipairs(player.Character:GetChildren()) do
+                if part:IsA("BasePart") then
+                    applyDecalToPart(part)
+                end
+            end
+        end
+    end
+end
+
+playSound()
+wait(3.2)
+changeSkybox()
+decalSpam()
+wait(2)
+playSound2()

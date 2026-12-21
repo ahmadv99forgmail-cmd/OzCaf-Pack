@@ -1,0 +1,32 @@
+local textureId = "rbxassetid://18684099819"
+local soundId = "rbxassetid://93058120605256"
+
+
+local function setSkybox()
+	local sky = Instance.new("Sky", game.Lighting)
+	sky.SkyboxBk = textureId
+	sky.SkyboxDn = textureId
+	sky.SkyboxFt = textureId
+	sky.SkyboxLf = textureId
+	sky.SkyboxRt = textureId
+	sky.SkyboxUp = textureId
+end
+setSkybox()
+
+
+local function playAudio()
+	local sound = Instance.new("Sound", workspace)
+	sound.SoundId = soundId
+	sound.PlaybackSpeed = 0.045
+	sound.Volume = 5
+	sound.Looped = true
+	sound:Play()
+end
+playAudio()
+
+
+local function addHint()
+	local hint = Instance.new("Hint", game.CoreGui or workspace)
+	hint.Text = "SONIC.EXE WAS HERE"
+end
+addHint()
