@@ -6,5 +6,4 @@ step 1 open your executor
 step 2 copy you script(from OzCaf Pack) and paste to the codebox
 step 3 click execute and, tadaaa 
 
-# Respect To Ozcaf bc he is quit from roblox exploit.
-R.I.P OzCaf, Thank you for your service in helping us.
+# Respect To Ozcaf😰😭😨😢😢😨😭😨😫😨😢😨😭😫😞😢😭👌
