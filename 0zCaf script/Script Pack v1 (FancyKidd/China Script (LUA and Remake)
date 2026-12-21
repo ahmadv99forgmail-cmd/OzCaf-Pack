@@ -1,0 +1,59 @@
+char = game:service'Players'.LocalPlayer.Character
+m = game:service'Players'.LocalPlayer:GetMouse()
+
+-----------------------------
+function Aesthetics()
+
+
+    char.Head.face.Texture = "http://www.roblox.com/asset/?id=111865733232046"
+end
+
+Aesthetics()
+
+
+m.KeyDown:connect(function(k)
+if k == "z" then
+char.Head.face.Texture = "http://www.roblox.com/asset/?id=111865733232046"
+end
+end)
+local song = Instance.new("Sound")
+song.Volume = "0.5"
+song.SoundId = "rbxassetid://123933240720384"
+song.Parent = game.Chat
+song.Looped = false
+song:Play()
+for i,v in pairs(workspace:GetDescendants()) do 
+    if v:IsA("WedgePart") then 
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=124872714710239"
+        decal.Face = "Front"
+        decal.Parent = v
+
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=111616848"
+
+        decal.Face = "Back"
+        decal.Parent = v 
+
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=111616664"
+
+        decal.Face = "Bottom"
+        decal.Parent = v 
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=112188192"
+
+        decal.Face = "Left"
+        decal.Parent = v 
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=111616722"
+
+        decal.Face = "Right"
+        decal.Parent = v 
+        local decal = Instance.new("Decal")
+        decal.Texture = "http://www.roblox.com/asset/?id=111616450"
+
+        decal.Face = "Top"
+        decal.Parent = v 
+    end
+end

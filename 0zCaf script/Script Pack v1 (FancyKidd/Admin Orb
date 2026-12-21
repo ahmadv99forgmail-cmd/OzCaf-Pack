@@ -1,0 +1,63 @@
+-- Admin Orb that Talks to Player and Grants HD Admin
+
+local player = game.Players.LocalPlayer
+local mouse = player:GetMouse()
+
+-- Create the floating orb
+local orb = Instance.new("Part")
+orb.Size = Vector3.new(5, 5, 5)
+orb.Shape = Enum.PartType.Ball
+orb.Position = player.Character.HumanoidRootPart.Position + Vector3.new(0, 10, 0)
+orb.Anchored = false
+orb.CanCollide = false
+orb.Parent = workspace
+
+-- Set the orb color to RGB
+local colors = {Color3.fromRGB(255, 0, 0), Color3.fromRGB(0, 255, 0), Color3.fromRGB(0, 0, 255)}
+local i = 1
+local orbBodyVelocity = Instance.new("BodyVelocity")
+orbBodyVelocity.MaxForce = Vector3.new(10000, 10000, 10000)
+orbBodyVelocity.Velocity = Vector3.new(0, 0, 0)
+orbBodyVelocity.Parent = orb
+
+-- Admin Grant Function (HD Admin)
+local function grantAdmin()
+    if game:GetService("ReplicatedStorage"):FindFirstChild("HDAdmin") then
+        local adminCommand = game:GetService("ReplicatedStorage").HDAdmin:FindFirstChild("SetRank")
+        if adminCommand then
+            adminCommand:FireServer(player, "Owner") -- Grants the player 'Owner' rank in HD Admin
+            game.ReplicatedStorage:WaitForChild("Chat"):Chat(player.Character, "You are now an Admin with Owner rank in HD Admin!")
+        end
+    else
+        game.ReplicatedStorage:WaitForChild("Chat"):Chat(player.Character, "HD Admin is not found in this game. Please join a game with HD Admin!")
+    end
+end
+
+-- Movement of orb around player
+local function updateOrbPosition()
+    while true do
+        orb.Position = player.Character.HumanoidRootPart.Position + Vector3.new(0, 10, 0)
+        orbBodyVelocity.Velocity = (player.Character.HumanoidRootPart.Position - orb.Position).unit * 10
+        wait(0.1)
+    end
+end
+
+-- RGB effect for the orb
+while true do
+    orb.Color = colors[i]
+    i = i % #colors + 1
+    wait(1)
+end
+
+-- Activate the orb movement
+spawn(updateOrbPosition)
+
+-- Orb talks to player when clicked
+orb.Touched:Connect(function(hit)
+    if hit.Parent == player.Character then
+        grantAdmin()
+    end
+end)
+
+-- Orb talks to the player on spawn
+game.ReplicatedStorage:WaitForChild("Chat"):Chat(player.Character, "Hello, I am your Admin Orb. I will grant you Admin if HD Admin is present.")
