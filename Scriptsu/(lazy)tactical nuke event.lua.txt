@@ -1,0 +1,691 @@
+--//Made By 0zcaf A.K.A gavindrgb27\\-- ©Copyright 
+
+print("The Current Theread Is working")
+local p9,Players=game:GetService("Players"),game:GetService("Players")
+local l2,Lighting=game:GetService("Lighting"),game:GetService("Lighting")
+local w0=workspace
+local W0=nil
+if w0 then
+print("workking workspace")
+elseif not w0 then
+W0=game:GetService("Workspace")
+print("unnot working w0")
+end
+local function x7(v1)
+	local n3=v1:FindFirstAncestorOfClass("Model")
+	return n3 and n3:FindFirstChildOfClass("Humanoid")
+end
+local enabled = false -- Enabled SpawnLocation
+local enabled0 = false -- Enabled Delete map
+if enabled0 == true then
+       for _,q8 in pairs(w0:GetDescendants()) do
+       	if q8:IsA("Terrain") then
+       		q8:Clear()
+       	elseif q8:IsA("BasePart") then
+       		if not x7(q8) then
+	       		q8:Destroy()
+       		end
+       	end
+       end 
+       l2:ClearAllChildren()
+       game.StarterPack:ClearAllChildren()
+elseif enabled0 == false then
+       print("NO TERRAIN NO BASEPART")
+end
+task.wait(0.01)
+local plr = p9.LocalPlayer local char = plr.Character or plr.CharacterAdded:Wait() local humanoid = char:WaitForChild("Humanoid") plr.CharacterAdded:Connect(function(charr) char = charr humanoid = charr:WaitForChild("Humanoid") end)
+local PlrGui = plr:WaitForChild("PlayerGui")
+local Backpack = plr:WaitForChild("Backpack")
+local fhfh0zCaf = game:GetObjects("rbxassetid://7804327506")[1]
+fhfh0zCaf.Parent = w0 or W0
+task.wait(0.01)
+
+
+--// VARIABLES 
+TacticalNukeMenu = fhfh0zCaf["TacticalNukeMenu"]
+Frame = TacticalNukeMenu["Frame"]
+Script = Frame["Script"]
+Missile = Script["Missile"]
+Script1 = Missile["Script"]
+LocalScript = Frame["LocalScript"]
+Script2 = Script1["Script"]
+Shockwave = Script2["Shockwave"]
+Anim = Script2["Anim"]
+
+local script = fhfh0zCaf
+function amigodogodenot123(target)
+	_G.target = target
+	local target = game.Players:WaitForChild(_G.target)
+	script.TacticalNukeMenu.Parent = target.PlayerGui
+end
+amigodogodenot123(plr.Name)
+
+
+local Frame = Script.Parent
+local LaunchEvent = Frame.LaunchEvent
+local Missile = Script.Missile
+
+function AnimDisable()
+if not game:IsLoaded() then
+	game.Loaded:Wait()
+end
+
+local Parts = {}
+
+for _,Part in pairs(Anim.Parent.Obj.Value:GetChildren())do
+	if Part.Name:sub(1,6)=="Rotate" then
+		table.insert(Parts,{Ins=Part,Pos=Part.Value.Value,RotSpeed=0.35/(Part.Mesh.Scale.Y/1500),Size=Part.Mesh.Scale})
+		Part.CFrame=Part.CFrame*CFrame.Angles(math.rad(math.random(0,360)),0,0)
+	end
+end
+
+while wait() do
+	if not Anim.Parent.Obj.Value then
+		return
+	end
+	for _,Part in pairs(Parts)do
+		if Part.Ins.Name:sub(7,7)=="1" then
+			Part.Ins.Position=Anim.Parent.Obj.Value.Primary.Position:Lerp(Anim.Parent.Obj.Value.Primary.Position+Part.Pos*Anim.Parent.Obj.Value.Scale.Value,Anim.Parent.Obj.Value.Width.Value)
+		elseif Part.Ins.Name:sub(7,7)=="2" then
+			Part.Ins.Position=Anim.Parent.Obj.Value.Primary.Position+Vector3.new((Part.Pos.X*Anim.Parent.Obj.Value.Width.Value*Anim.Parent.Obj.Value.Scale.Value),(Part.Pos.Y*Anim.Parent.Obj.Value.Height.Value*Anim.Parent.Obj.Value.Scale.Value),(Part.Pos.Z*Anim.Parent.Obj.Value.Width.Value)*Anim.Parent.Obj.Value.Scale.Value)
+		end
+		Part.Ins.Transparency=Anim.Parent.Obj.Value.Transparency.Value
+		Part.Ins.Mesh.Scale=Part.Size*Anim.Parent.Obj.Value.Scale.Value
+		Part.Ins.CFrame=Part.Ins.CFrame*CFrame.Angles(math.rad(Part.RotSpeed/(Anim.Parent.Obj.Value.Scale.Value~=0 and (1+(Anim.Parent.Obj.Value.Scale.Value-1)/2) or 0)),0,0)
+	end
+end
+print("fungsi ke 5")
+end
+function ShockWaveDisable()
+local function Tween(Ins,Time,Sine,Dir,Prop)
+	return game:GetService("TweenService"):Create(Ins,TweenInfo.new(Time,Sine and Enum.EasingStyle.Sine or Enum.EasingStyle.Linear,Dir=="O" and Enum.EasingDirection.Out or Dir=="I" and Enum.EasingDirection.In or Dir=="IO" and Enum.EasingDirection.InOut),Prop)
+end
+
+local Blur = Shockwave:WaitForChild("Blur")
+local Glow = Shockwave:WaitForChild("Glow")
+local ShakePower = Instance.new("NumberValue")
+ShakePower.Value=5*Shockwave.Parent.FlashPower.Value
+
+local CameraOffset = Instance.new("CFrameValue")
+
+local Shake = game:GetService("RunService").RenderStepped:connect(function()
+	workspace.CurrentCamera.CFrame=workspace.CurrentCamera.CFrame*CameraOffset.Value
+end)
+
+local Shake2 = game:GetService("RunService").RenderStepped:connect(function()
+	local Pos = CFrame.new(math.random(-ShakePower.Value*100,ShakePower.Value*100)/100,math.random(-ShakePower.Value*100,ShakePower.Value*100)/100,math.random(-ShakePower.Value*100,ShakePower.Value*100)/100)*CFrame.Angles(math.rad(math.random(-ShakePower.Value*100,ShakePower.Value*100)/100),math.rad(math.random(-ShakePower.Value*100,ShakePower.Value*100)/100),math.rad(math.random(-ShakePower.Value*100.5,ShakePower.Value*100.5)/10))
+	Tween(CameraOffset,0.1,false,"O",{Value=Pos}):Play()
+end)
+
+Blur.Parent=game:GetService("Lighting")
+Glow.Parent=game:GetService("Lighting")
+local Cleanup
+Cleanup=game:GetService("Players").LocalPlayer.CharacterAdded:connect(function()
+	Cleanup:Disconnect()
+	Shake:Disconnect()
+	Shake2:Disconnect()
+	Blur:Destroy()
+	Glow:Destroy()
+	Shockwave.Disabled=true
+end)
+Shockwave.Parent.Explosion.Volume=5*Shockwave.Parent.FlashPower.Value
+Shockwave.Parent.ExplosionPowerful.Volume=5*Shockwave.Parent.FlashPower.Value
+Tween(Glow,0.2,true,"O",{Brightness=0.75*Shockwave.Parent.FlashPower.Value}):Play()
+Tween(Blur,0.2,false,"O",{Size=12*Shockwave.Parent.FlashPower.Value}):Play()
+for _,Part in pairs(game:GetService("Players").LocalPlayer.Character:GetDescendants())do
+	if Part:IsA("BasePart") then
+		spawn(function()
+			for _=1,10 do
+				game:GetService("RunService").Heartbeat:wait()
+				Part.Velocity=Shockwave.Parent.Velocity.Value
+			end
+		end)
+	end
+end
+if Shockwave.Parent.FlashPower.Value<1/2 then
+	Shockwave.Parent.Explosion:Play()
+	wait(0.5)
+	Tween(Glow,5,true,"O",{Brightness=0}):Play()
+	Tween(Blur,5,false,"O",{Size=0}):Play()
+	Tween(ShakePower,5,false,"O",{Value=0}):Play()
+else
+	Shockwave.Parent.ExplosionPowerful:Play()
+	wait(0.5)
+	Tween(Glow,5,true,"O",{Brightness=0}):Play()
+	wait(10)
+	Tween(Blur,5,false,"O",{Size=0}):Play()
+	Tween(ShakePower,5,false,"O",{Value=0}):Play()
+end
+print("fungsi ke 4")
+end
+
+function LaunchEvent(X, Y, Z)
+local MissileClone = Missile:Clone()
+MissileClone.Parent = workspace
+MissileClone.TargetPoint.Value = Vector3.new(X, Y, Z)
+
+local ExplosionSize = 1
+Script1.Parent.EngineEffect.Trail1.Enabled=true
+Script1.Parent.EngineEffect.Trail2.Enabled=true
+Script1.Parent.EngineEffect.X.Enabled=true
+Script1.Parent.EngineEffect.Y.Enabled=true
+Script1.Parent.EngineEffect.Z.Enabled=true
+Script1.Parent.EngineEffect.ParticleEmitter.Enabled=true
+Script1.Parent.Flame1.Transparency=0.5
+Script1.Parent.Flame2.Transparency=0.25
+Script1.Parent.Flame3.Transparency=0
+local Cloud = game:GetObjects("rbxassetid://5130502810")[1]
+Cloud.Parent = workspace
+Script1.Siren:Play()
+local Target = Script1.Parent.TargetPoint.Value
+Script1.Parent.Primary.CFrame=CFrame.new(Target.X, Target.Y+100000, Target.Z+200000, 4.37113883e-08, -1, 0, 4.37113883e-08, 1.91068547e-15, 1, -1, -4.37113883e-08, 4.37113883e-08)
+Script1.Parent.EngineEffect.Engine:Play()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(10,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 100000, 100000, 4.37113883e-08, -1, 0, 4.37113883e-08, 1.91068547e-15, 1, -1, -4.37113883e-08, 4.37113883e-08)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087000976562,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 99786, 93460, 4.37113883e-08, -1, 0, -0.0327041633, -1.42954448e-09, 0.999465048, -0.999465048, -4.36880043e-08, -0.0327041633)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308893359375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 99145, 86947, 4.37113883e-08, -1, 0, -0.0979452953, -4.28132507e-09, 0.995191872, -0.995191872, -4.35012169e-08, -0.0979452953)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308683203125,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 98079, 80491, 4.37113883e-08, -1, 0, -0.162911803, -7.12110104e-09, 0.986640632, -0.986640632, -4.31274323e-08, -0.162911803)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308790625,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 96593, 74118, 4.37113883e-08, -1, 0, -0.227079824, -9.92597471e-09, 0.973876178, -0.973876178, -4.25694786e-08, -0.227079824)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087802734375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 94693, 67856, 4.37113883e-08, -1, 0, -0.290346652, -1.2691455e-08, 0.956921518, -0.956921518, -4.18283683e-08, -0.290346652)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3086848632812,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 92388, 61732, 4.37113883e-08, -1, 0, -0.35226199, -1.53978608e-08, 0.935901344, -0.935901344, -4.09095477e-08, -0.35226199)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308876171875,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 89687, 55771, 4.37113883e-08, -1, 0, -0.412720442, -1.80405824e-08, 0.910857737, -0.910857737, -3.98148572e-08, -0.412720442)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3086709960937,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 86603, 50000, 4.37113883e-08, -1, 0, -0.471317828, -2.06019557e-08, 0.881963491, -0.881963491, -3.85518497e-08, -0.471317828)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3088038085937,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 83147, 44443, 4.37113883e-08, -1, 0, -0.528115749, -2.30846737e-08, 0.849172354, -0.849172354, -3.71185038e-08, -0.528115749)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087873046875,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 79335, 39124, 4.37113883e-08, -1, 0, -0.582523882, -2.54629278e-08, 0.812813461, -0.812813461, -3.55292045e-08, -0.582523882)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3088052734375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 75184, 34065, 4.37113883e-08, -1, 0, -0.634318888, -2.77269603e-08, 0.773071468, -0.773071468, -3.3792027e-08, -0.634318888)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087078125,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 70711, 29289, 4.37113883e-08, -1, 0, -0.683574975, -2.98800131e-08, 0.729880333, -0.729880333, -3.19040794e-08, -0.683574975)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087078125,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 65935, 24816, 4.37113883e-08, -1, 0, -0.729880214, -3.19040794e-08, 0.683575094, -0.683575094, -2.98800131e-08, -0.729880214)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3088052734375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 60876, 20665, 4.37113883e-08, -1, 0, -0.773071468, -3.3792027e-08, 0.634319007, -0.634319007, -2.77269638e-08, -0.773071468)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087873046875,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 55557, 16853, 4.37113883e-08, -1, 0, -0.812813461, -3.55292045e-08, 0.582524002, -0.582524002, -2.54629313e-08, -0.812813461)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3088038085937,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 50000, 13397, 4.37113883e-08, -1, 0, -0.849172354, -3.71185038e-08, 0.528115869, -0.528115869, -2.30846773e-08, -0.849172354)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3086709960937,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 44229, 10313, 4.37113883e-08, -1, 0, -0.881963491, -3.85518497e-08, 0.471317887, -0.471317887, -2.06019592e-08, -0.881963491)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308876171875,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 38268, 7612, 4.37113883e-08, -1, 0, -0.910857737, -3.98148572e-08, 0.412720501, -0.412720501, -1.80405859e-08, -0.910857737)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3086848632812,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 32144, 5307, 4.37113883e-08, -1, 0, -0.935901344, -4.09095477e-08, 0.35226205, -0.35226205, -1.53978643e-08, -0.935901344)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087802734375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 25882, 3407, 4.37113883e-08, -1, 0, -0.956921518, -4.18283683e-08, 0.290346712, -0.290346712, -1.26914586e-08, -0.956921518)})
+Tween:Play()
+Tween.Completed:wait()
+Tween:Destroy() 
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.308790625,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 19509, 1921, 4.37113883e-08, -1, 0, -0.973876178, -4.25694786e-08, 0.227079913, -0.227079913, -9.92597826e-09, -0.973876178)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3086505859375,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 13053, 856, 4.37113883e-08, -1, 0, -0.986665189, -4.31285052e-08, 0.162763119, -0.162763119, -7.1146018e-09, -0.986665189)})
+Tween:Play()
+Tween.Completed:wait() 
+Tween:Destroy()
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3089129882813,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 6540, 214, 4.37113883e-08, 1.91068547e-15, 1, -0.995176911, 0.098096624, 4.35005632e-08, -0.098096624, -0.995176911, 4.28794156e-09)})
+Tween:Play()
+Tween.Completed:wait()
+Tween:Destroy() 
+local Tween = game:GetService("TweenService"):Create(Script1.Parent.Primary,TweenInfo.new(1.3087000976562,Enum.EasingStyle.Linear),{CFrame=CFrame.new(Target)*CFrame.new(0, 0, 0, 4.37113918e-08, 1.91068568e-15, 1.00000012, -0.999465048, 0.0327041671, 4.36880043e-08, -0.0327041633, -0.999465168, 1.42954637e-09)})
+Tween:Play()
+Tween.Completed:wait()
+Tween:Destroy()
+
+for _,Part in pairs(Script1.Parent:GetChildren())do
+	if Part:IsA("BasePart") then
+		Part:Destroy()
+	end
+end
+Script1.Siren:Stop()
+Script1.Explosion:Play()
+Script1.Wind:Play()
+
+if game.Lighting:FindFirstChildWhichIsA("Atmosphere") then
+	local PreviousDensity = game.Lighting:FindFirstChildWhichIsA("Atmosphere").Density
+
+	game.Lighting:FindFirstChildWhichIsA("Atmosphere").Density = 0
+	game:GetService("TweenService"):Create(game.Lighting:FindFirstChildWhichIsA("Atmosphere"), TweenInfo.new(60), {Density = PreviousDensity}):Play()
+end
+
+Cloud.Scale.Value=ExplosionSize
+Cloud.Parent=workspace
+Cloud:SetPrimaryPartCFrame(CFrame.new(Target))
+local Parts = {}
+
+local function Tween(Ins,Time,Sine,Dir,Prop)
+	return game:GetService("TweenService"):Create(Ins,TweenInfo.new(Time,Sine and Enum.EasingStyle.Sine or Enum.EasingStyle.Linear,Dir=="O" and Enum.EasingDirection.Out or Dir=="I" and Enum.EasingDirection.In or Dir=="IO" and Enum.EasingDirection.InOut),Prop)
+end
+
+
+local CC = Script1.HeatRay
+CC.Parent=game:GetService("Lighting")
+Tween(CC,0.3,true,"O",{Brightness=0.9*ExplosionSize}):Play()
+Tween(Cloud.Width,3*ExplosionSize,true,"O",{Value=1}):Play()
+Tween(Cloud.FireBall.Mesh,1,true,"O",{Scale=Vector3.new(20000,20000,20000)*ExplosionSize}):Play()
+Tween(Cloud.FireBall,0.5,false,"O",{Transparency=1}):Play()
+Tween(Cloud.Primary.H,1,true,"O",{Width0=120000*ExplosionSize,Width1=120000*ExplosionSize}):Play()
+Tween(Cloud.Primary.V,1,true,"O",{Width0=100000*ExplosionSize,Width1=100000*ExplosionSize}):Play()
+Tween(Cloud.Primary.H0,1,true,"O",{Position=Vector3.new(50000*ExplosionSize,1,0)}):Play()
+Tween(Cloud.Primary.H1,1,true,"O",{Position=Vector3.new(-50000*ExplosionSize,1,0)}):Play()
+Tween(Cloud.Primary.V0,1,true,"O",{Position=Vector3.new(0,50001*ExplosionSize,0)}):Play()
+Tween(Cloud.Primary.V1,1,true,"O",{Position=Vector3.new(0,-99999*ExplosionSize,0)}):Play()
+
+Tween(Cloud.Height,20*ExplosionSize,true,"O",{Value=1}):Play()
+
+spawn(function()
+	local Flash = Script1.Flash:Clone()
+	Flash.Parent = Cloud.Primary
+	Flash.Enabled = true
+	wait(10)
+	Tween(Flash.Flash,20,true,"O",{ImageTransparency = 1}):Play()
+end)
+
+spawn(function()
+	for i,v in pairs(Cloud:GetChildren()) do
+		if v:IsA("BasePart") then
+			if v.Name == "Rotate1" or v.Name == "Rotate2" then
+				local Brightness = Instance.new("Decal", v)
+				local Flame = Instance.new("Decal", v)
+				Brightness.Color3 = Color3.fromRGB(-2147483648, -2147483648, -2147483648)
+				Brightness.Texture = "rbxassetid://103461041"
+				Brightness.ZIndex = 2
+				Flame.Color3 = Color3.fromRGB(-2147483648, -2147483648, -8)
+				Flame.Texture = "rbxassetid://103461041"
+				spawn(function()
+					wait(10)
+					Tween(Brightness,5,true,"O",{Transparency = 1}):Play()
+					Tween(Flame,20,true,"O",{Transparency = 1}):Play()
+				end)
+			end
+		end
+	end
+end)
+
+spawn(function()
+	local Respawntime = game:GetService("Players").RespawnTime
+	local ScriptFiles = {}
+	game:GetService("Players").RespawnTime=20
+	spawn(function()
+		for _,Player in pairs(game:GetService("Players"):GetPlayers())do
+			if not Player.Character then
+				Player.CharacterAdded:wait()
+			end
+			local File = Script1.Script:Clone()
+			File.Parent=Player.PlayerGui
+			File.Obj.Value=Cloud
+			AnimDisable()
+			table.insert(ScriptFiles,{Character=Player.Character,Scr=File})
+		end
+	end)
+	local PlrAdded = game:GetService("Players").PlayerAdded:Connect(function(Player)
+		if not Player.Character then
+			Player.CharacterAdded:wait()
+		end
+		local File = Script1.Script:Clone()
+		File.Parent=Player.PlayerGui
+		File.Obj.Value=Cloud
+		AnimDisable()
+		table.insert(ScriptFiles,{Character=Player.Character,Scr=File})
+	end)
+	local function Destruct(Part,i)
+		if Part.Name == "Rotate1" or Part.Name == "Rotate2" or Part.Name == "Primary" or Part.Name == "FireBall" then return end
+		if (Part.Position-Cloud.Primary.Position).Magnitude<Cloud.Primary.HS0.Position.X and (Part.Position-Cloud.Primary.Position).Magnitude>Cloud.Primary.HS0.Position.X-2001/60 then
+			if i<1200*ExplosionSize then
+				Part:BreakJoints()
+				Part.Material = Enum.Material.CorrodedMetal
+			end
+			if not Part.Anchored then
+				Part.Velocity=CFrame.new(Part.Position,Cloud.Primary.Position):vectorToWorldSpace(Vector3.new(0,0,200*(1-(i/(2400*ExplosionSize)))))
+			end
+		end
+	end
+	local function FindParts(Parent,i)
+		if Script1.Parent.AllowDestruction.Value then
+			for _,Part in pairs(Parent:GetChildren())do
+				if Part:IsA("BasePart") then
+					Destruct(Part,i)
+				end
+				if Part:FindFirstChildWhichIsA("BasePart",true) then
+					FindParts(Part,i)
+				end
+			end
+		end
+	end
+	for i = 1,2400*ExplosionSize do
+		game:GetService("RunService").Heartbeat:wait()
+		Cloud.Primary.HS.Transparency=NumberSequence.new(i/(2400*ExplosionSize))
+		Cloud.Primary.VS.Transparency=NumberSequence.new(0.5+(i/(2400*ExplosionSize))/1)
+		Cloud.Primary.HS.Width0=Cloud.Primary.HS.Width0+4000/60
+		Cloud.Primary.VS.Width0=Cloud.Primary.VS.Width0+4000/60
+		Cloud.Primary.HS.Width1=Cloud.Primary.HS.Width1+4000/60
+		Cloud.Primary.VS.Width1=Cloud.Primary.VS.Width1+4000/60
+		Cloud.Primary.HS0.Position=Cloud.Primary.HS0.Position+Vector3.new(2000/60,0,0)
+		Cloud.Primary.HS1.Position=Cloud.Primary.HS1.Position-Vector3.new(2000/60,0,0)
+		Cloud.Primary.VS0.Position=Cloud.Primary.VS0.Position+Vector3.new(0,2000/60,0)
+		Cloud.Primary.VS1.Position=Cloud.Primary.VS1.Position-Vector3.new(0,2000/60,0)
+		for _,Player in pairs(ScriptFiles)do
+			local HRP = Player.Character and Player.Character:FindFirstChild("HumanoidRootPart")
+			local HUM = Player.Character and Player.Character:FindFirstChild("Humanoid")
+			if HRP and HUM then
+				if (HRP.Position-Cloud.Primary.Position).Magnitude<Cloud.Primary.HS0.Position.X and (HRP.Position-Cloud.Primary.Position).Magnitude>Cloud.Primary.HS0.Position.X-2001/60 then
+					spawn(function()
+						local EffectScr = Player.Scr
+						HUM.PlatformStand=true
+						HUM:TakeDamage(200*(1-(i/(2400*ExplosionSize))))
+						EffectScr.FlashPower.Value=1-(i/(2400*ExplosionSize))
+						EffectScr.Velocity.Value=HRP.Velocity+CFrame.new(HRP.Position,Cloud.Primary.Position):vectorToWorldSpace(Vector3.new(0,0,400*(1-(i/(2400*ExplosionSize)))))
+						EffectScr.Shockwave.Disabled=false
+						wait(10)
+						HUM.PlatformStand=false
+					end)
+				end
+			end
+		end
+		FindParts(workspace,i)
+	end
+	local fadeout = Tween(Cloud.Transparency,40*ExplosionSize,false,"O",{Value=1})
+	fadeout:Play()
+	fadeout.Completed:wait()
+	Cloud:Destroy()
+	PlrAdded:Disconnect()
+	game:GetService("Players").RespawnTime=Respawntime
+	for _,Player in pairs(ScriptFiles)do
+		if Player.Scr then
+			Player.Scr:Destroy()
+		end
+	end
+	Cloud:Destroy()
+	CC:Destroy()
+	Script1.Parent:Destroy()
+end)
+spawn(function()
+	wait(0.5)
+	Tween(CC,5,true,"O",{Brightness=0.25,TintColor=Color3.fromRGB(255,150,64)}):Play()
+end)
+spawn(function()
+	wait(10*ExplosionSize)
+	Tween(Cloud.Primary.H,20*ExplosionSize,true,"I",{Width0=0,Width1=0}):Play()
+	Tween(Cloud.Primary.V,20*ExplosionSize,true,"I",{Width0=0,Width1=0}):Play()
+	Tween(Cloud.Primary.H0,20*ExplosionSize,true,"I",{Position=Vector3.new(0,1,0)}):Play()
+	Tween(Cloud.Primary.H1,20*ExplosionSize,true,"I",{Position=Vector3.new(0,1,0)}):Play()
+	Tween(Cloud.Primary.V0,20*ExplosionSize,true,"I",{Position=Vector3.new(0,1,0)}):Play()
+	Tween(Cloud.Primary.V1,20*ExplosionSize,true,"I",{Position=Vector3.new(0,1,0)}):Play()
+	Tween(CC,20*ExplosionSize,true,"I",{Brightness=0,TintColor=Color3.fromRGB(255,255,255)}):Play()
+end)
+wait(1)
+Tween(Cloud.Primary.H,10*ExplosionSize,true,"O",{Width0=50000*ExplosionSize,Width1=50000*ExplosionSize}):Play()
+Tween(Cloud.Primary.V,10*ExplosionSize,true,"O",{Width0=40000*ExplosionSize,Width1=40000*ExplosionSize}):Play()
+Tween(Cloud.Primary.H0,10*ExplosionSize,true,"O",{Position=Vector3.new(25000*ExplosionSize,1,0)}):Play()
+Tween(Cloud.Primary.H1,10*ExplosionSize,true,"O",{Position=Vector3.new(-25000*ExplosionSize,1,0)}):Play()
+Tween(Cloud.Primary.V0,10*ExplosionSize,true,"O",{Position=Vector3.new(0,20001*ExplosionSize,0)}):Play()
+Tween(Cloud.Primary.V1,10*ExplosionSize,true,"O",{Position=Vector3.new(0,-19999*ExplosionSize,0)}):Play()
+print("fungsi ke 2")
+-----	MissileClone.Script.Disabled = false
+end
+
+print("fungsi ke 1")
+
+local Frame = LocalScript.Parent
+
+local XAxis = Frame.XAxis
+local YAxis = Frame.YAxis
+local ZAxis = Frame.ZAxis
+local CurrentLocation = Frame.CurrentLocation
+
+local LaunchButton = Frame.LaunchButton
+local LaunchEvent = Frame.LaunchEvent
+
+local TargetButton = Frame.TargetButton
+local MissileButton = Frame.MissileButton
+
+local TargetPoint = LocalScript.TargetPoint
+local TargetSpectate = LocalScript.TargetSpectate
+
+local Player = game:GetService("Players").LocalPlayer
+local Character = Player.Character
+
+local CurrentCamera = workspace.CurrentCamera
+
+local Debounce = false
+
+local Spectating = false
+local Detonated = false
+
+function Update()
+	pcall(function() --// Prevent the LocalScript from erroring even putting random letters instead of numbers on it
+		TargetPoint.Position = Vector3.new(XAxis.Text, YAxis.Text, ZAxis.Text)
+		TargetSpectate.Position = Vector3.new(XAxis.Text, YAxis.Text + 90000, ZAxis.Text)
+	end)
+end
+
+XAxis:GetPropertyChangedSignal("Text"):Connect(function()
+	Update()
+end)
+YAxis:GetPropertyChangedSignal("Text"):Connect(function()
+	Update()
+end)
+ZAxis:GetPropertyChangedSignal("Text"):Connect(function()
+	Update()
+end)
+
+LaunchButton.MouseButton1Click:Connect(function()
+	if Debounce then return end
+	Debounce = true
+	LocalScript.Launch:Play()
+	LaunchEvent(TargetPoint.Position.X, TargetPoint.Position.Y, TargetPoint.Position.Z)
+	wait(40)
+	Detonated = true
+	TargetPoint.CloudRadiusSphere.Visible = false
+	TargetPoint.FlameRadiusSphere.Visible = false
+	TargetPoint.ShockwaveRadiusSphere.Visible = false
+	TargetPoint.CloudRadius.Visible = false
+	TargetPoint.FlameRadius.Visible = false
+	TargetPoint.ShockwaveRadius.Visible = false
+	TargetPoint.TargetPoint.Visible = false
+	wait(60)
+	TargetPoint.CloudRadiusSphere.Visible = true
+	TargetPoint.FlameRadiusSphere.Visible = true
+	TargetPoint.ShockwaveRadiusSphere.Visible = true
+	TargetPoint.CloudRadius.Visible = true
+	TargetPoint.FlameRadius.Visible = true
+	TargetPoint.ShockwaveRadius.Visible = true
+	TargetPoint.TargetPoint.Visible = true
+	Detonated = false
+	Debounce = false
+end)
+
+TargetButton.MouseButton1Click:Connect(function()
+	if Spectating then
+		Spectating = false
+		CurrentCamera.CameraSubject = Character:FindFirstChildWhichIsA("Humanoid")
+		if not Detonated then
+			TargetPoint.CloudRadiusSphere.Visible = true
+			TargetPoint.FlameRadiusSphere.Visible = true
+			TargetPoint.ShockwaveRadiusSphere.Visible = true
+		end
+	else
+		Spectating = true
+		CurrentCamera.CameraSubject = TargetSpectate
+		TargetPoint.CloudRadiusSphere.Visible = false
+		TargetPoint.FlameRadiusSphere.Visible = false
+		TargetPoint.ShockwaveRadiusSphere.Visible = false
+	end
+end)
+
+MissileButton.MouseButton1Click:Connect(function()
+	if workspace:FindFirstChild("Missile") and workspace:FindFirstChild("Missile"):FindFirstChild("Primary") then
+		if Spectating then
+			Spectating = false
+			CurrentCamera.CameraSubject = Character:FindFirstChildWhichIsA("Humanoid")
+			if not Detonated then
+				TargetPoint.CloudRadiusSphere.Visible = true
+				TargetPoint.FlameRadiusSphere.Visible = true
+				TargetPoint.ShockwaveRadiusSphere.Visible = true
+			end
+		else
+			Spectating = true
+			CurrentCamera.CameraSubject = workspace:FindFirstChild("Missile"):FindFirstChild("Primary")
+			TargetPoint.CloudRadiusSphere.Visible = false
+			TargetPoint.FlameRadiusSphere.Visible = false
+			TargetPoint.ShockwaveRadiusSphere.Visible = false
+		end
+	end
+end)
+
+while wait(0.5) do
+	if Character:FindFirstChild("HumanoidRootPart") then
+		CurrentLocation.Text = Character:FindFirstChild("HumanoidRootPart").Position.X..", "..Character:FindFirstChild("HumanoidRootPart").Position.Y..", "..Character:FindFirstChild("HumanoidRootPart").Position.Z
+	end
+end
+print("fungsi ke 3")
+
+
+
+if enabled == true then
+local skids = {}
+for _,v in ipairs(w0:GetDescendants()) do
+	if v:IsA("SpawnLocation") then
+		table.insert(skids,v)
+	end
+end
+if #skids > 0 then
+	local lastSpawn
+	local function pwnedYoulol()
+		if #skids == 1 then
+			return skids[1]
+		end
+		local pick
+		repeat
+			pick = skids[math.random(1,#skids)]
+		until pick ~= lastSpawn
+		lastSpawn = pick
+		return pick
+	end
+	local function titi(char)
+		local hrp = char:WaitForChild("HumanoidRootPart",4.4)
+		if not hrp then return end
+		local spawn = pwnedYoulol()
+		if spawn then
+			hrp.CFrame = spawn.CFrame + Vector3.new(0,2.3,0)
+		end
+	end
+	local function titi2(plr)
+		plr.CharacterAdded:Connect(titi)
+		if plr.Character then
+			task.spawn(titi,plr.Character)
+		end
+	end
+	for _,plr in ipairs(Players:GetPlayers()) do titi2(plr) end Players.PlayerAdded:Connect(titi2)
+end
+local sitting = false local cooldown = false
+local cooldownTime = 1
+local currentWeld
+local jumpConnection
+local function Unsit(currentWeld)
+if not sitting then return end
+sitting = false
+if currentWeld and currentWeld.Parent then
+	currentWeld.Enabled = false
+	currentWeld:Destroy()
+	currentWeld = nil
+end
+if jumpConnection then
+		jumpConnection:Disconnect()
+		jumpConnection = nil
+end
+humanoid.Sit = false
+cooldown = true
+task.delay(cooldownTime, function() cooldown = false end)
+end
+local function SitOnSeat(seat)
+	if sitting or cooldown then return end
+	if not seat or not seat:IsDescendantOf(workspace) then return end
+	local root = character:FindFirstChild("HumanoidRootPart")
+	if not root then return end
+	sitting = true
+	character:MoveTo(seat.Position)
+	task.wait(0.04)
+	humanoid.Sit = true
+	humanoid.Jump = false
+	root.CFrame = seat.CFrame * CFrame.new(0, 1.56732728992, 0)
+	currentWeld = Instance.new("WeldConstraint")
+	currentWeld.Part0 = seat
+	currentWeld.Part1 = root
+	currentWeld.Parent = seat
+	jumpConnection = humanoid.Jumping:Connect(function(jumping)
+		if jumping then
+			Unsit(currentWeld)
+		end
+	end)
+end
+local function ConnectSeat(seat)
+if not (seat:IsA("Seat") or seat:IsA("VehicleSeat")) then
+return
+end
+seat.Touched:Connect(function(hit)
+if sitting or cooldown then
+return
+end
+local model = hit.Parent
+if not model then
+return
+end
+local hum = model:FindFirstChildOfClass("Humanoid")
+if hum ~= humanoid then return end
+SitOnSeat(seat)
+end)
+end
+for _, obj in ipairs(workspace:GetDescendants()) do if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end
+workspace.DescendantAdded:Connect(function(obj) if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end)
+else end  --// 0ZCAF HAXXXXXXXXXXXXXXXXXX
+

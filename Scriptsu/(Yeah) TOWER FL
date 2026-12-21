@@ -1,0 +1,112 @@
+local Blues = workspace.tower.sections.start.floors.logo.Blues
+local Oranges = workspace.tower.sections.start.floors.logo.Oranges
+local FinishGlow = workspace.tower.sections.finish.FinishGlow
+function FUCK_FATHUL()
+local TweenService = game:GetService("TweenService")
+local player = game.Players.LocalPlayer
+local char = player.Character or player.CharacterAdded:Wait()
+local hrp = char:WaitForChild("HumanoidRootPart")
+local target = workspace.tower.sections.finish.FinishGlow
+local tween = TweenService:Create(hrp, TweenInfo.new(0.5, Enum.EasingStyle.Linear), {CFrame = target.CFrame + Vector3.new(0, 1.2, 0)})
+tween:Play()
+end
+
+function DORK_FATHUL()
+    for _, obj in ipairs(workspace:GetDescendants()) do
+        if obj:IsA("BasePart") and obj.Name == "killpart" then
+            local skip = false
+            for _, child in ipairs(Blues:GetChildren()) do
+                if obj == child then
+                    skip = true
+                    break
+                end
+            end
+            for _, child in ipairs(Oranges:GetChildren()) do
+                if obj == child then
+                    skip = true
+                    break
+                end
+            end
+            if obj == FinishGlow then skip = true end
+            if not skip then
+                obj:Destroy()
+            end
+        end
+    end
+end
+
+local Gears = game:GetService("ReplicatedStorage").Assets.Gears
+function GETTOOLDORK()
+for _, exo in ipairs(Gears:GetChildren()) do
+    if exo:IsA("Tool") then
+        local exo1 = exo:Clone()
+        exo1.Parent = game:GetService'Players'.LocalPlayer.Backpack
+    end
+end
+end
+local ha = math.random(5911595, 128299699)
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local screenGui = Instance.new("ScreenGui")
+screenGui.ResetOnSpawn = false
+screenGui.Name = ha 
+screenGui.Parent = game:WaitForChild("CoreGui")
+local TextButton = Instance.new("TextButton")
+TextButton.Parent = screenGui
+TextButton.Name = ha .. "Free_NOIKP7J8JL5UQZX"
+TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderColor3 = Color3.fromRGB(255, 0, 0)
+TextButton.Position = UDim2.new(0.022, 0, 0.028, 0)
+TextButton.Size = UDim2.new(0, 200, 0, 50)
+TextButton.Font = Enum.Font.SciFi
+TextButton.Text = "Open GUI"
+TextButton.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextButton.TextScaled = true
+TextButton.TextWrapped = true
+TextButton.Draggable = true
+local Frame = Instance.new("Frame")
+Frame.Parent = screenGui
+Frame.Name = ha .. "Free_HKLP7J8KL53VPXT"
+Frame.Active = true
+Frame.BackgroundColor3 = Color3.fromRGB(39, 39, 39)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.4, 0, 0.4, 0)
+Frame.Size = UDim2.new(0, 900, 0, 450)
+Frame.Draggable = true
+local screenGui2 = game:WaitForChild("CoreGui"):WaitForChild(ha)
+local TextButton2 = screenGui2:WaitForChild(ha .. "Free_NOIKP7J8JL5UQZX")
+local Frameeeee2 = screenGui2:WaitForChild(ha .. "Free_HKLP7J8KL53VPXT")
+TextButton2.MouseButton1Click:Connect(function()
+	Frameeeee2.Visible = not Frameeeee2.Visible
+end)
+local function createButton(text, pos, callback)
+    local button = Instance.new("TextButton")
+    button.Size = UDim2.new(0, 100, 0, 50)
+    button.Name = ha .. "Free_P4L6ST1NE"
+    button.Position = pos
+    button.Text = text
+    button.BackgroundColor3 = Color3.fromRGB(255, 0, 0) 
+    button.TextColor3 = Color3.new(1, 1, 1)
+    button.Parent = Frameeeee2
+    button.TextScaled = true
+    local kk = Instance.new("UICorner", button) 
+    kk.CornerRadius = UDim.new(0, 8) 
+    button.MouseButton1Click:Connect(callback)
+    return button
+end
+
+createButton("Close", UDim2.new(0, 8, 0, 8), function()
+screenGui2:Destroy()
+end)
+
+createButton("INSTANT WIN", UDim2.new(0, 108, 0, 8), function()
+FUCK_FATHUL()
+end)
+
+createButton("DELETE KILLPART", UDim2.new(0, 208, 0, 8), function()
+DORK_FATHUL()
+end)
+
+createButton("GET TOOL", UDim2.new(0, 8, 0, 58), function()
+GETTOOLDORK()
+end)

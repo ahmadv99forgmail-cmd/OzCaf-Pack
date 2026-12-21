@@ -1,0 +1,95 @@
+--[[ Project Syn - Hybrid (xpcall Scanner) ]]
+
+---- dex explorer ykyk
+loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()	
+
+task.spawn(function()
+    local Players = game:GetService("Players")
+    local Workspace = game:GetService("Workspace")
+    local SSS = game:FindFirstChild("ServerScriptService") or Instance.new("Folder")
+    SSS.Name = "ServerScriptService"
+    SSS.Parent = game
+    local ST = game:FindFirstChild("ServerStorage") or Instance.new("Folder")
+    ST.Name = "ServerStorage"
+    ST.Parent = game
+    local seen_paths = {}
+    local seen_remotes = {}
+    local function create_path_instances(path)
+        if type(path) ~= "string" or seen_paths[path] then return end
+        seen_paths[path] = true
+        local current, relativePath
+        if path:sub(1, 20) == "ServerScriptService." then
+            current = SSS
+            relativePath = path:sub(21)
+        elseif path:sub(1, 14) == "ServerStorage." then
+            current = ST
+            relativePath = path:sub(15)
+        else
+            return
+        end
+        for part in relativePath:gmatch("[^%.]+") do
+            local child = current:FindFirstChild(part)
+            if not child then
+                child = Instance.new("Script")
+                child.Name = part
+                child.Parent = current
+            end
+            current = child
+        end
+    end
+    local function extract_and_build(text)
+        if type(text) ~= "string" then return end
+        for path in text:gmatch("ServerScriptService%.[%w_%.]+") do create_path_instances(path) end
+        for path in text:gmatch("ServerStorage%.[%w_%.]+") do create_path_instances(path) end
+    end
+    pcall(function()
+        local yt = gethui()
+        yt.Name = "GETH - UI"
+    end)
+    local function build_remote_structure(remote)
+        if seen_remotes[remote] then return end
+        seen_remotes[remote] = true
+        local current = Workspace
+        for part in remote:GetFullName():gmatch("[^%.]+") do
+            if part ~= "Workspace" then
+                local child = current:FindFirstChild(part)
+                if not child then
+                    child = Instance.new("ModuleScript")
+                    child.Name = part
+                    child.Parent = current
+                end
+                current = child
+            end
+        end
+    end
+    local function scan_remote(remote)
+        build_remote_structure(remote)
+        if remote:IsA("RemoteFunction") then
+            xpcall(function()
+                remote:InvokeServer()
+            end, function(err)
+                local trace = debug.traceback(err, 2)
+                extract_and_build(tostring(err))
+                extract_and_build(trace)
+            end)
+        elseif remote:IsA("RemoteEvent") then
+            xpcall(function()
+                remote:FireServer()
+            end, function(err)
+                local trace = debug.traceback(err, 2)
+                extract_and_build(tostring(err))
+                extract_and_build(trace)
+            end)
+        end
+    end
+    local function scan_target(target)
+        for _, object in ipairs(target:GetDescendants()) do
+            if object:IsA("RemoteEvent") or object:IsA("RemoteFunction") then
+                scan_remote(object)
+            end
+        end
+    end
+    scan_target(game:GetService("ReplicatedStorage"))
+    scan_target(Workspace)
+    scan_target(Players)
+end)

@@ -1,0 +1,313 @@
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local WorkspaceService = game:GetService("Workspace")
+local TweenService = game:GetService("TweenService")
+
+local screenGui = Instance.new("ScreenGui", gethui())
+screenGui.Name = "cmdArc"
+screenGui.IgnoreGuiInset = true
+
+local Frame = Instance.new("Frame", screenGui)
+Frame.Size = UDim2.new(0, 380, 0, 380)
+Frame.Position = UDim2.new(0.5, -140, 0.5, -140)
+Frame.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+Frame.BorderSizePixel = 2
+Frame.BackgroundTransparency = 0.5
+Frame.BorderColor3 = Color3.fromRGB(255, 255, 200)
+Frame.Active = true
+Frame.Draggable = true
+Frame.ClipsDescendants = true
+Instance.new("UICorner", Frame).CornerRadius = UDim.new(0, 8)
+
+local GoldGrad = Instance.new("UIGradient", Frame)
+GoldGrad.Color = ColorSequence.new({
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 215, 0)),
+    ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 150)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 77, 0))
+})
+
+task.spawn(function()
+    while true do
+        local t = TweenService:Create(GoldGrad, TweenInfo.new(2, Enum.EasingStyle.Linear), {Offset = Vector2.new(1, 0)})
+        t:Play()
+        task.wait(2)
+        GoldGrad.Offset = Vector2.new(-1, 0)
+    end
+end)
+
+local FrameShadow = Instance.new("UIShadow", Frame)
+
+local TitleBar = Instance.new("Frame", Frame)
+TitleBar.Size = UDim2.new(1, 0, 0, 35)
+TitleBar.Position = UDim2.new(0, 0, 0, 0)
+TitleBar.BackgroundTransparency = 1
+
+local MinBtn = Instance.new("TextButton", TitleBar)
+MinBtn.Size = UDim2.new(0, 25, 0, 25)
+MinBtn.Position = UDim2.new(1, -30, 0.5, -12.5)
+MinBtn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MinBtn.Text = "-"
+MinBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+MinBtn.Font = Enum.Font.GothamBold
+MinBtn.TextSize = 14
+Instance.new("UICorner", MinBtn).CornerRadius = UDim.new(0, 5)
+
+local MinBtnStroke = Instance.new("UIStroke", MinBtn)
+MinBtnStroke.Thickness = 1
+MinBtnStroke.Color = Color3.fromRGB(255, 0, 0)
+
+local MainTitle = Instance.new("TextLabel", TitleBar)
+MainTitle.Size = UDim2.new(1, -40, 1, 0)
+MainTitle.Position = UDim2.new(0, 5, 0, 0)
+MainTitle.BackgroundTransparency = 1
+MainTitle.Text = "tools dropper"
+MainTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+MainTitle.Font = Enum.Font.SourceSansBold
+MainTitle.TextSize = 16
+MainTitle.TextXAlignment = Enum.TextXAlignment.Left
+
+local SubTitle = Instance.new("TextLabel", Frame)
+SubTitle.Size = UDim2.new(1, -20, 0, 20)
+SubTitle.Position = UDim2.new(0, 10, 0, 40)
+SubTitle.BackgroundTransparency = 1
+SubTitle.Text = "made by 0zCaf"
+SubTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+SubTitle.Font = Enum.Font.Gotham
+SubTitle.TextSize = 11
+SubTitle.TextXAlignment = Enum.TextXAlignment.Left
+
+local StockLabel = Instance.new("TextLabel", Frame)
+StockLabel.Size = UDim2.new(1, -20, 0, 45)
+StockLabel.Position = UDim2.new(0, 10, 0, 65)
+StockLabel.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+StockLabel.Text = "TOOLS: 0"
+StockLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+StockLabel.Font = Enum.Font.SourceSansBold
+StockLabel.TextSize = 24
+Instance.new("UICorner", StockLabel).CornerRadius = UDim.new(0, 6)
+
+local StockStroke = Instance.new("UIStroke", StockLabel)
+StockStroke.Thickness = 1
+StockStroke.Color = Color3.fromRGB(255, 0, 0)
+
+local function updateBombCount()
+    local count = 0
+    if game.Players.LocalPlayer.Character then
+        for _, v in pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+            if v:IsA("Tool") then count = count + 1 end
+        end
+    end
+    for _, v in pairs(game.Players.LocalPlayer.Backpack:GetChildren()) do
+        if v:IsA("Tool") then count = count + 1 end
+    end
+    StockLabel.Text = "TOOLS: " .. count
+end
+updateBombCount()
+RunService.Heartbeat:Connect(updateBombCount)
+
+local function CreateButton(text, posY)
+    local btn = Instance.new("TextButton", Frame)
+    btn.Size = UDim2.new(0, 260, 0, 32)
+    btn.Position = UDim2.new(0.5, -130, 0, posY)
+    btn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    btn.Text = text
+    btn.BackgroundTransparency = 0.5
+    btn.TextColor3 = Color3.fromRGB(255, 255, 255)
+    btn.Font = Enum.Font.GothamBold
+    btn.TextSize = 12
+    Instance.new("UICorner", btn).CornerRadius = UDim.new(0, 5)
+    local btnStroke = Instance.new("UIStroke", btn)
+    btnStroke.Thickness = 1
+    btnStroke.Color = Color3.fromRGB(255, 0, 0)
+    return btn
+end
+
+local ReloadBombBtn = CreateButton("Spawn a tool", 120)
+local EquipBombBtn = CreateButton("Get tool to Backpack", 158)
+local FireStrikeBtn = CreateButton("DROP TOOL", 196)
+local restete = CreateButton("reset", 234)
+local replicationppl = CreateButton("Replication Ui [replicate tool]", 269)
+local EQUIPALL = CreateButton("Equip All Tool", 300)
+local SetTranspar = CreateButton("Invisible Character : OFF", 338)
+
+local isSpamming = false
+local runConnection
+local WHUT = {};
+      function WHUT:paint()
+			if workspace.Handle then
+				workspace.Handle.CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+				workspace.Handle.Transparency = 1
+				workspace.Handle.CanCollide = false
+			else
+				workspace["Handle"].CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+				workspace["Handle"].Transparency = 1
+				workspace["Handle"].CanCollide = false
+         end
+      end
+
+      function WHUT:equip()
+			for _, tool in ipairs(game.Players.LocalPlayer.Backpack:GetChildren()) do
+				if tool:IsA("Tool") then
+					tool.Parent = game.Players.LocalPlayer.Character
+				end
+			end
+      end
+
+local function lapeace()
+	if isSpamming then
+		isSpamming = false
+	   if runConnection then
+			runConnection:Disconnect()
+			runConnection = nil
+		end
+		ReloadBombBtn.Text = "Spawn a tool"
+		return
+	end
+   isSpamming = true
+	ReloadBombBtn.Text = "Stop Spawn a tool"
+	local elapsed = 0
+	local interval = 0.05/120 -- 0.05 mms /120 fps
+	runConnection = RunService.Heartbeat:Connect(function(dt)
+		elapsed += dt
+		if elapsed < interval then			return		end
+		elapsed -= interval
+		local character = game.Players.LocalPlayer.Character
+		if character then
+			for _, tool in ipairs(character:GetChildren()) do
+				if tool:IsA("Tool") then
+					tool.Parent = WorkspaceService
+				end
+			end
+		end
+		WHUT:paint()
+		WHUT:equip()
+	end)
+end
+
+ReloadBombBtn.MouseButton1Down:Connect(lapeace)
+
+EquipBombBtn.MouseButton1Click:Connect(function()
+--[=[
+
+			for _, v in pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+				if v.Name == "Spray" then
+					if v.Handle and v.Handle:FindFirstChild("Mesh") then
+					----	v.Handle.Mesh:Destroy()
+					end
+					v.Parent = workspace
+				end
+			end
+    local sprays = {}
+    for _, v in pairs(player.Backpack:GetChildren()) do
+        if v.Name == "Spray" then table.insert(sprays, v) end
+    end
+    for _, spr in pairs(sprays) do
+        spr.Parent = player.Character
+    end
+    updateBombCount()
+]=]
+local Players = game:GetService("Players")
+local barbarbarbarbarbatbar = game:GetService("Workspace")
+local player = game.Players.LocalPlayer
+local character = player.Character or player.CharacterAdded:Wait()
+local hrp = character:WaitForChild("HumanoidRootPart")
+local lastPRE = hrp.Position
+local function tp(cf)	hrp.CFrame = cf end
+
+for _, obj in ipairs(barbarbarbarbarbatbar:GetDescendants()) do
+	if obj:IsA("Tool") then
+		local kontol = obj:FindFirstChild("Handle") or obj:FindFirstChildWhichIsA("BasePart")
+		if kontol then
+			kontol.Position = hrp.Position
+         kontol.CanCollide = false
+		end
+	end
+end
+
+end)
+
+FireStrikeBtn.MouseButton1Click:Connect(function()
+       for _, tool in pairs(game.Players.LocalPlayer.Backpack:GetChildren()) do
+             if tool:IsA("Tool") then
+                tool.Parent = game.Players.LocalPlayer.Character
+             end
+        end
+         wait(0.1)
+			for _, v in pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+				if v:IsA("Tool") then
+					v.Parent = WorkspaceService
+                  -- for _, obj in pairs(v:GetDescendants()) do
+                  --       if obj:IsA("Sound") then
+                  --           obj:Play()
+                  --       end
+                  -- end
+				end
+			end
+--[[
+        game.Players.LocalPlayer.Character.Parent = TweenService
+        wait(0.8)
+        game.Players.LocalPlayer.Character.Parent = WorkspaceService
+
+        for _, tool in pairs(WorkspaceService:GetChildren()) do
+        if tool:IsA("Tool") then
+        if tool.Name == "Spray" then
+        tool.Parent = game.Players.LocalPlayer.Backpack
+        tool.Handle.CanCollide = true
+        tool.Handle.Position = game.Players.LocalPlayer.Character.Head.Position + Vector3.new(0,5,-5)
+        task.wait(1)
+        tool.Parent = game.Players.LocalPlayer.Character
+       end
+       end
+       end
+]]
+end)
+
+restete.MouseButton1Click:Connect(function()
+    game.Players.LocalPlayer.Character.Humanoid.Health = 0
+end)
+
+replicationppl.MouseButton1Click:Connect(function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/tMYrf22E"))()
+end)
+
+EQUIPALL.MouseButton1Click:Connect(function()
+        for _, tool in pairs(game.Players.LocalPlayer.Backpack:GetChildren()) do
+             if tool:IsA("Tool") then
+                tool.Parent = game.Players.LocalPlayer.Character
+             end
+        end
+end)
+
+local invisibleCharacter = false
+local function setInvisible(state)
+	for _, v in ipairs(game.Players.LocalPlayer.Character:GetDescendants()) do
+		if v:FindFirstAncestorOfClass("Tool") then continue end
+		if v:IsA("BasePart") then
+     		if v:FindFirstAncestorOfClass("Decal") then continue end
+     		if v:FindFirstAncestorOfClass("Texture") then continue end
+			v.Transparency = state and 1 or 0
+		end
+	end
+end
+local function startStopInvisible()
+	invisibleCharacter = not invisibleCharacter
+	if invisibleCharacter then
+		SetTranspar.Text = "Invisible Character : ON"
+		setInvisible(true)
+      game.Players.LocalPlayer.Character.HumanoidRootPart.Transparency = 1
+	else
+		SetTranspar.Text = "Invisible Character : OFF"
+		setInvisible(false)
+      game.Players.LocalPlayer.Character.HumanoidRootPart.Transparency = 1
+	end
+end
+
+SetTranspar.MouseButton1Down:Connect(startStopInvisible)
+
+MinBtn.MouseButton1Click:Connect(function()
+    minimized = not minimized
+    local targetSize = minimized and UDim2.new(0, 280, 0, 35) or UDim2.new(0, 380, 0, 380)
+    TweenService:Create(Frame, TweenInfo.new(0.4, Enum.EasingStyle.Quart, Enum.EasingDirection.Out), {Size = targetSize}):Play()
+    MinBtn.Text = minimized and "+" or "-"
+end)
