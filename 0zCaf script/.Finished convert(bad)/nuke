@@ -1,0 +1,745 @@
+--Made By @gavinrgb27
+
+-- Converted by gavindrgb27
+
+
+
+
+
+
+
+
+
+local plr = game:GetService("Players").LocalPlayer
+local PlrGui = plr:WaitForChild("PlayerGui")
+local Backpack = plr:WaitForChild("Backpack")
+local MainAsset = game:GetObjects("rbxassetid://4832967293")[1]
+if not MainAsset then return end
+
+MainAsset.Parent = workspace
+
+ NukeGui = MainAsset:FindFirstChild("NukeGui")
+
+NukeGui.Parent = PlrGui
+
+ Frame = NukeGui:FindFirstChild("Frame")
+ Start = Frame:GetChildren()[2]
+ Script = Start:FindFirstChild("Script")
+-- PATH: Script
+task.spawn(function()
+    local script = Script
+getgenv().RemoteFuncs = getgenv().RemoteFuncs or {}
+script.Parent.MouseButton1Click:Connect(function()
+	--Made By @gavinrgb27
+
+-- Converted by gavindrgb27
+
+
+
+
+
+
+
+
+
+local plr = game:GetService("Players").LocalPlayer
+local PlrGui = plr:WaitForChild("PlayerGui")
+local Backpack = plr:WaitForChild("Backpack")
+local MainAsset = game:GetObjects("rbxassetid://1699614667")[1]
+if not MainAsset then return end
+
+MainAsset.Parent = workspace
+
+
+
+ nuke = MainAsset:FindFirstChild("nuke")
+-- PATH: nuke
+task.spawn(function()
+    local script = nuke
+getgenv().RemoteFuncs = getgenv().RemoteFuncs or {}
+local Player = game.Players:GetPlayerFromCharacter(script.Parent.Parent.Parent.Parent.Parent)
+local Mouse,mouse,UserInputService,ContextActionService
+do
+	script.Parent = Player.Character
+	local CAS = {Actions={}}
+	local Event = Instance.new("RemoteEvent")
+	Event.Name = "UserInput_Event"
+	Event.Parent = Player.Character
+	local fakeEvent = function()
+		local t = {_fakeEvent=true}
+		t.Connect = function(self,f)self.Function=f end
+		t.connect = t.Connect
+		return t
+	end
+    local m = {Target=nil,Hit=CFrame.new(),KeyUp=fakeEvent(),KeyDown=fakeEvent(),Button1Up=fakeEvent(),Button1Down=fakeEvent()}
+	local UIS = {InputBegan=fakeEvent(),InputEnded=fakeEvent()}
+	function CAS:BindAction(name,fun,touch,...)
+		CAS.Actions[name] = {Name=name,Function=fun,Keys={...}}
+	end
+	function CAS:UnbindAction(name)
+		CAS.Actions[name] = nil
+	end
+	local function te(self,ev,...)
+		local t = m[ev]
+		if t and t._fakeEvent and t.Function then
+			t.Function(...)
+		end
+	end
+	m.TrigEvent = te
+	UIS.TrigEvent = te
+	getgenv().RemoteFuncs['Event'] = function(plr,io)
+if plr~=Player then return end
+		if io.isMouse then
+			m.Target = io.Target
+			m.Hit = io.Hit
+		elseif io.UserInputType == Enum.UserInputType.MouseButton1 then
+	        if io.UserInputState == Enum.UserInputState.Begin then
+				m:TrigEvent("Button1Down")
+			else
+				m:TrigEvent("Button1Up")
+			end
+		else
+			for n,t in pairs(CAS.Actions) do
+				for _,k in pairs(t.Keys) do
+					if k==io.KeyCode then
+						t.Function(t.Name,io.UserInputState,io)
+					end
+				end
+			end
+	        if io.UserInputState == Enum.UserInputState.Begin then
+	            m:TrigEvent("KeyDown",io.KeyCode.Name:lower())
+				UIS:TrigEvent("InputBegan",io,false)
+			else
+				m:TrigEvent("KeyUp",io.KeyCode.Name:lower())
+				UIS:TrigEvent("InputEnded",io,false)
+	        end
+	    end
+end
+	Mouse,mouse,UserInputService,ContextActionService = m,m,UIS,CAS
+	end
+
+local Player = game.Players:GetPlayerFromCharacter(script.Parent.Parent.Parent.Parent.Parent)
+Character=Player.Character
+hum = Character.Humanoid
+LeftArm=Character["Left Arm"]
+LeftLeg=Character["Left Leg"]
+RightArm=Character["Right Arm"]
+RightLeg=Character["Right Leg"]
+Root=Character["HumanoidRootPart"]
+Head=Character["Head"]
+Torso=Character["Torso"]
+Neck=Torso["Neck"]
+walking = false
+hitdebounce = false
+RunSrv = game:GetService("RunService")
+RenderStepped = game:GetService("RunService").RenderStepped
+removeuseless = game:GetService("Debris")
+smoothen = game:GetService("TweenService")
+cam = workspace.CurrentCamera
+
+screenGui = Instance.new("ScreenGui")
+screenGui.Parent = script.Parent
+
+function damagealll(Radius,Position)		
+	local Returning = {}		
+	for _,v in pairs(workspace:GetChildren()) do		
+		if v~=Character and v:FindFirstChildOfClass('Humanoid') and v:FindFirstChild('Torso') or v:FindFirstChild('UpperTorso') then
+if v:FindFirstChild("Torso") then		
+			local Mag = (v.Torso.Position - Position).magnitude		
+			if Mag < Radius then		
+				table.insert(Returning,v)		
+			end
+elseif v:FindFirstChild("UpperTorso") then	
+			local Mag = (v.UpperTorso.Position - Position).magnitude		
+			if Mag < Radius then		
+				table.insert(Returning,v)		
+			end
+end	
+		end		
+	end		
+	return Returning		
+end
+
+ArtificialHB = Instance.new("BindableEvent", script)
+ArtificialHB.Name = "Heartbeat"
+script:WaitForChild("Heartbeat")
+
+frame = 1 / 60
+tf = 0
+allowframeloss = false
+tossremainder = false
+
+
+lastframe = tick()
+script.Heartbeat:Fire()
+
+
+game:GetService("RunService").Heartbeat:connect(function(s, p)
+	tf = tf + s
+	if tf >= frame then
+		if allowframeloss then
+			script.Heartbeat:Fire()
+			lastframe = tick()
+		else
+			for i = 1, math.floor(tf / frame) do
+				script.Heartbeat:Fire()
+			end
+			lastframe = tick()
+		end
+		if tossremainder then
+			tf = 0
+		else
+			tf = tf - frame * math.floor(tf / frame)
+		end
+	end
+end)
+
+function swait(num)
+	if num == 0 or num == nil then
+		game:service("RunService").Stepped:wait(0)
+	else
+		for i = 0, num do
+			game:service("RunService").Stepped:wait(0)
+		end
+	end
+end
+
+for _,x in pairs(Character:GetChildren()) do
+if x:IsA("Decal") then x:Remove() end
+end
+
+function SOUND(PARENT,ID,VOL,LOOP,REMOVE)
+so = Instance.new("Sound")
+so.Parent = PARENT
+so.SoundId = "rbxassetid://"..ID
+so.Volume = VOL
+so.Looped = LOOP
+so:Play()
+removeuseless:AddItem(so,REMOVE)
+end
+
+THESOUNDYOUDONTWANTTOHEAR = Instance.new("Sound",workspace)
+THESOUNDYOUDONTWANTTOHEAR.SoundId = "rbxassetid://3237286675"
+THESOUNDYOUDONTWANTTOHEAR.Volume = 2
+THESOUNDYOUDONTWANTTOHEAR:Play()
+
+UHOH = Instance.new("Sound",workspace)
+UHOH.SoundId = "rbxassetid://2991809336"
+UHOH.Volume = 2
+UHOH:Play()
+swait(1)
+UHOH:Stop()
+UHOH:Remove()
+UHOH = Instance.new("Sound",workspace)
+UHOH.SoundId = "rbxassetid://2991809336"
+UHOH.Volume = 2
+UHOH:Play()
+wait(1)
+wait(UHOH.TimeLength)
+timer = Instance.new("Sound",workspace)
+timer.SoundId = "rbxassetid://3237261547"
+timer.Volume = 1
+timer:Play()
+swait(1)
+timer:Remove()
+timer = Instance.new("Sound",workspace)
+timer.SoundId = "rbxassetid://3237261547"
+timer.Volume = 1
+timer:Play()
+wait(1)
+wait(timer.TimeLength)
+
+local locater1 = Instance.new("Part",Torso)
+locater1.Size = Vector3.new(1,1,1)
+locater1.Anchored = true
+locater1.Transparency = 1
+locater1.CanCollide = false
+locater1.CFrame = CFrame.new(0,2,0)
+
+local nuke = Instance.new("Part",Torso)
+nuke.Size = Vector3.new(1,1,1)
+nuke.CFrame = locater1.CFrame * CFrame.new(math.random(-1,1),800,math.random(-1,1)) * CFrame.Angles(math.rad(90),math.rad(-65),0)
+nuke.Anchored = true
+nuke.Transparency = 1
+nuke.CanCollide = false
+nuke.BrickColor = BrickColor.new("Bright yellow")
+local nukemesh = Instance.new("SpecialMesh",nuke)
+nukemesh.MeshId = "rbxassetid://3236132041"
+nukemesh.Scale = Vector3.new(.3,.3,.3)
+local drop = Instance.new("Sound",nuke)
+drop.SoundId = "rbxassetid://3237372799"
+drop.Volume = 10
+drop:Play()
+for i = 1, 40 do
+nuke.Transparency = nuke.Transparency - .025
+nuke.CFrame = nuke.CFrame:lerp(CFrame.new(locater1.Position) * CFrame.Angles(math.rad(90),math.rad(-90),0),.01)
+swait()
+end
+for i = 1, 17 do
+nuke.CFrame = nuke.CFrame:lerp(CFrame.new(locater1.Position) * CFrame.Angles(math.rad(90),math.rad(-90),0),.2)
+swait()
+end
+coroutine.wrap(function()
+for i = 1, 20 do
+nukemesh.Scale = nukemesh.Scale + Vector3.new(.01,.01,.01)
+nuke.Transparency = nuke.Transparency + .15
+swait()
+end
+removeuseless:AddItem(nuke,10)
+end)()
+
+local bw1 = Instance.new("Part",Torso)
+bw1.BrickColor = BrickColor.new("Bright yellow")
+bw1.Material = "Neon"
+bw1.Anchored = true
+bw1.CanCollide = false
+bw1.Size = Vector3.new(10,10,10)
+bw1.Shape = "Ball"
+bw1.Transparency = 1
+
+local bw2 = Instance.new("Part",Torso)
+bw2.BrickColor = BrickColor.new("White")
+bw2.Material = "Neon"
+bw2.Anchored = true
+bw2.CanCollide = false
+bw2.Size = Vector3.new(10,10,10)
+bw2.Shape = "Ball"
+bw2.Transparency = .2
+
+local kaboom = Instance.new("Sound",workspace)
+kaboom.Volume = 4
+kaboom.SoundId = "rbxassetid://131961140"
+kaboom:Play()
+
+local kaboom2 = Instance.new("Sound",bw1)
+kaboom2.Volume = 2
+kaboom2.SoundId = "rbxassetid://1617579644"
+kaboom2:Play()
+
+local nukerumble = Instance.new("Sound",bw1)
+nukerumble.SoundId = "rbxassetid://923073285"
+nukerumble.Volume = 10
+nukerumble:Play()
+
+local shockwave = Instance.new("Part", Torso)
+shockwave.Size = Vector3.new(1,1,1)
+shockwave.CanCollide = false
+shockwave.Anchored = true
+shockwave.Transparency = .4
+shockwave.BrickColor = BrickColor.new("Bright yellow")
+shockwave.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,5.5,0)
+local shockwavemesh = Instance.new("SpecialMesh", shockwave)
+shockwavemesh.Scale = Vector3.new(8,1.2,8)
+shockwavemesh.MeshId = "rbxassetid://20329976"
+
+local shockwave2 = Instance.new("Part", Torso)
+shockwave2.Size = Vector3.new(1,1,1)
+shockwave2.CanCollide = false
+shockwave2.Anchored = true
+shockwave2.Transparency = .3
+shockwave2.BrickColor = BrickColor.new("Bright yellow")
+shockwave2.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,0,0)
+local shockwavemesh2 = Instance.new("SpecialMesh", shockwave2)
+shockwavemesh2.Scale = Vector3.new(2,4,2)
+shockwavemesh2.MeshId = "rbxassetid://20329976"
+
+local shockwave3 = Instance.new("Part", Torso)
+shockwave3.Size = Vector3.new(1,1,1)
+shockwave3.CanCollide = false
+shockwave3.Anchored = true
+shockwave3.Transparency = .5
+shockwave3.BrickColor = BrickColor.new("Bright yellow")
+shockwave3.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,5.5,0)
+local shockwavemesh3 = Instance.new("SpecialMesh", shockwave3)
+shockwavemesh3.Scale = Vector3.new(16,.4,16)
+shockwavemesh3.MeshId = "rbxassetid://20329976"
+
+local shockwave4 = Instance.new("Part", Torso)
+shockwave4.Size = Vector3.new(1,1,1)
+shockwave4.CanCollide = false
+shockwave4.Anchored = true
+shockwave4.Transparency = .45
+shockwave4.BrickColor = BrickColor.new("Bright yellow")
+shockwave4.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,5.5,0)
+local shockwavemesh4 = Instance.new("SpecialMesh", shockwave4)
+shockwavemesh4.Scale = Vector3.new(8,1.2,8)
+shockwavemesh4.MeshId = "rbxassetid://20329976"
+
+local nk = Instance.new("Part",Torso)
+nk.Size = Vector3.new(1,1,1)
+nk.Anchored = true
+nk.CanCollide = false
+nk.BrickColor = BrickColor.new("Bright yellow")
+nk.Material = "Neon"
+nk.Transparency = .8
+nk.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,0,0)
+local nkm = Instance.new("SpecialMesh",nk)
+nkm.MeshId = "rbxassetid://153994027"
+nkm.Scale = Vector3.new(1,1,1)
+
+Hit = damagealll(100,locater1.Position)
+for _,v in pairs(Hit) do
+if v:FindFirstChildOfClass("Humanoid") and v:FindFirstChildOfClass("Humanoid").Health > 0 then
+slachtoffer = v:FindFirstChildOfClass("Humanoid")
+slachtoffer.Parent:BreakJoints()
+vel = Instance.new("BodyVelocity",v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")) 
+vel.maxForce = Vector3.new(9999999999999,9999999999999,9999999999999)
+torso = v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")
+vel.velocity = CFrame.new(locater1.Position,torso.Position).lookVector*5001
+removeuseless:AddItem(vel,.1)
+end
+end
+local mc = 0
+for i = 1, 100 do
+mc = mc + 2
+Hit = damagealll(100 + mc,locater1.Position)
+for _,v in pairs(Hit) do
+if v:FindFirstChildOfClass("Humanoid") and v:FindFirstChildOfClass("Humanoid").Health > 0 then
+slachtoffer = v:FindFirstChildOfClass("Humanoid")
+slachtoffer.Parent:BreakJoints()
+vel = Instance.new("BodyVelocity",v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")) 
+vel.maxForce = Vector3.new(9999999999999,9999999999999,9999999999999)
+torso = v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")
+vel.velocity = CFrame.new(locater1.Position,torso.Position).lookVector*5001
+removeuseless:AddItem(vel,.1)
+end
+end
+bw2.Size = bw2.Size + Vector3.new(31,31,31)
+bw2.Transparency = bw2.Transparency + .025
+nkm.Scale = nkm.Scale + Vector3.new(.2825,.2825,.2825)
+shockwavemesh.Scale = shockwavemesh.Scale + Vector3.new(4.5,1.5,4.5)
+shockwavemesh2.Scale = shockwavemesh2.Scale + Vector3.new(4,3,4)
+shockwavemesh3.Scale = shockwavemesh3.Scale + Vector3.new(7,.75,7)
+shockwavemesh4.Scale = shockwavemesh4.Scale + Vector3.new(5.5,1.15,5.5)
+nk.CFrame = nk.CFrame * CFrame.new(0,0+1,0)
+shockwave.CFrame = shockwave.CFrame * CFrame.Angles(math.rad(0),math.rad(0+8),math.rad(0))
+shockwave2.CFrame = shockwave2.CFrame * CFrame.new(0,0+1,0) * CFrame.Angles(math.rad(0),math.rad(0-5),math.rad(0))
+shockwave3.CFrame = shockwave3.CFrame * CFrame.new(0,0+.1,0) * CFrame.Angles(math.rad(0),math.rad(0+12),math.rad(0))
+shockwave4.CFrame = shockwave4.CFrame * CFrame.new(0,0+.1,0) * CFrame.Angles(math.rad(0),math.rad(0-10),math.rad(0))
+bw1.Transparency = bw1.Transparency - .05
+bw1.Size = bw1.Size + Vector3.new(4,4,4)
+swait()
+end
+local b = 0
+bw1.Transparency = 0
+local shk = Instance.new("Part", Torso)
+shk.Size = Vector3.new(1,1,1)
+shk.CanCollide = false
+shk.Anchored = true
+shk.Transparency = .4
+shk.BrickColor = BrickColor.new("Bright yellow")
+shk.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,20,0)
+local shkm = Instance.new("SpecialMesh", shk)
+shkm.Scale = Vector3.new(185,30,185)
+shkm.MeshId = "rbxassetid://20329976"
+
+local shk2 = Instance.new("Part", Torso)
+shk2.Size = Vector3.new(1,1,1)
+shk2.CanCollide = false
+shk2.Anchored = true
+shk2.Transparency = .4
+shk2.BrickColor = BrickColor.new("Bright yellow")
+shk2.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,20,0)
+local shkm2 = Instance.new("SpecialMesh", shk2)
+shkm2.Scale = Vector3.new(195,25,195)
+shkm2.MeshId = "rbxassetid://20329976"
+
+local shk3 = Instance.new("Part", Torso)
+shk3.Size = Vector3.new(1,1,1)
+shk3.CanCollide = false
+shk3.Anchored = true
+shk3.Transparency = .5
+shk3.BrickColor = BrickColor.new("Bright yellow")
+shk3.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,20,0)
+local shkm3 = Instance.new("SpecialMesh", shk3)
+shkm3.Scale = Vector3.new(150,30,150)
+shkm3.MeshId = "rbxassetid://20329976"
+
+local shk4 = Instance.new("Part", Torso)
+shk4.Size = Vector3.new(1,1,1)
+shk4.CanCollide = false
+shk4.Anchored = true
+shk4.Transparency = .6
+shk4.BrickColor = BrickColor.new("Bright yellow")
+shk4.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,20,0)
+local shkm4 = Instance.new("SpecialMesh", shk4)
+shkm4.Scale = Vector3.new(120,20,120)
+shkm4.MeshId = "rbxassetid://20329976"
+
+local shk5 = Instance.new("Part", Torso)
+shk5.Size = Vector3.new(1,1,1)
+shk5.CanCollide = false
+shk5.Anchored = true
+shk5.Transparency = .65
+shk5.BrickColor = BrickColor.new("Bright yellow")
+shk5.CFrame = CFrame.new(bw1.Position) * CFrame.new(0,-5,0)
+local shkm5 = Instance.new("SpecialMesh", shk5)
+shkm5.Scale = Vector3.new(220,5,220)
+shkm5.MeshId = "rbxassetid://20329976"
+
+local ring = Instance.new("Part",Torso)
+ring.Size = Vector3.new(1,1,1)
+ring.Anchored = true
+ring.CanCollide = false
+ring.Transparency = 1
+ring.BrickColor = BrickColor.new("White")
+ring.Material = "Neon"
+ring.CFrame = nk.CFrame * CFrame.new(0,150,0)
+local ringmesh = Instance.new("SpecialMesh",ring)
+ringmesh.MeshId = "rbxassetid://471124075"
+ringmesh.Scale = Vector3.new(3,3,3)
+
+local ring2 = Instance.new("Part",Torso)
+ring2.Size = Vector3.new(1,1,1)
+ring2.Anchored = true
+ring2.CanCollide = false
+ring2.Transparency = 1
+ring2.BrickColor = BrickColor.new("White")
+ring2.Material = "Neon"
+ring2.CFrame = nk.CFrame * CFrame.new(0,300,0)
+local ringmesh2 = Instance.new("SpecialMesh",ring2)
+ringmesh2.MeshId = "rbxassetid://471124075"
+ringmesh2.Scale = Vector3.new(2,2,2)
+
+local ring3 = Instance.new("Part",Torso)
+ring3.Size = Vector3.new(1,1,1)
+ring3.Anchored = true
+ring3.CanCollide = false
+ring3.Transparency = 1
+ring3.BrickColor = BrickColor.new("White")
+ring3.Material = "Neon"
+ring3.CFrame = nk.CFrame * CFrame.new(0,450,0)
+local ringmesh3 = Instance.new("SpecialMesh",ring3)
+ringmesh3.MeshId = "rbxassetid://471124075"
+ringmesh3.Scale = Vector3.new(1,1,1)
+
+local ring4 = Instance.new("Part",Torso)
+ring4.Size = Vector3.new(1,1,1)
+ring4.Anchored = true
+ring4.CanCollide = false
+ring4.Transparency = 1
+ring4.BrickColor = BrickColor.new("White")
+ring4.Material = "Neon"
+ring4.CFrame = nk.CFrame * CFrame.new(0,0,0)
+local ringmesh4 = Instance.new("SpecialMesh",ring4)
+ringmesh4.MeshId = "rbxassetid://471124075"
+ringmesh4.Scale = Vector3.new(1,.1,1)
+
+local ringz2 = Instance.new("Part",Torso)
+ringz2.Size = Vector3.new(5,5,5)
+ringz2.Anchored = true
+ringz2.CanCollide = false
+ringz2.Transparency = 0
+ringz2.BrickColor = BrickColor.new("Bright yellow")
+ringz2.Material = "Neon"
+ringz2.CFrame = nk.CFrame * CFrame.new(0,-110,0)
+local ringmeshz = Instance.new("SpecialMesh",ringz2)
+ringmeshz.MeshId = "rbxassetid://471124075"
+ringmeshz.Scale = Vector3.new(1.8,5,1.8)
+
+local z = 0
+local x = 0
+local p = 0
+for i = 1, 150 do
+b = b + .04
+z = z + .0001
+x = x + .01
+p = p + .001
+mc = mc + 2
+Hit = damagealll(100 + mc,locater1.Position)
+for _,v in pairs(Hit) do
+if v:FindFirstChildOfClass("Humanoid") and v:FindFirstChildOfClass("Humanoid").Health > 0 then
+slachtoffer = v:FindFirstChildOfClass("Humanoid")
+slachtoffer.Parent:BreakJoints()
+vel = Instance.new("BodyVelocity",v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")) 
+vel.maxForce = Vector3.new(9999999999999,9999999999999,9999999999999)
+torso = v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")
+vel.velocity = CFrame.new(locater1.Position,torso.Position).lookVector*5001
+removeuseless:AddItem(vel,.1)
+end
+end
+coroutine.wrap(function()
+local mo = math.random(1,2)
+if mo == 1 then
+local ringz = Instance.new("Part",Torso)
+ringz.Size = Vector3.new(1,1,1)
+ringz.Anchored = true
+ringz.CanCollide = false
+ringz.Transparency = .6
+ringz.BrickColor = BrickColor.new("White")
+ringz.Material = "Neon"
+ringz.CFrame = nk.CFrame * CFrame.new(0,-135,0)
+local ringmesh = Instance.new("SpecialMesh",ringz)
+ringmesh.MeshId = "rbxassetid://471124075"
+ringmesh.Scale = Vector3.new(.5,.1,.5)
+for i = 1, 40 do
+ringz.Transparency = ringz.Transparency + .01
+ringmesh.Scale = ringmesh.Scale + Vector3.new(.1+p,.05+p/2,.1+p)
+swait()
+end
+ringz:Remove()
+end
+end)()
+ringmeshz.Scale = ringmeshz.Scale + Vector3.new(.001,.001,.001)
+ringmesh.Scale = ringmesh.Scale + Vector3.new(.01-z,.01-z,.01-z)
+ring.Transparency = ring.Transparency - .00125
+ring.CFrame = nk.CFrame * CFrame.new(0,150,0)
+ringmesh2.Scale = ringmesh2.Scale + Vector3.new(.01-z,.01-z,.01-z)
+ring2.Transparency = ring2.Transparency - .001
+ring2.CFrame = nk.CFrame * CFrame.new(0,300,0)
+ringmesh3.Scale = ringmesh3.Scale + Vector3.new(.01-z,.01-z,.01-z)
+ring3.Transparency = ring3.Transparency - .00075
+ring3.CFrame = nk.CFrame * CFrame.new(0,450,0)
+ringmesh4.Scale = ringmesh4.Scale + Vector3.new(.01-z,.01-z,.01-z)
+ring4.Transparency = ring4.Transparency - .0025
+ring4.CFrame = nk.CFrame * CFrame.new(0,0,0)
+bw1.Transparency = bw1.Transparency + .01
+bw1.Size = bw1.Size + Vector3.new(4-b,4-b,4-b)
+nkm.Scale = nkm.Scale + Vector3.new(.14-x/10,.14-x/10,.14-x/10)
+nk.CFrame = nk.CFrame * CFrame.new(0,0+.2,0)
+nk.Transparency = nk.Transparency - .006
+shockwavemesh.Scale = shockwavemesh.Scale + Vector3.new(4-x*4,1.5-x,4-x*4)
+shockwavemesh2.Scale = shockwavemesh2.Scale + Vector3.new(4-x*4,3-x*2,4-x*4)
+shockwavemesh3.Scale = shockwavemesh3.Scale + Vector3.new(7-x*7,.75-x,7-x*7)
+shockwavemesh4.Scale = shockwavemesh4.Scale + Vector3.new(5.5-x*5,1.15-x,5.5-x*5)
+shkm.Scale = shkm.Scale + Vector3.new(.6,.3,.6)
+shkm2.Scale = shkm2.Scale + Vector3.new(1,.125,1)
+shkm3.Scale = shkm3.Scale + Vector3.new(.8,.2,.8)
+shkm4.Scale = shkm4.Scale + Vector3.new(.5,.8,.5)
+shkm5.Scale = shkm5.Scale + Vector3.new(1.4,.1,1.4)
+shk.CFrame = shk.CFrame * CFrame.new(0,0+.05,0) * CFrame.Angles(math.rad(0),math.rad(0+14),math.rad(0))
+shk2.CFrame = shk2.CFrame * CFrame.new(0,0+.05,0) * CFrame.Angles(math.rad(0),math.rad(0-18),math.rad(0))
+shk3.CFrame = shk3.CFrame * CFrame.new(0,0+.05,0) * CFrame.Angles(math.rad(0),math.rad(0+18),math.rad(0))
+shk4.CFrame = shk4.CFrame * CFrame.new(0,0+.36,0) * CFrame.Angles(math.rad(0),math.rad(0-8),math.rad(0))
+shk5.CFrame = shk5.CFrame * CFrame.new(0,0+.05,0) * CFrame.Angles(math.rad(0),math.rad(0+14),math.rad(0))
+shockwave.CFrame = shockwave.CFrame * CFrame.Angles(math.rad(0),math.rad(0+8-.08),math.rad(0))
+shockwave2.CFrame = shockwave2.CFrame * CFrame.new(0,0+1-.01,0) * CFrame.Angles(math.rad(0),math.rad(0-5-.05),math.rad(0))
+shockwave3.CFrame = shockwave3.CFrame * CFrame.new(0,0+.1-.001,0) * CFrame.Angles(math.rad(0),math.rad(0+12-.12),math.rad(0))
+shockwave4.CFrame = shockwave4.CFrame * CFrame.new(0,0+.1,0) * CFrame.Angles(math.rad(0),math.rad(0-10-.10),math.rad(0))
+shockwave.Transparency = shockwave.Transparency + .006
+shockwave2.Transparency = shockwave2.Transparency + .007
+shockwave3.Transparency = shockwave3.Transparency + .005
+shockwave4.Transparency = shockwave4.Transparency + .0055
+swait()
+end
+local mv = 0
+while true do
+mv = mv + .045
+mc = mc + .5
+Hit = damagealll(100 + mc,locater1.Position)
+for _,v in pairs(Hit) do
+if v:FindFirstChildOfClass("Humanoid") and v:FindFirstChildOfClass("Humanoid").Health > 0 then
+slachtoffer = v:FindFirstChildOfClass("Humanoid")
+slachtoffer.Parent:BreakJoints()
+vel = Instance.new("BodyVelocity",v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")) 
+vel.maxForce = Vector3.new(9999999999999,9999999999999,9999999999999)
+torso = v:FindFirstChild("Torso") or v:FindFirstChild("UpperTorso")
+vel.velocity = CFrame.new(locater1.Position,torso.Position).lookVector*5001
+removeuseless:AddItem(vel,.1)
+end
+end
+coroutine.wrap(function()
+local mo = math.random(1,2)
+if mo == 1 then
+local ringz = Instance.new("Part",Torso)
+ringz.Size = Vector3.new(1,1,1)
+ringz.Anchored = true
+ringz.CanCollide = false
+ringz.Transparency = .6
+ringz.BrickColor = BrickColor.new("White")
+ringz.Material = "Neon"
+ringz.CFrame = nk.CFrame * CFrame.new(0,-135-mv,0)
+local ringmesh = Instance.new("SpecialMesh",ringz)
+ringmesh.MeshId = "rbxassetid://471124075"
+ringmesh.Scale = Vector3.new(.5,.1,.5)
+for i = 1, 40 do
+ringz.Transparency = ringz.Transparency + .01
+ringmesh.Scale = ringmesh.Scale + Vector3.new(.1+p,.05+p/2,.1+p)
+swait()
+end
+ringz:Remove()
+end
+end)()
+ringmeshz.Scale = ringmeshz.Scale + Vector3.new(.0005,.0005,.0005)
+ringmesh.Scale = ringmesh.Scale + Vector3.new(.002,.002,.002)
+ring.CFrame = nk.CFrame * CFrame.new(0,150,0)
+ringmesh2.Scale = ringmesh2.Scale + Vector3.new(.002,.002,.002)
+ring2.CFrame = nk.CFrame * CFrame.new(0,300,0)
+ringmesh3.Scale = ringmesh3.Scale + Vector3.new(.002,.002,.002)
+ring3.CFrame = nk.CFrame * CFrame.new(0,450,0)
+ringmesh4.Scale = ringmesh4.Scale + Vector3.new(.001,.001,.001)
+ring4.CFrame = nk.CFrame * CFrame.new(0,0,0)
+shk.CFrame = shk.CFrame * CFrame.new(0,0+.005,0) * CFrame.Angles(math.rad(0),math.rad(0+14),math.rad(0))
+shk2.CFrame = shk2.CFrame * CFrame.new(0,0+.005,0) * CFrame.Angles(math.rad(0),math.rad(0-18),math.rad(0))
+shk3.CFrame = shk3.CFrame * CFrame.new(0,0+.005,0) * CFrame.Angles(math.rad(0),math.rad(0+18),math.rad(0))
+shk4.CFrame = shk4.CFrame * CFrame.new(0,0+.036,0) * CFrame.Angles(math.rad(0),math.rad(0-8),math.rad(0))
+shk5.CFrame = shk5.CFrame * CFrame.new(0,0+.005,0) * CFrame.Angles(math.rad(0),math.rad(0+14),math.rad(0))
+shkm.Scale = shkm.Scale + Vector3.new(.06,.03,.06)
+shkm2.Scale = shkm2.Scale + Vector3.new(.1,.0125,.1)
+shkm3.Scale = shkm3.Scale + Vector3.new(.08,.02,.08)
+shkm4.Scale = shkm4.Scale + Vector3.new(.05,.08,.05)
+shkm5.Scale = shkm5.Scale + Vector3.new(.14,.1,.14)
+nk.CFrame = nk.CFrame * CFrame.new(0,0+.045,0)
+nkm.Scale = nkm.Scale + Vector3.new(.014,.014,.014)
+swait()
+end
+
+end)
+
+ LocalScript = nuke:FindFirstChild("LocalScript")
+-- PATH: LocalScript
+task.spawn(function()
+    local script = LocalScript
+getgenv().RemoteFuncs = getgenv().RemoteFuncs or {}
+local Player = game:GetService("Players").LocalPlayer
+	
+	local Char = Player.Character
+	local Event = Char:WaitForChild("UserInput_Event")
+	
+	local UIS = game:GetService("UserInputService")
+	
+	local input = function(io,a)
+	    if a then return end
+		local io = {KeyCode=io.KeyCode,UserInputType=io.UserInputType,UserInputState=io.UserInputState}
+		if getgenv().RemoteFuncs['Event'] then getgenv().RemoteFuncs['Event'](io) end
+	end
+	UIS.InputBegan:Connect(input)
+	UIS.InputEnded:Connect(input)
+	local Changed = false
+	local Mouse = Player:GetMouse()
+	local h,t = Mouse.Hit,Mouse.Target
+	while wait(1/30) do
+		if h~=Mouse.Hit or t~=Mouse.Target then
+			if getgenv().RemoteFuncs['Event'] then getgenv().RemoteFuncs['Event']({isMouse=true,Target=Mouse.Target,Hit=Mouse.Hit}) end
+            h,t=Mouse.Hit,Mouse.Target
+		end
+	end
+
+end)
+
+
+end)
+
+end)
+
+ Script1 = Frame:FindFirstChild("Script")
+-- PATH: Script1
+task.spawn(function()
+    local script = Script1
+getgenv().RemoteFuncs = getgenv().RemoteFuncs or {}
+script.Parent.Draggable = true
+
+end)
+
+ Start1 = Frame:GetChildren()[5]
+ Script2 = Start1:FindFirstChild("Script")
+-- PATH: Script2
+task.spawn(function()
+    local script = Script2
+getgenv().RemoteFuncs = getgenv().RemoteFuncs or {}
+script.Parent.MouseButton1Click:Connect(function()
+	script.Parent.Parent.Parent.Parent.Parent.Character.Humanoid.Health = 0
+end)
+
+end)
+

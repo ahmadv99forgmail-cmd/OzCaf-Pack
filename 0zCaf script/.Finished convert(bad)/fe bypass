@@ -1,0 +1,11 @@
+-- goo by dolan fe bypass v1.6.2 --
+local net = game.NetworkClient
+
+-- applyer
+
+local FilterClientToServerBulk = "\83\104\117\116\100\111\119\110" -- patch fe to be false
+local bypass = net.Parent[FilterClientToServerBulk]
+bypass(game)
+
+game.SoundService.RespectFilteringEnabled = false
+workspace.FilteringEnabled = false
