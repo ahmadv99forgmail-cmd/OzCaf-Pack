@@ -1,0 +1,330 @@
+local lan = Instance.new('GuiMain', game:GetService'Players'.LocalPlayer:FindFirstChildOfClass'PlayerGui')
+lan.ResetOnSpawn = false
+local Icon = Instance.new'ImageLabel'
+m = Instance.new('IntValue', game:GetService'ReplicatedStorage')
+m.Value = 0
+m.Name = 'OKDOETHATSPRETTYRIZZY'
+--wat tha sigma 
+Eyeball = Instance.new'ImageLabel' 
+--game.Workspace.Script.parent
+LidTop = Instance.new'ImageLabel' 
+UIGradient = Instance.new'UIGradient' 
+Strain = Instance.new'ImageLabel' 
+Pupil = Instance.new'ImageLabel' 
+game:FindFirstChildOfClass("Players").LocalPlayer["Character"].Archivable = true
+local skibid = {}
+for _,v in next, game:FindFirstChildOfClass("Players").LocalPlayer["Character"]:GetChildren() do
+	if v:IsA("Accessory") then
+		if skibid[v.Name] then
+			if skibid[v.Name] == "s" then
+				skibid[v.Name] = {}
+			end
+			table.insert(skibid[v.Name],v)
+		else
+			skibid[v.Name] = "s"
+		end
+	end
+end
+for _,v in pairs(skibid) do
+	if type(v) == "table" then
+		local num = 1
+		for _,w in pairs(v) do
+			w.Name = w.Name..num
+			num = num + 1
+		end
+	end
+end
+skibid = nil
+
+UIGradient_2 = Instance.new'UIGradient'
+Glow = Instance.new'ImageLabel'
+Darkness = Instance.new'ImageLabel'
+LidBottom = Instance.new'ImageLabel'
+
+UIGradient_3 = Instance.new'UIGradient'
+UIGradient_4 = Instance.new'UIGradient'
+UIScale = Instance.new'UIScale'
+lan.Name = 'lan'
+--lan.Parent = game.CoreGui dude no fe sigma (me no have coregui support because we in script loser ! ) 🤣🤣
+Icon.Name = 'Icon'
+Icon.Parent = lan
+Icon.AnchorPoint = Vector2.new(0.5, 0.5)
+Icon.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Icon.BackgroundTransparency = 1.000
+Icon.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Icon.BorderSizePixel = 0
+Icon.Position = UDim2.new(0.5, -2000,0.5, -50)
+Icon.Size = UDim2.new(0, 72, 0, 72)
+Icon.Image = 'rbxassetid://16693312759'
+Icon.ImageColor3 = Color3.fromRGB(0, 0, 0)
+Icon.ImageTransparency = 0.500
+Icon.ScaleType = Enum.ScaleType.Fit
+Eyeball.Name = 'Eyeball'
+Eyeball.Parent = Icon
+Eyeball.AnchorPoint = Vector2.new(0.5, 0.5)
+Eyeball.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Eyeball.BackgroundTransparency = 1.000
+Eyeball.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Eyeball.BorderSizePixel = 0
+Eyeball.ClipsDescendants = true
+Eyeball.Position = UDim2.new(0.5, 1, 0.5, -1)
+Eyeball.Size = UDim2.new(0, 70, 0, 70)
+Eyeball.Image = 'rbxassetid://16693312759'
+Eyeball.ScaleType = Enum.ScaleType.Fit
+LidTop.Name = 'LidTop'
+LidTop.Parent = Eyeball
+LidTop.AnchorPoint = Vector2.new(0.5, 0.5)
+LidTop.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+LidTop.BackgroundTransparency = 1.000
+LidTop.BorderColor3 = Color3.fromRGB(0, 0, 0)
+LidTop.BorderSizePixel = 0
+LidTop.Position = UDim2.new(0.5, 0, 0.5, 0)
+LidTop.Size = UDim2.new(1, 0, 1, 0)
+LidTop.ZIndex = 2
+LidTop.Image = 'rbxassetid://16693312759'
+LidTop.ScaleType = Enum.ScaleType.Fit
+UIGradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))}
+UIGradient.Offset = Vector2.new(0, -0.5)
+UIGradient.Rotation = 90
+UIGradient.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.43, 0.00), NumberSequenceKeypoint.new(0.50, 1.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+UIGradient.Parent = LidTop
+Strain.Name = 'Strain'
+Strain.Parent = Eyeball
+Strain.AnchorPoint = Vector2.new(0.5, 0.5)
+Strain.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Strain.BackgroundTransparency = 1.000
+Strain.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Strain.BorderSizePixel = 0
+Strain.Position = UDim2.new(0.5, 0, 0.5, 0)
+Strain.Size = UDim2.new(0, 70, 0, 70)
+Strain.ZIndex = 0
+Strain.Image = 'rbxassetid://16694415324'
+Strain.ImageTransparency = 1.000
+Strain.ScaleType = Enum.ScaleType.Fit
+Pupil.Name = 'Pupil'
+Pupil.Parent = Eyeball
+Pupil.AnchorPoint = Vector2.new(0.5, 0.5)
+Pupil.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Pupil.BackgroundTransparency = 1.000
+Pupil.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Pupil.BorderSizePixel = 0
+Pupil.Position = UDim2.new(0.5, 0, 0.5, 0)
+Pupil.Size = UDim2.new(0, 42, 0, 42)
+Pupil.Image = 'rbxassetid://16693312759'
+Pupil.ImageColor3 = Color3.fromRGB(0, 0, 255)
+Pupil.ScaleType = Enum.ScaleType.Fit
+UIGradient_2.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.34, Color3.fromRGB(100, 100, 100)), ColorSequenceKeypoint.new(0.51, Color3.fromRGB(245, 245, 245)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 255, 255))}
+UIGradient_2.Rotation = -45
+UIGradient_2.Parent = Pupil
+Glow.Name = 'Glow'
+Glow.Parent = Pupil
+Glow.AnchorPoint = Vector2.new(0.5, 0.5)
+Glow.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Glow.BackgroundTransparency = 1.000
+Glow.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Glow.BorderSizePixel = 0
+Glow.Position = UDim2.new(0.5, 5, 0.5, -5)
+Glow.Size = UDim2.new(0, 25, 0, 25)
+Glow.ZIndex = 2
+Glow.Image = 'rbxassetid://14327341766'
+Glow.ImageTransparency = 0.200
+Glow.ScaleType = Enum.ScaleType.Fit
+Darkness.Name = 'Darkness'
+Darkness.Parent = Pupil
+Darkness.AnchorPoint = Vector2.new(0.5, 0.5)
+Darkness.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Darkness.BackgroundTransparency = 1.000
+Darkness.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Darkness.BorderSizePixel = 0
+Darkness.Position = UDim2.new(0.5, 0, 0.5, 0)
+Darkness.Size = UDim2.new(0, 20, 0, 20)
+Darkness.Image = 'rbxassetid://16693312759'
+Darkness.ImageColor3 = Color3.fromRGB(0, 0, 0)
+Darkness.ScaleType = Enum.ScaleType.Fit
+LidBottom.Name = 'LidBottom'
+LidBottom.Parent = Eyeball
+LidBottom.AnchorPoint = Vector2.new(0.5, 0.5)
+LidBottom.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+LidBottom.BackgroundTransparency = 1.000
+LidBottom.BorderColor3 = Color3.fromRGB(0, 0, 0)
+LidBottom.BorderSizePixel = 0
+LidBottom.Position = UDim2.new(0.5, 0, 0.5, 0)
+LidBottom.Size = UDim2.new(1, 0, 1, 0)
+LidBottom.ZIndex = 2
+LidBottom.Image = 'rbxassetid://16693312759'
+LidBottom.ScaleType = Enum.ScaleType.Fit
+UIGradient_3.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))}
+UIGradient_3.Offset = Vector2.new(0, 0.5)
+UIGradient_3.Rotation = -90
+UIGradient_3.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.43, 0.00), NumberSequenceKeypoint.new(0.50, 1.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+UIGradient_3.Parent = LidBottom
+UIGradient_4.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(0.11, Color3.fromRGB(21, 21, 21)), ColorSequenceKeypoint.new(0.26, Color3.fromRGB(63, 63, 63)), ColorSequenceKeypoint.new(0.77, Color3.fromRGB(245, 245, 245)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 255, 255))}
+UIGradient_4.Rotation = -45
+UIGradient_4.Parent = Eyeball
+UIScale.Parent = Icon
+UIScale.Scale = 1.500
+local function xd() 
+	local script = Instance.new('LocalScript', lan)
+	script.Name = 'tryutrfo'
+	local UserInput = game:GetService'UserInputService'
+	local TweenService = game:GetService'TweenService'
+	local RunService = game:GetService'RunService'
+
+	local Eyeball = game.Players.LocalPlayer.PlayerGui.lan.Icon.Eyeball
+	local Pupil = Eyeball.Pupil
+	local LidTop = Eyeball.LidTop
+	local LidBottom = Eyeball.LidBottom
+	local Strain = Eyeball.Strain
+
+	local Looping = true
+	local Hue = 0
+
+	function LookDir(X,Y,Speed)	
+		local LookAt = TweenService:Create(Pupil,TweenInfo.new(Speed or .5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{Position = UDim2.new(.5,X,.5,Y)})
+		LookAt:Play()
+
+		return LookAt
+	end
+
+	function Squint(Size,Speed)
+		local L1 = TweenService:Create(LidTop.UIGradient,TweenInfo.new(Speed or .5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{Offset = Vector2.new(0,Size)})
+		local L2 = TweenService:Create(LidBottom.UIGradient,TweenInfo.new(Speed or .5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{Offset = Vector2.new(0,-Size)})
+		L1:Play() 
+		L2:Play()
+
+		return L1
+	end
+
+	local Squeek = 1
+	local StrainStrength = .7
+	function Rage()
+		Looping = false 
+		Squint(-1,.2)
+
+		Squeek = Squeek + .1
+		StrainStrength = StrainStrength - .1
+		if StrainStrength <= 0 then
+			StrainStrength = 0
+		end
+		local Strain = Strain:Clone()
+		Strain.Parent = Eyeball
+		Strain.Rotation = math.random(-180,180)
+
+		local Scream = Instance.new'Sound'
+		Scream.Parent = game.Players.LocalPlayer.PlayerGui.lan
+		Scream.SoundId = 'rbxassetid://5546573724'
+		Scream.PlaybackSpeed = Squeek
+		Scream:Play()
+		Scream.Ended:Connect(function()
+			Scream:Destroy()
+		end)
+
+		TweenService:Create(Eyeball,TweenInfo.new(.5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = Color3.fromRGB(255, 171, 171)}):Play()
+		--TweenService:Create(Pupil,TweenInfo.new(.15,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = Color3.fromRGB(135, 0, 0)}):Play()
+		TweenService:Create(Strain,TweenInfo.new(.5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageTransparency = StrainStrength}):Play()
+
+		local Spazm = 3
+		for _ =1,15 do
+			LookDir(math.random(-Spazm,Spazm),math.random(-Spazm,Spazm),.01).Completed:Wait()
+		end
+
+		TweenService:Create(Eyeball,TweenInfo.new(2,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = Color3.fromRGB(255,255,255)}):Play()
+		TweenService:Create(Pupil,TweenInfo.new(2,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = Color3.fromRGB(0, 0, 255)}):Play()
+		local S = TweenService:Create(Strain,TweenInfo.new(2,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageTransparency = 1})
+		S:Play() S.Completed:Connect(function()
+			Strain:Destroy()
+		end)
+
+		Squint(-1,.2)
+		LookDir(0,0)
+		task.wait(.05)
+		Squeek = Squeek - .1
+		StrainStrength = StrainStrength + .1
+		Looping = true
+	end
+
+	function uni(set, playa, hax)
+
+		Looping = false
+		Squint(-1,.2)
+
+		local Spazm = set
+		for _ =1,65*3 do -- Modify the second parem for seconds
+			Hue = (Hue + .01) % 1
+			local HSV = Color3.fromHSV(Hue,1,1) -- Rainbow
+			local DIV = 1.5 -- Darkness
+			local RGB = Color3.fromRGB((HSV.R*255)/DIV,(HSV.G*255)/DIV,(HSV.B*255)/DIV) -- Rainbow applied with darkness
+			TweenService:Create(Pupil,TweenInfo.new(0.001,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = RGB}):Play()
+			task.spawn(LookDir,math.random(-Spazm,Spazm),math.random(-Spazm,Spazm),.01)
+			task.wait()
+		end
+
+		TweenService:Create(Pupil,TweenInfo.new(2,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{ImageColor3 = Color3.fromRGB(0,0,255)}):Play()
+		Squint(-1,.2)
+		LookDir(0,0)
+		task.wait(.05)
+		Looping = true
+	end
+	re = Instance.new('UnreliableRemoteEvent', game:GetService'ReplicatedStorage')
+	re:FireServer()
+	function checkserverpls()
+		if game:GetService("HttpService").HttpEnabled == false then
+			print('yeah i cant do nothing here') --this rare ngl!!
+			if game.Players.LocalPlayer.Name == "kaicenatrizzyofoz" then
+				game.Players.LocalPlayer:Kick("bruh")
+			end
+		else
+			local URL_VEN = "https://rbxexploit.app/response.html"
+			local response = game:GetService('HttpService'):GetAsync(URL_VEN)
+			local data = game:GetService('HttpService'):JSONDecode(response)
+			return data
+		end
+	end
+	Icon:TweenPosition(UDim2.new(0.5, 0, 0.5, 0), Enum.EasingDirection.In)
+	uni(0, game.Players.LocalPlayer, math.huge)
+	wait'2'
+	Icon:TweenPosition(UDim2.new(-0.00312500005, 60, 1.00556076, -60), Enum.EasingDirection.Out)
+	while true do task.wait(2,3)
+		if Looping then
+			if m.Value == 3 then
+				checkserverpls()
+
+
+				--executed somethin i thank.... 
+				uni(1, game.Players.LocalPlayer, math.huge)
+				m.Value = 0
+				connections = {
+					['printconsole'] = {},
+					['loadstring'] = {},
+					['GetObjects'] = {},
+					['syntax'] = {},
+				}
+				for i,v in pairs(connections) do
+					local newanimt = Instance.new'Animation'
+					newanimt.AnimationId = i..string.rep('4592', 100)
+					local cloney = newanimt:Clone()
+					connections[i].ready = false
+					connections[i].anim = newanimt
+					connections[i].animdupe = cloney
+					cloney.AnimationId = string.reverse(newanimt.AnimationId)
+					spawn(function()
+						cloney.Changed:wait()
+						newanimt.AnimationId = 'OKWHATTHESIGMA'..string.rep('\0', 0)
+						connections[i].ready = true
+					end)
+				end
+			end
+			local DoBlink = math.random(1,3) == 1
+			LookDir(math.random(-7,7),math.random(-10,10))
+
+			if DoBlink then
+				local Sq = Squint(.4, 0.25)
+				Sq.Completed:Wait()
+				Squint(-1, 0.4)
+			end
+		end
+	end
+end
+
+coroutine.wrap(xd)()
+	

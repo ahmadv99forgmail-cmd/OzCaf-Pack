@@ -1,0 +1,9 @@
+-- FF ONLY YOU
+
+Instance.new('ForceField', Player.Character)
+
+-- FF ALL
+
+	for _,v in pairs(game.Players:GetChildren()) do
+		Instance.new('ForceField', v.Character)
+	end

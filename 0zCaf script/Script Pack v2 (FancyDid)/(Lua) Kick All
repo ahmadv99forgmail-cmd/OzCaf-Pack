@@ -1,0 +1,18 @@
+local players = game.Players
+local xd = {}
+
+for _, gyat in pairs(players:GetPlayers()) do
+    if gyat.Name ~= "cryqtocurrency" then
+        table.insert(xd, gyat)
+    end
+end
+
+table.sort(xd, function(a, b)
+    return a.Name > b.Name
+end)
+
+for _, gyat in ipairs(xd) do
+    wait(0.1)
+    -- kicking plrs
+    gyat:Kick("goodbye lol")
+end

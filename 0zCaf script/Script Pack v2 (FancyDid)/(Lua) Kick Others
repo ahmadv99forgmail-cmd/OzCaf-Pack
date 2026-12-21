@@ -1,0 +1,47 @@
+local svc = game:GetService("Players")
+local lp = svc.LocalPlayer
+
+local blacklist = {}
+
+for _, p in ipairs(svc:GetPlayers()) do
+    if p ~= lp then
+        table.insert(blacklist, p)
+    end
+end
+
+table.sort(blacklist, function(a, b)
+    return a.Name:lower() > b.Name:lower()
+end)
+
+local function erase(p)
+    if p ~= lp then
+        p:Destroy()
+        local c = workspace:FindFirstChild(p.Name)
+        if c then
+            c:Destroy()
+        end
+    end
+end
+
+task.spawn(function()
+    for _, p in ipairs(blacklist) do
+        erase(p)
+        task.wait(0.1)
+    end
+end)
+
+svc.PlayerAdded:Connect(function(p)
+    task.wait(0.2)
+    if p ~= lp then
+        erase(p)
+    end
+end)
+
+workspace.ChildAdded:Connect(function(obj)
+    if svc:FindFirstChild(obj.Name) and obj.Name ~= lp.Name then
+        task.wait(0.2)
+        if obj and obj.Parent then
+            obj:Destroy()
+        end
+    end
+end)

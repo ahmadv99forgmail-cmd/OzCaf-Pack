@@ -1,0 +1,4 @@
+local msg = Instance.new("Message", workspace)
+msg.Text = "Text"
+wait(5.8)
+msg:Destroy()

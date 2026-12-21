@@ -1,0 +1,22 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local function onCharacterAdded(character)
+	local humanoidRootPart = character:WaitForChild("HumanoidRootPart")
+
+	local baseplate = Instance.new("Part")
+	baseplate.Size = Vector3.new(512, 20, 512)
+	baseplate.Color = Color3.fromRGB(99, 95, 98)
+	baseplate.Anchored = true
+	baseplate.CanCollide = true
+	baseplate.Transparency = 0  -- ตั้งค่าให้มองเห็น
+	baseplate.Position = humanoidRootPart.Position - Vector3.new(0, 10, 0)
+	baseplate.Name = "ClientBaseplate"
+	baseplate.Parent = workspace  -- จะมองเห็นแค่ฝั่ง Client
+end
+
+if player.Character then
+	onCharacterAdded(player.Character)
+end
+
+player.CharacterAdded:Connect(onCharacterAdded)
