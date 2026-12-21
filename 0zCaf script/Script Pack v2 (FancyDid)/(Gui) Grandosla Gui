@@ -1,0 +1,339 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local GrandGui = Instance.new("ScreenGui")
+GrandGui.Parent = player:WaitForChild("PlayerGui")
+GrandGui.Name = "GrandGui"
+GrandGui.ResetOnSpawn = false
+GrandGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local TextBoxTemplate = Instance.new("Frame")
+TextBoxTemplate.Name = "TextBoxTemplate"
+TextBoxTemplate.Parent = GrandGui
+TextBoxTemplate.Size = UDim2.new(1, 0, 0, 50)
+TextBoxTemplate.Position = UDim2.new(0, 0, 0, 0)
+TextBoxTemplate.AnchorPoint = Vector2.new(0, 0)
+TextBoxTemplate.Visible = false
+TextBoxTemplate.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextBoxTemplate.BackgroundTransparency = 1
+TextBoxTemplate.BorderColor3 = Color3.fromRGB(27, 42, 53)
+TextBoxTemplate.BorderSizePixel = 1
+
+local Box = Instance.new("TextBox")
+Box.Name = "Box"
+Box.Parent = TextBoxTemplate
+Box.Size = UDim2.new(1, -10, 0, 25)
+Box.Position = UDim2.new(0, 5, 0, 20)
+Box.AnchorPoint = Vector2.new(0, 0)
+Box.Visible = false
+Box.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+Box.BackgroundTransparency = 0
+Box.BorderColor3 = Color3.fromRGB(30, 30, 30)
+Box.BorderSizePixel = 0
+Box.ClipsDescendants = false
+Box.LayoutOrder = 0
+Box.Selectable = true
+Box.SelectionGroup = false
+Box.SizeConstraint = Enum.SizeConstraint.RelativeXY
+Box.Rotation = 0
+Box.AutomaticSize = Enum.AutomaticSize.None
+Box.Font = Enum.Font.SourceSans
+Box.Text = ""
+Box.TextColor3 = Color3.fromRGB(255, 255, 255)
+Box.TextSize = 14
+Box.TextScaled = false
+Box.TextWrapped = false
+Box.TextXAlignment = Enum.TextXAlignment.Center
+Box.TextYAlignment = Enum.TextYAlignment.Center
+Box.TextTransparency = 0
+Box.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Box.TextStrokeTransparency = 1
+Box.LineHeight = 1
+Box.RichText = false
+Box.TextTruncate = Enum.TextTruncate.None
+Box.MaxVisibleGraphemes = -1
+Box.ClearTextOnFocus = true
+Box.MultiLine = false
+Box.PlaceholderText = ""
+Box.PlaceholderColor3 = Color3.fromRGB(200, 200, 200)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Box
+
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Name = "TextLabel"
+TextLabel.Parent = TextBoxTemplate
+TextLabel.Size = UDim2.new(1, -10, 0, 20)
+TextLabel.Position = UDim2.new(0, 5, 0, 0)
+TextLabel.AnchorPoint = Vector2.new(0, 0)
+TextLabel.Visible = true
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1
+TextLabel.BorderColor3 = Color3.fromRGB(27, 42, 53)
+TextLabel.BorderSizePixel = 1
+TextLabel.ClipsDescendants = false
+TextLabel.LayoutOrder = 0
+TextLabel.Selectable = false
+TextLabel.SelectionGroup = false
+TextLabel.SizeConstraint = Enum.SizeConstraint.RelativeXY
+TextLabel.Rotation = 0
+TextLabel.AutomaticSize = Enum.AutomaticSize.None
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "Speed"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextSize = 14
+TextLabel.TextScaled = false
+TextLabel.TextWrapped = false
+TextLabel.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel.TextYAlignment = Enum.TextYAlignment.Center
+TextLabel.TextTransparency = 0
+TextLabel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextStrokeTransparency = 1
+TextLabel.LineHeight = 1
+TextLabel.RichText = false
+TextLabel.TextTruncate = Enum.TextTruncate.None
+TextLabel.MaxVisibleGraphemes = -1
+TextLabel.Transparency = 1
+TextLabel.Rotation = 0
+TextLabel.Transparency = 1
+
+local Frame = Instance.new("Frame")
+Frame.Name = "Frame"
+Frame.Parent = GrandGui
+Frame.Size = UDim2.new(0, 150, 0, 165)
+Frame.Position = UDim2.new(0.05000000074505806, 0, 0.6000000238418579, 0)
+Frame.AnchorPoint = Vector2.new(0, 0)
+Frame.Visible = true
+Frame.BackgroundColor3 = Color3.fromRGB(45, 45, 45)
+Frame.BackgroundTransparency = 0
+Frame.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Frame.BorderSizePixel = 0
+Frame.ClipsDescendants = false
+Frame.LayoutOrder = 0
+Frame.Selectable = false
+Frame.SelectionGroup = false
+Frame.SizeConstraint = Enum.SizeConstraint.RelativeXY
+Frame.Rotation = 0
+Frame.AutomaticSize = Enum.AutomaticSize.None
+Frame.Transparency = 0
+Frame.Rotation = 0
+Frame.Transparency = 0
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Frame
+
+local Title = Instance.new("TextLabel")
+Title.Name = "Title"
+Title.Parent = Frame
+Title.Size = UDim2.new(1, -10, 0, 25)
+Title.Position = UDim2.new(0, 5, 0, 0)
+Title.AnchorPoint = Vector2.new(0, 0)
+Title.Visible = true
+Title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title.BackgroundTransparency = 1
+Title.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Title.BorderSizePixel = 1
+Title.ClipsDescendants = false
+Title.LayoutOrder = 0
+Title.Selectable = false
+Title.SelectionGroup = false
+Title.SizeConstraint = Enum.SizeConstraint.RelativeXY
+Title.Rotation = 0
+Title.AutomaticSize = Enum.AutomaticSize.None
+Title.Font = Enum.Font.SourceSansBold
+Title.Text = "Grandosla"
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.TextSize = 14
+Title.TextScaled = false
+Title.TextWrapped = false
+Title.TextXAlignment = Enum.TextXAlignment.Center
+Title.TextYAlignment = Enum.TextYAlignment.Center
+
+local ButtonTemplate = Instance.new("TextButton")
+ButtonTemplate.Name = "ButtonTemplate"
+ButtonTemplate.Parent = GrandGui
+ButtonTemplate.Size = UDim2.new(1, -10, 0, 25)
+ButtonTemplate.Position = UDim2.new(0, 5, 1, -140)
+ButtonTemplate.AnchorPoint = Vector2.new(0, 0)
+ButtonTemplate.Visible = false
+ButtonTemplate.BackgroundColor3 = Color3.fromRGB(0, 135, 203)
+ButtonTemplate.BackgroundTransparency = 0
+ButtonTemplate.BorderColor3 = Color3.fromRGB(27, 42, 53)
+ButtonTemplate.BorderSizePixel = 1
+ButtonTemplate.ClipsDescendants = false
+ButtonTemplate.LayoutOrder = 0
+ButtonTemplate.Selectable = true
+ButtonTemplate.SelectionGroup = false
+ButtonTemplate.SizeConstraint = Enum.SizeConstraint.RelativeXY
+ButtonTemplate.Rotation = 0
+ButtonTemplate.AutomaticSize = Enum.AutomaticSize.None
+ButtonTemplate.Font = Enum.Font.SourceSans
+ButtonTemplate.Text = "Power On/Off"
+ButtonTemplate.TextColor3 = Color3.fromRGB(255, 255, 255)
+ButtonTemplate.TextSize = 14
+ButtonTemplate.TextScaled = false
+ButtonTemplate.TextWrapped = false
+ButtonTemplate.TextXAlignment = Enum.TextXAlignment.Center
+ButtonTemplate.TextYAlignment = Enum.TextYAlignment.Center
+ButtonTemplate.TextTransparency = 0
+ButtonTemplate.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+ButtonTemplate.TextStrokeTransparency = 1
+ButtonTemplate.LineHeight = 1
+ButtonTemplate.RichText = false
+ButtonTemplate.TextTruncate = Enum.TextTruncate.None
+ButtonTemplate.MaxVisibleGraphemes = -1
+ButtonTemplate.Transparency = 0
+ButtonTemplate.Rotation = 0
+ButtonTemplate.Transparency = 0
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = ButtonTemplate
+
+-- LocalScript
+
+local player = game:GetService("Players").LocalPlayer
+local mouse = player:GetMouse()
+local UIS = game:GetService("UserInputService")
+
+local gui = player:WaitForChild("PlayerGui"):WaitForChild("GrandGui")
+local frame = gui:WaitForChild("Frame")
+local buttonTemplate = gui:WaitForChild("ButtonTemplate")
+local textBoxTemplate = gui:WaitForChild("TextBoxTemplate")
+
+local initSize = 25
+local buttonSize = 30
+local textBoxSize = 50
+local nextPosition = initSize
+
+local modelSettings = {
+	DestroyAnchored = false,
+	Defense = false,
+	Storm = false,
+	MaxMass = 5000
+}
+
+local clickThunder = false
+
+local function setTitle(text)
+	frame:WaitForChild("Title").Text = text
+end
+
+local function newButton(text, clickFunc)
+	local newButtonGui = buttonTemplate:Clone()
+	newButtonGui.Position = UDim2.new(0, 5, 0, nextPosition)
+	nextPosition += buttonSize
+	newButtonGui.Text = text
+	newButtonGui.Visible = true
+
+	if clickFunc then
+		newButtonGui.MouseButton1Click:Connect(clickFunc)
+	end
+
+	frame.Size = UDim2.new(0, 150, 0, nextPosition)
+	newButtonGui.Parent = frame
+
+	return newButtonGui
+end
+
+local function newTextBox(label, defaultText, changedFunc)
+	local newFrame = textBoxTemplate:Clone()
+	newFrame.Position = UDim2.new(0, 0, 0, nextPosition)
+	nextPosition += textBoxSize
+
+	newFrame.TextLabel.Text = label
+	newFrame.TextLabel.Position = UDim2.new(0, 5, 0, 0)
+	newFrame.TextLabel.Size = UDim2.new(1, -10, 0, 20)
+	newFrame.TextLabel.TextTransparency = 0
+
+	newFrame.Box.Text = defaultText or ""
+	newFrame.Box.Position = UDim2.new(0, 5, 0, 20)
+	newFrame.Box.Size = UDim2.new(1, -10, 0, 25)
+	newFrame.Box.Visible = true
+
+	newFrame.Visible = true
+
+	if changedFunc then
+		newFrame.Box.FocusLost:Connect(function()
+			changedFunc(newFrame.Box.Text)
+		end)
+	end
+
+	frame.Size = UDim2.new(0, 150, 0, nextPosition)
+	newFrame.Parent = frame
+
+	return newFrame
+end
+
+frame.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		local offset = input.Position - frame.AbsolutePosition
+		local moveCon, releaseCon
+
+		moveCon = UIS.InputChanged:Connect(function(movement)
+			if movement.UserInputType == Enum.UserInputType.MouseMovement then
+				local newPos = movement.Position - offset
+				frame.Position = UDim2.new(0, newPos.X, 0, newPos.Y)
+			end
+		end)
+
+		releaseCon = UIS.InputEnded:Connect(function(endInput)
+			if endInput.UserInputType == Enum.UserInputType.MouseButton1 then
+				moveCon:Disconnect()
+				releaseCon:Disconnect()
+			end
+		end)
+	end
+end)
+
+local anchoredButton, defenseButton, stormButton, massBox, clickButton
+
+local function updateButtons()
+	anchoredButton.Text = modelSettings.DestroyAnchored and "Destroy Anchored: On" or "Destroy Anchored: Off"
+	defenseButton.Text = modelSettings.Defense and "Interior Defense: On" or "Interior Defense: Off"
+	stormButton.Text = modelSettings.Storm and "Grand Storm: On" or "Grand Storm: Off"
+	massBox.Box.Text = tostring(modelSettings.MaxMass)
+	clickButton.Text = clickThunder and "Mouse Thunder Beam: On" or "Mouse Thunder Beam: Off"
+end
+
+setTitle("Grandosla")
+
+newButton("Power Toggle", function()
+	print("Power Toggled")
+end)
+
+defenseButton = newButton("Interior Defense", function()
+	modelSettings.Defense = not modelSettings.Defense
+	updateButtons()
+end)
+
+stormButton = newButton("Grand Storm", function()
+	modelSettings.Storm = not modelSettings.Storm
+	updateButtons()
+end)
+
+clickButton = newButton("Mouse Thunder Beam", function()
+	clickThunder = not clickThunder
+	updateButtons()
+end)
+
+anchoredButton = newButton("Anchored", function()
+	modelSettings.DestroyAnchored = not modelSettings.DestroyAnchored
+	updateButtons()
+end)
+
+massBox = newTextBox("Max Anchored Mass", tostring(modelSettings.MaxMass), function(str)
+	modelSettings.MaxMass = tonumber(str) or modelSettings.MaxMass
+	updateButtons()
+end)
+
+updateButtons()
+
+UIS.InputBegan:Connect(function(input, gp)
+	if gp or not clickThunder then return end
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		print("Beam Fired at mouse position:", mouse.Hit.Position)
+	end
+end)

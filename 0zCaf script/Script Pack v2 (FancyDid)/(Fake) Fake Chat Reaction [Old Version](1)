@@ -1,0 +1,72 @@
+-- Load TextChatService and Players service
+local TextChatService = game:GetService("TextChatService")
+local Players = game:GetService("Players")
+local channel = TextChatService:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+local player = Players.LocalPlayer
+
+-- List of panic messages (in English)
+local panicMessages = {
+    "what",
+    "hacker??",
+    "omg c00lkidd",
+    "WTH",
+    "SOMEONE HACK THE GAME",
+    "OMG",
+    "WHAT HAPPEN"
+}
+
+-- List of possible chat colors
+local chatColors = {
+    Color3.fromRGB(253, 41, 67),    -- Red
+    Color3.fromRGB(232, 186, 200),  -- Pink
+    Color3.fromRGB(2, 184, 87),     -- Green
+    Color3.fromRGB(1, 162, 255),    -- Blue
+    Color3.fromRGB(245, 205, 48),   -- Yellow
+    Color3.fromRGB(215, 197, 154),  -- Beige
+    Color3.fromRGB(218, 133, 65),   -- Orange
+    Color3.fromRGB(180, 128, 255)   -- Purple
+}
+
+-- Fallback fake player names
+local fakePlayerNames = {"Player1", "Player2", "Player3"}
+
+-- Function to get a random player name (excluding local player)
+local function getRandomPlayerName()
+    local playerList = Players:GetPlayers()
+    local filteredPlayers = {}
+    for _, p in ipairs(playerList) do
+        if p ~= player then
+            table.insert(filteredPlayers, p)
+        end
+    end
+    
+    if #filteredPlayers > 0 then
+        return filteredPlayers[math.random(1, #filteredPlayers)].Name
+    else
+        return fakePlayerNames[math.random(1, #fakePlayerNames)]
+    end
+end
+
+-- Function to send panic message with random color for the name only
+local function sendPanicMessage(playerName, message)
+    local randomColor = chatColors[math.random(1, #chatColors)]
+    local fullMessage = "<font color='#" .. string.format("%02X%02X%02X", 
+        math.floor(randomColor.R * 255), 
+        math.floor(randomColor.G * 255), 
+        math.floor(randomColor.B * 255)) .. "'>" .. playerName .. "</font>: " .. message
+    channel:DisplaySystemMessage(fullMessage)
+end
+
+-- Send initial message after 5 seconds
+wait(5)
+local randomPlayerName = getRandomPlayerName()
+sendPanicMessage(randomPlayerName, panicMessages[math.random(1, #panicMessages)])
+
+-- Loop for random panic messages
+spawn(function()
+    while true do
+        wait(math.random(3, 6))
+        local randomPlayerName = getRandomPlayerName()
+        sendPanicMessage(randomPlayerName, panicMessages[math.random(1, #panicMessages)])
+    end
+end)

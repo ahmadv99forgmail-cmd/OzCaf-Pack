@@ -1,0 +1,221 @@
+-- chat new
+
+local TextChatService = game:GetService("TextChatService")
+local Players = game:GetService("Players")
+local channel = TextChatService:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+local player = Players.LocalPlayer
+
+local panicMessages = {
+    "is the game hacked??",
+    "bro the game got hacked omg",
+    "who hacked this",
+    "wait did we get hacked??",
+    "why game acting weird??",
+    "ayo i think its hacked",
+    "NO WAY WE GOT HACKED",
+    "guys the game just got hacked!!",
+    "someone hacked it again",
+    "it got hacked bro",
+    "who did this omg",
+    "game hacked fr",
+    "ayo the hacker back??",
+    "i told yall it was hacked",
+    "bro how we get hacked again",
+    "nooo not again its hacked",
+    "who gave admin to hacker",
+    "is this real or hack??",
+    "this game not safe rn",
+    "how did they hack so fast??",
+    "game broken or hacked idk",
+    "its hacked 100%",
+    "this server not normal bro",
+    "guys someone hacking rn",
+    "the hacker in the server omg",
+    "its c00lkidd??",
+    "someone said its john doe??",
+    "nah this definitely hacked",
+    "bro i swear it’s hacked rn",
+    "what did they do to the game",
+    "someone messing with the server",
+    "bruh who let the hacker in",
+    "who is hacking rn",
+    "guys we getting hacked HELP",
+    "yo call an admin asap",
+    "the owner need to fix this",
+    "game just got hacked i think",
+    "bro i was just playing normal",
+    "ayo how this even happen",
+    "nah i dont feel safe rn",
+    "this not a update its a hack",
+    "why always this game bro",
+    "hacker ruining everything again",
+    "someone pls ban the hacker",
+    "bro the owner afk??",
+    "i think the hacker control it now",
+    "its all hacked omg",
+    "yooo someone hacked the lobby",
+    "bro this happened before",
+    "the hacker came back AGAIN",
+    "this not a joke right??",
+    "game acting sus rn",
+    "how we report this",
+    "nah they hacked the system",
+    "is this a script or a hack??",
+    "who run the hack rn",
+    "yo this scary fr",
+    "its the same hacker from last time??",
+    "guys leave the game rn",
+    "i think we all hacked",
+    "check ur account omg",
+    "nah im not staying here",
+    "its spreading between servers omg",
+    "how he join every server",
+    "bro what is going on rn",
+    "why this happening again",
+    "this not funny anymore",
+    "yo this serious omg",
+    "it say we got hacked on top",
+    "im not even joking its hacked",
+    "who started this mess",
+    "this hacker too strong bro",
+    "someone call the devs",
+    "nah im reporting this",
+    "they hacked the chat too??",
+    "yo my friend got kicked",
+    "the hacker just joined omg",
+    "nooo game fully hacked now",
+    "pls fix this server",
+    "what did he do to the game",
+    "this not a prank right??",
+    "nah this game doomed",
+    "bro the whole server lagging now",
+    "someone said the owner got hacked too??",
+    "yo look at the player list!!",
+    "hacker there fr",
+    "bro its the same name as before",
+    "how he get access again",
+    "i think its a backdoor",
+    "nah bro they inside the code",
+    "someone said it’s a virus omg",
+    "this not safe rn fr",
+    "why owner not stopping this",
+    "hacker typing weird stuff omg",
+    "someone said RUN in chat??",
+    "ayo its real its real",
+    "nah im out im out",
+    "bro the hacker talking",
+    "its spamming messages omg",
+    "who can kick him??",
+    "admins where yall at??",
+    "nah they took over",
+    "guys dont click anything",
+    "someone said they deleting stuff",
+    "is this a raid or a hack??",
+    "bro this too crazy rn",
+    "nah hacker got full access",
+    "yo look what he did",
+    "why game name changed??",
+    "owner pls fix this",
+    "im leaving bro good luck",
+    "nah my screen glitched for sec",
+    "its happening again omg",
+    "i told yall its a hacker",
+    "who even started this hack",
+    "ayo someone invite the dev",
+    "nah the hacker too fast",
+    "bro i think my data gone",
+    "they hacked leaderboard omg",
+    "how they join so fast??",
+    "this server not normal rn",
+    "nah this scary fr",
+    "someone said its a script kid",
+    "ayo who ran the command",
+    "bro how they get admin perms",
+    "yo i think owner hacked too",
+    "nah i seen this hack before",
+    "why they keep hacking this game",
+    "guys type broken its hacked",
+    "someone changing names omg",
+    "nah im deleting my slot",
+    "ayo dont move they watching",
+    "this server done for",
+    "nah game cursed rn",
+    "bro someone recording this??",
+    "this too weird fr",
+    "nah that hacker wild",
+    "ayo dont respawn!!",
+    "game message said hacked omg",
+    "i think he running script rn",
+    "this how games get deleted bro",
+    "yo i can’t believe this",
+    "nah im panicking rn",
+    "the hacker laughing in chat omg",
+    "they taking over the lobby",
+    "its over bro",
+    "why it always this server",
+    "i just joined what happen",
+    "ayo not again pls",
+    "nah my friend warned me abt this",
+    "how it spreading like that??",
+    "this hack too strong omg",
+    "its official we got hacked",
+    "nooo my progress gone",
+    "this server getting nuked",
+    "who doing this to us",
+    "yo i think its global hack",
+    "nah im shaking rn",
+    "its the same user as before",
+    "someone just said HACKED in chat",
+    "this crazy bro omg",
+    "nah i quit roblox after this"
+}
+
+local chatColors = {
+    Color3.fromRGB(253, 41, 67),    -- Red
+    Color3.fromRGB(232, 186, 200),  -- Pink
+    Color3.fromRGB(2, 184, 87),     -- Green
+    Color3.fromRGB(1, 162, 255),    -- Blue
+    Color3.fromRGB(245, 205, 48),   -- Yellow
+    Color3.fromRGB(215, 197, 154),  -- Beige
+    Color3.fromRGB(218, 133, 65),   -- Orange
+    Color3.fromRGB(180, 128, 255)   -- Purple
+}
+
+local fakePlayerNames = {"Player1", "Player2", "Player3"}
+
+local function getRandomPlayerName()
+    local playerList = Players:GetPlayers()
+    local filteredPlayers = {}
+    for _, p in ipairs(playerList) do
+        if p ~= player then
+            table.insert(filteredPlayers, p)
+        end
+    end
+    
+    if #filteredPlayers > 0 then
+        return filteredPlayers[math.random(1, #filteredPlayers)].Name
+    else
+        return fakePlayerNames[math.random(1, #fakePlayerNames)]
+    end
+end
+
+local function sendPanicMessage(playerName, message)
+    local randomColor = chatColors[math.random(1, #chatColors)]
+    local fullMessage = "<font color='#" .. string.format("%02X%02X%02X", 
+        math.floor(randomColor.R * 255), 
+        math.floor(randomColor.G * 255), 
+        math.floor(randomColor.B * 255)) .. "'>" .. playerName .. "</font>: " .. message
+    channel:DisplaySystemMessage(fullMessage)
+end
+
+wait(5)
+local randomPlayerName = getRandomPlayerName()
+sendPanicMessage(randomPlayerName, panicMessages[math.random(1, #panicMessages)])
+
+spawn(function()
+    while true do
+        wait(math.random(3, 6))
+        local randomPlayerName = getRandomPlayerName()
+        sendPanicMessage(randomPlayerName, panicMessages[math.random(1, #panicMessages)])
+    end
+end)

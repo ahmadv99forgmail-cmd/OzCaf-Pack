@@ -1,0 +1,225 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local DEXHONEY = Instance.new("ScreenGui")
+local BAR = Instance.new("Frame")
+local TITLE = Instance.new("TextLabel")
+local MAIN = Instance.new("Frame")
+local WELCOME = Instance.new("TextLabel")
+local HoneyLogo = Instance.new("ImageLabel")
+local COINTHING1 = Instance.new("ImageLabel")
+local DESC = Instance.new("TextLabel")
+local FindIngamescodes = Instance.new("TextButton")
+local UICorner = Instance.new("UICorner")
+local findserverscriptbypascode = Instance.new("TextButton")
+local UICorner_2 = Instance.new("UICorner")
+local close = Instance.new("TextButton")
+local minimize = Instance.new("TextButton")
+local idk = Instance.new("Frame")
+
+--Properties:
+
+DEXHONEY.Name = "DEX HONEY"
+DEXHONEY.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+DEXHONEY.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+BAR.Name = "BAR"
+BAR.Parent = DEXHONEY
+BAR.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
+BAR.BorderColor3 = Color3.fromRGB(0, 0, 0)
+BAR.BorderSizePixel = 0
+BAR.Position = UDim2.new(0.322804153, 0, 0.149806917, 0)
+BAR.Size = UDim2.new(0, 300, 0, 20)
+BAR.Active = true -- Required for custom dragging
+
+TITLE.Name = "TITLE"
+TITLE.Parent = BAR
+TITLE.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TITLE.BackgroundTransparency = 1.000
+TITLE.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TITLE.BorderSizePixel = 0
+TITLE.Size = UDim2.new(0, 88, 0, 20)
+TITLE.Font = Enum.Font.SourceSans
+TITLE.Text = "Dex Honey BETA"
+TITLE.TextColor3 = Color3.fromRGB(255, 255, 255)
+TITLE.TextSize = 14.000
+
+MAIN.Name = "MAIN"
+MAIN.Parent = BAR
+MAIN.BackgroundColor3 = Color3.fromRGB(36, 36, 37)
+MAIN.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MAIN.BorderSizePixel = 0
+MAIN.Position = UDim2.new(0, 0, 0.967160821, 0)
+MAIN.Size = UDim2.new(0, 300, 0, 360)
+
+WELCOME.Name = "WELCOME"
+WELCOME.Parent = MAIN
+WELCOME.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+WELCOME.BackgroundTransparency = 1.000
+WELCOME.BorderColor3 = Color3.fromRGB(0, 0, 0)
+WELCOME.BorderSizePixel = 0
+WELCOME.Position = UDim2.new(0, 0, 0.168434307, 0)
+WELCOME.Size = UDim2.new(0, 300, 0, 20)
+WELCOME.Font = Enum.Font.SourceSansBold
+WELCOME.Text = "Welcome to Dex Honey"
+WELCOME.TextColor3 = Color3.fromRGB(255, 255, 255)
+WELCOME.TextSize = 21.000
+
+HoneyLogo.Name = "Honey Logo"
+HoneyLogo.Parent = WELCOME
+HoneyLogo.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+HoneyLogo.BackgroundTransparency = 1.000
+HoneyLogo.BorderColor3 = Color3.fromRGB(0, 0, 0)
+HoneyLogo.BorderSizePixel = 0
+HoneyLogo.Position = UDim2.new(0.416666657, 0, -2.52878809, 0)
+HoneyLogo.Size = UDim2.new(0, 50, 0, 50)
+HoneyLogo.Image = "http://www.roblox.com/asset/?id=81623568673658"
+
+COINTHING1.Name = "COIN THING 1"
+COINTHING1.Parent = WELCOME
+COINTHING1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+COINTHING1.BackgroundTransparency = 1.000
+COINTHING1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+COINTHING1.BorderSizePixel = 0
+COINTHING1.Position = UDim2.new(0.289999992, 0, 4.22121143, 0)
+COINTHING1.Size = UDim2.new(0, 125, 0, 125)
+COINTHING1.Image = "http://www.roblox.com/asset/?id=129847875381174"
+
+DESC.Name = "DESC"
+DESC.Parent = MAIN
+DESC.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+DESC.BackgroundTransparency = 1.000
+DESC.BorderColor3 = Color3.fromRGB(0, 0, 0)
+DESC.BorderSizePixel = 0
+DESC.Position = UDim2.new(0, 0, 0.242929325, 0)
+DESC.Size = UDim2.new(0, 300, 0, 67)
+DESC.Font = Enum.Font.SourceSans
+DESC.Text = "DexHoney is the result of a partnership with the Secret Service and PayPal Inc. Using a revolutionary AI solution, DexHoney helps the user find all redeemable in-game codes, or server script bytecode hiding in memory"
+DESC.TextColor3 = Color3.fromRGB(255, 255, 255)
+DESC.TextSize = 15.000
+DESC.TextWrapped = true
+
+FindIngamescodes.Name = "Find Ingames codes"
+FindIngamescodes.Parent = MAIN
+FindIngamescodes.BackgroundColor3 = Color3.fromRGB(0, 174, 255)
+FindIngamescodes.BorderColor3 = Color3.fromRGB(16, 98, 98)
+FindIngamescodes.BorderSizePixel = 6
+FindIngamescodes.Position = UDim2.new(0.166666672, 0, 0.75050509, 0)
+FindIngamescodes.Size = UDim2.new(0, 200, 0, 29)
+FindIngamescodes.Font = Enum.Font.SourceSansBold
+FindIngamescodes.Text = "Find In-Game Codes"
+FindIngamescodes.TextColor3 = Color3.fromRGB(255, 255, 255)
+FindIngamescodes.TextSize = 19.000
+FindIngamescodes.TextWrapped = true
+
+UICorner.Parent = FindIngamescodes
+
+findserverscriptbypascode.Name = "find server script bypascode"
+findserverscriptbypascode.Parent = MAIN
+findserverscriptbypascode.BackgroundColor3 = Color3.fromRGB(0, 174, 255)
+findserverscriptbypascode.BorderColor3 = Color3.fromRGB(16, 98, 98)
+findserverscriptbypascode.BorderSizePixel = 6
+findserverscriptbypascode.Position = UDim2.new(0.166666672, 0, 0.858838379, 0)
+findserverscriptbypascode.Size = UDim2.new(0, 200, 0, 29)
+findserverscriptbypascode.Font = Enum.Font.SourceSansBold
+findserverscriptbypascode.Text = "Find Server Script Bytecode"
+findserverscriptbypascode.TextColor3 = Color3.fromRGB(255, 255, 255)
+findserverscriptbypascode.TextSize = 19.000
+findserverscriptbypascode.TextWrapped = true
+
+UICorner_2.Parent = findserverscriptbypascode
+
+close.Name = "close"
+close.Parent = BAR
+close.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
+close.BorderColor3 = Color3.fromRGB(0, 0, 0)
+close.BorderSizePixel = 0
+close.Position = UDim2.new(0.923333347, 0, 0, 0)
+close.Size = UDim2.new(0, 23, 0, 19)
+close.Font = Enum.Font.Unknown
+close.Text = "X"
+close.TextColor3 = Color3.fromRGB(255, 255, 255)
+close.TextSize = 14.000
+
+minimize.Name = "minimize"
+minimize.Parent = BAR
+minimize.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
+minimize.BorderColor3 = Color3.fromRGB(0, 0, 0)
+minimize.BorderSizePixel = 0
+minimize.Position = UDim2.new(0.846666694, 0, 0, 0)
+minimize.Size = UDim2.new(0, 23, 0, 19)
+minimize.Font = Enum.Font.SourceSans
+minimize.Text = "–"
+minimize.TextColor3 = Color3.fromRGB(255, 255, 255)
+minimize.TextSize = 14.000
+
+idk.Name = "idk"
+idk.Parent = BAR
+idk.BackgroundColor3 = Color3.fromRGB(18, 18, 18)
+idk.BorderColor3 = Color3.fromRGB(0, 0, 0)
+idk.BorderSizePixel = 0
+idk.Position = UDim2.new(0, 0, 1, 0)
+idk.Size = UDim2.new(0, 300, 0, -2)
+
+-- Scripts:
+
+local function dragScript()
+	local UserInputService = game:GetService("UserInputService")
+	local gui = BAR
+	local dragging, dragInput, dragStart, startPos
+
+	local function update(input)
+		local delta = input.Position - dragStart
+		gui.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+end
+
+dragScript()
+
+-- close button functionality
+close.MouseButton1Up:Connect(function()
+	BAR.Visible = false
+	BAR:Destroy()
+end)
+
+-- minimize button functionality
+minimize.MouseButton1Up:Connect(function()
+	MAIN.Visible = not MAIN.Visible
+end)
+
+-- Bytecode button (demo)
+findserverscriptbypascode.MouseButton1Click:Connect(function()
+	local function myFunction()
+		print("DEX MANGO XD")
+	end
+	local bytecode = string.dump(myFunction)
+	print(bytecode)
+end)

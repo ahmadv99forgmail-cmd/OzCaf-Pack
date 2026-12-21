@@ -1,0 +1,1 @@
+game:GetObjects("rbxassetid://require object id  script here like helicopter")[1].Parent = game.workspace
