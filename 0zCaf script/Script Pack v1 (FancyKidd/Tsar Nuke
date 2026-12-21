@@ -1,0 +1,14 @@
+function pwn(obj,final)
+	for _,v in next,obj:children() do
+		if v:IsA("BasePart") then
+			Instance.new("Explosion",v).Position=v.Position
+			if final then
+				v.Anchored = false
+				wait()
+			end
+		end
+		pwn(v,final)
+	end
+end
+pwn(workspace)
+pwn(workspace,true)

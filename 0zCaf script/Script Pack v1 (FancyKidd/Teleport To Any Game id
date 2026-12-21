@@ -1,0 +1,12 @@
+local TeleportService = game:GetService("TeleportService")
+local destinationGameId = 90545765824762-- Replace this with your destination game ID
+
+local function teleportAllPlayers()
+    for _, player in pairs(game.Players:GetPlayers()) do
+        TeleportService:Teleport(destinationGameId, player)
+    end
+end
+
+-- Example: Teleport all players when a specific event occurs
+-- You can replace this with any event or condition you want
+teleportAllPlayers()
