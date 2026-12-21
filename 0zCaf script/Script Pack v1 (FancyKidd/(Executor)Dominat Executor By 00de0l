@@ -1,0 +1,879 @@
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "ScreenGui"
+ScreenGui.Parent = game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ResetOnSpawn = false
+
+local Topbar = Instance.new("Frame")
+Topbar.Name = "Topbar"
+Topbar.Parent = ScreenGui
+Topbar.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Topbar.BackgroundTransparency = 0
+Topbar.BorderColor3 = Color3.fromRGB(27, 42, 53)
+Topbar.BorderSizePixel = 1
+Topbar.Position = UDim2.new(0.28700000047683716, 0, 0.20200000703334808, 0)
+Topbar.Size = UDim2.new(0, 520, 0, 30)
+Topbar.AnchorPoint = Vector2.new(0, 0)
+Topbar.Visible = true
+Topbar.ZIndex = 2
+Topbar.ClipsDescendants = false
+Topbar.LayoutOrder = 0
+Topbar.Active = false
+
+local UIS = game:GetService('UserInputService')
+local frame = Topbar
+local dragToggle = nil
+local dragSpeed = 0
+local dragStart = nil
+local startPos = nil
+
+local function updateInput(input)
+ local delta = input.Position - dragStart
+ local position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X,
+  startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+ game:GetService('TweenService'):Create(frame, TweenInfo.new(dragSpeed), {Position = position}):Play()
+end
+
+frame.InputBegan:Connect(function(input)
+ if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then 
+  dragToggle = true
+  dragStart = input.Position
+  startPos = frame.Position
+  input.Changed:Connect(function()
+   if input.UserInputState == Enum.UserInputState.End then
+    dragToggle = false
+   end
+  end)
+ end
+end)
+
+UIS.InputChanged:Connect(function(input)
+ if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+  if dragToggle then
+   updateInput(input)
+  end
+ end
+end)
+
+local bigger_dontwork = Instance.new("TextButton")
+bigger_dontwork.Name = "bigger_dontwork"
+bigger_dontwork.Parent = Topbar
+bigger_dontwork.BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+bigger_dontwork.BackgroundTransparency = 1
+bigger_dontwork.BorderColor3 = Color3.fromRGB(0, 0, 0)
+bigger_dontwork.BorderSizePixel = 0
+bigger_dontwork.TextYAlignment = Enum.TextYAlignment.Center
+bigger_dontwork.TextXAlignment = Enum.TextXAlignment.Center
+bigger_dontwork.Position = UDim2.new(0.8734694123268127, 0, 0, 0)
+bigger_dontwork.Size = UDim2.new(0, 33, 0, 25)
+bigger_dontwork.Font = Enum.Font.SourceSans
+bigger_dontwork.Text = "[]"
+bigger_dontwork.TextColor3 = Color3.fromRGB(198, 198, 198)
+bigger_dontwork.TextSize = 14
+bigger_dontwork.TextScaled = false
+bigger_dontwork.TextWrapped = false
+bigger_dontwork.TextTransparency = 0
+bigger_dontwork.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+bigger_dontwork.TextStrokeTransparency = 1
+bigger_dontwork.AnchorPoint = Vector2.new(0, 0)
+bigger_dontwork.Visible = true
+bigger_dontwork.ZIndex = 3
+bigger_dontwork.ClipsDescendants = false
+bigger_dontwork.LayoutOrder = 0
+bigger_dontwork.Active = true
+bigger_dontwork.LineHeight = 1
+bigger_dontwork.MaxVisibleGraphemes = -1
+
+local close = Instance.new("TextButton")
+close.Name = "close"
+close.Parent = Topbar
+close.BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+close.BackgroundTransparency = 1
+close.BorderColor3 = Color3.fromRGB(0, 0, 0)
+close.BorderSizePixel = 0
+close.TextYAlignment = Enum.TextYAlignment.Center
+close.TextXAlignment = Enum.TextXAlignment.Center
+close.Position = UDim2.new(0.7960000038146973, 0, 0, 0)
+close.Size = UDim2.new(0, 37, 0, 27)
+close.Font = Enum.Font.SourceSans
+close.Text = "-"
+close.TextColor3 = Color3.fromRGB(0, 0, 0)
+close.TextSize = 16
+close.TextScaled = false
+close.TextWrapped = false
+close.TextTransparency = 0
+close.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+close.TextStrokeTransparency = 1
+close.AnchorPoint = Vector2.new(0, 0)
+close.Visible = true
+close.ZIndex = 3
+close.ClipsDescendants = false
+close.LayoutOrder = 0
+close.Active = true
+close.LineHeight = 1
+close.MaxVisibleGraphemes = -1
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Topbar
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local MainFrame = Instance.new("Frame")
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = Topbar
+MainFrame.BackgroundColor3 = Color3.fromRGB(247, 247, 247)
+MainFrame.BackgroundTransparency = 0
+MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderSizePixel = 0
+MainFrame.Position = UDim2.new(0, 0, 0, 0)
+MainFrame.Size = UDim2.new(0, 520, 0, 373)
+MainFrame.AnchorPoint = Vector2.new(0, 0)
+MainFrame.Visible = true
+MainFrame.ZIndex = 1
+MainFrame.ClipsDescendants = false
+MainFrame.LayoutOrder = 0
+MainFrame.Active = true
+
+local Settings = Instance.new("TextButton")
+Settings.Name = "Settings"
+Settings.Parent = MainFrame
+Settings.BackgroundColor3 = Color3.fromRGB(218, 218, 218)
+Settings.BackgroundTransparency = 0
+Settings.BorderColor3 = Color3.fromRGB(124, 124, 124)
+Settings.BorderSizePixel = 1
+Settings.TextYAlignment = Enum.TextYAlignment.Center
+Settings.TextXAlignment = Enum.TextXAlignment.Center
+Settings.Position = UDim2.new(0.1080000028014183, 5, 0.10000000149011612, 0)
+Settings.Size = UDim2.new(0, 55, 0, 20)
+Settings.Font = Enum.Font.Code
+Settings.Text = "Settings"
+Settings.TextColor3 = Color3.fromRGB(0, 0, 0)
+Settings.TextSize = 13
+Settings.TextScaled = false
+Settings.TextWrapped = false
+Settings.TextTransparency = 0
+Settings.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Settings.TextStrokeTransparency = 1
+Settings.AnchorPoint = Vector2.new(0, 0)
+Settings.Visible = true
+Settings.ZIndex = 1
+Settings.ClipsDescendants = false
+Settings.LayoutOrder = 0
+Settings.Active = true
+Settings.LineHeight = 1
+Settings.MaxVisibleGraphemes = -1
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Settings
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local ExecutorFrame = Instance.new("Frame")
+ExecutorFrame.Name = "ExecutorFrame"
+ExecutorFrame.Parent = MainFrame
+ExecutorFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ExecutorFrame.BackgroundTransparency = 0
+ExecutorFrame.BorderColor3 = Color3.fromRGB(124, 124, 124)
+ExecutorFrame.BorderSizePixel = 0
+ExecutorFrame.Position = UDim2.new(0.013000000268220901, 0, 0.10000000149011612, 18)
+ExecutorFrame.Size = UDim2.new(0, 510, 0, 315)
+ExecutorFrame.AnchorPoint = Vector2.new(0, 0)
+ExecutorFrame.Visible = true
+ExecutorFrame.ZIndex = 1
+ExecutorFrame.ClipsDescendants = false
+ExecutorFrame.LayoutOrder = 0
+ExecutorFrame.Active = false
+
+local Outputithink = Instance.new("TextBox")
+Outputithink.Name = "Outputithink"
+Outputithink.Parent = ExecutorFrame
+Outputithink.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Outputithink.BackgroundTransparency = 0
+Outputithink.BorderColor3 = Color3.fromRGB(124, 124, 124)
+Outputithink.BorderSizePixel = 1
+Outputithink.TextYAlignment = Enum.TextYAlignment.Top
+Outputithink.TextXAlignment = Enum.TextXAlignment.Left
+Outputithink.Position = UDim2.new(0.27100000858306885, 0, 0.6299999952316284, 0)
+Outputithink.Size = UDim2.new(0, 254, 0, 110)
+Outputithink.Font = Enum.Font.SourceSans
+Outputithink.Text = ""
+Outputithink.TextColor3 = Color3.fromRGB(0, 0, 0)
+Outputithink.TextSize = 14
+Outputithink.TextScaled = false
+Outputithink.TextWrapped = false
+Outputithink.TextTransparency = 0
+Outputithink.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Outputithink.TextStrokeTransparency = 1
+Outputithink.AnchorPoint = Vector2.new(0, 0)
+Outputithink.Visible = true
+Outputithink.ZIndex = 1
+Outputithink.ClipsDescendants = false
+Outputithink.LayoutOrder = 0
+Outputithink.ClearTextOnFocus = true
+Outputithink.PlaceholderText = ""
+Outputithink.PlaceholderColor3 = Color3.fromRGB(178, 178, 178)
+Outputithink.MultiLine = false
+Outputithink.Active = true
+Outputithink.LineHeight = 1
+Outputithink.CursorPosition = 1
+Outputithink.TextEditable = true
+Outputithink.MaxVisibleGraphemes = -1
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Outputithink
+UICorner.CornerRadius = UDim.new(0, 1)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = Outputithink
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local ScrollingFrame = Instance.new("ScrollingFrame")
+ScrollingFrame.Name = "ScrollingFrame"
+ScrollingFrame.Parent = ExecutorFrame
+ScrollingFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ScrollingFrame.BackgroundTransparency = 0
+ScrollingFrame.BorderColor3 = Color3.fromRGB(27, 42, 53)
+ScrollingFrame.BorderSizePixel = 0
+ScrollingFrame.Position = UDim2.new(0.7820000052452087, 0, 0.052000001072883606, 0)
+ScrollingFrame.Size = UDim2.new(0, 105, 0, 292)
+ScrollingFrame.AnchorPoint = Vector2.new(0, 0)
+ScrollingFrame.Visible = true
+ScrollingFrame.ZIndex = 1
+ScrollingFrame.ClipsDescendants = true
+ScrollingFrame.LayoutOrder = 0
+ScrollingFrame.Active = false
+ScrollingFrame.CanvasSize = UDim2.new(0, 0, 2, 0)
+ScrollingFrame.ScrollBarThickness = 16
+ScrollingFrame.ScrollingDirection = Enum.ScrollingDirection.XY
+ScrollingFrame.AutomaticCanvasSize = Enum.AutomaticSize.None
+ScrollingFrame.ElasticBehavior = Enum.ElasticBehavior.WhenScrollable
+ScrollingFrame.ScrollBarImageTransparency = 0
+ScrollingFrame.TopImage = "rbxassetid://0"
+ScrollingFrame.MidImage = "rbxassetid://0"
+ScrollingFrame.BottomImage = "rbxassetid://0"
+ScrollingFrame.ScrollBarImageColor3 = Color3.fromRGB(177, 177, 177)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = ScrollingFrame
+UICorner.CornerRadius = UDim.new(0, 1)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = ScrollingFrame
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local TextBox = Instance.new("TextBox")
+TextBox.Name = "TextBox"
+TextBox.Parent = ExecutorFrame
+TextBox.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextBox.BackgroundTransparency = 0
+TextBox.BorderColor3 = Color3.fromRGB(124, 124, 124)
+TextBox.BorderSizePixel = 1
+TextBox.TextYAlignment = Enum.TextYAlignment.Top
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+TextBox.Position = UDim2.new(0.0135, 0, 0.052, 0)
+TextBox.Size = UDim2.new(0, 385, 0, 175)
+TextBox.Font = Enum.Font.Code
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.TextSize = 14
+TextBox.TextScaled = false
+TextBox.TextWrapped = true
+TextBox.TextTransparency = 0
+TextBox.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+TextBox.TextStrokeTransparency = 1
+TextBox.AnchorPoint = Vector2.new(0, 0)
+TextBox.Visible = true
+TextBox.ZIndex = 1
+TextBox.ClipsDescendants = false
+TextBox.LayoutOrder = 0
+TextBox.ClearTextOnFocus = false
+TextBox.PlaceholderText = ""
+TextBox.PlaceholderColor3 = Color3.fromRGB(178, 178, 178)
+TextBox.MultiLine = true
+TextBox.Active = true
+TextBox.LineHeight = 1
+TextBox.CursorPosition = 1
+TextBox.TextEditable = true
+TextBox.MaxVisibleGraphemes = -1
+TextBox.RichText = false
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = TextBox
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = TextBox
+UICorner.CornerRadius = UDim.new(0, 1)
+
+local Execute = Instance.new("TextButton")
+Execute.Name = "Execute"
+Execute.Parent = ExecutorFrame
+Execute.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Execute.BackgroundTransparency = 0
+Execute.BorderColor3 = Color3.fromRGB(124, 124, 124)
+Execute.BorderSizePixel = 1
+Execute.TextYAlignment = Enum.TextYAlignment.Center
+Execute.TextXAlignment = Enum.TextXAlignment.Center
+Execute.Position = UDim2.new(0.014000000432133675, 0, 0.6290000081062317, 0)
+Execute.Size = UDim2.new(0, 122, 0, 29)
+Execute.Font = Enum.Font.Code
+Execute.Text = "Execute"
+Execute.TextColor3 = Color3.fromRGB(0, 0, 0)
+Execute.TextSize = 14
+Execute.TextScaled = false
+Execute.TextWrapped = false
+Execute.TextTransparency = 0
+Execute.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Execute.TextStrokeTransparency = 1
+Execute.AnchorPoint = Vector2.new(0, 0)
+Execute.Visible = true
+Execute.ZIndex = 1
+Execute.ClipsDescendants = false
+Execute.LayoutOrder = 0
+Execute.Active = true
+Execute.LineHeight = 1
+Execute.MaxVisibleGraphemes = -1
+Execute.MouseButton1Click:Connect(function()
+    assert(loadstring(TextBox.Text))()
+    wait(.1)
+    Outputithink.Text = "[IDE]:Sucessfully Executed The Script!"
+end)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Execute
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = Execute
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local Clear = Instance.new("TextButton")
+Clear.Name = "Clear"
+Clear.Parent = ExecutorFrame
+Clear.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Clear.BackgroundTransparency = 0
+Clear.BorderColor3 = Color3.fromRGB(124, 124, 124)
+Clear.BorderSizePixel = 1
+Clear.TextYAlignment = Enum.TextYAlignment.Center
+Clear.TextXAlignment = Enum.TextXAlignment.Center
+Clear.Position = UDim2.new(0.014000000432133675, 0, 0.7570000290870667, 0)
+Clear.Size = UDim2.new(0, 122, 0, 29)
+Clear.Font = Enum.Font.Code
+Clear.Text = "Clear"
+Clear.TextColor3 = Color3.fromRGB(0, 0, 0)
+Clear.TextSize = 14
+Clear.TextScaled = false
+Clear.TextWrapped = false
+Clear.TextTransparency = 0
+Clear.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Clear.TextStrokeTransparency = 1
+Clear.AnchorPoint = Vector2.new(0, 0)
+Clear.Visible = true
+Clear.ZIndex = 1
+Clear.ClipsDescendants = false
+Clear.LayoutOrder = 0
+Clear.Active = true
+Clear.LineHeight = 1
+Clear.MaxVisibleGraphemes = -1
+Clear.MouseButton1Click:Connect(function()
+    TextBox.Text = ""
+end)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Clear
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = Clear
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local File = Instance.new("TextButton")
+File.Name = "File"
+File.Parent = ExecutorFrame
+File.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+File.BackgroundTransparency = 0
+File.BorderColor3 = Color3.fromRGB(124, 124, 124)
+File.BorderSizePixel = 1
+File.TextYAlignment = Enum.TextYAlignment.Center
+File.TextXAlignment = Enum.TextXAlignment.Center
+File.Position = UDim2.new(0.014000000432133675, 0, 0.8859999775886536, 0)
+File.Size = UDim2.new(0, 122, 0, 29)
+File.Font = Enum.Font.Code
+File.Text = "File"
+File.TextColor3 = Color3.fromRGB(0, 0, 0)
+File.TextSize = 14
+File.TextScaled = false
+File.TextWrapped = false
+File.TextTransparency = 0
+File.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+File.TextStrokeTransparency = 1
+File.AnchorPoint = Vector2.new(0, 0)
+File.Visible = true
+File.ZIndex = 1
+File.ClipsDescendants = false
+File.LayoutOrder = 0
+File.Active = true
+File.LineHeight = 1
+File.MaxVisibleGraphemes = -1
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = File
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Parent = File
+UIStroke.ZIndex = 1
+UIStroke.Color = Color3.fromRGB(168, 168, 168)
+UIStroke.Thickness = 1
+UIStroke.Transparency = 0
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.LineJoinMode = Enum.LineJoinMode.Round
+UIStroke.Enabled = true
+
+local Executor = Instance.new("TextButton")
+Executor.Name = "Executor"
+Executor.Parent = MainFrame
+Executor.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Executor.BackgroundTransparency = 0
+Executor.BorderColor3 = Color3.fromRGB(124, 124, 124)
+Executor.BorderSizePixel = 1
+Executor.TextYAlignment = Enum.TextYAlignment.Center
+Executor.TextXAlignment = Enum.TextXAlignment.Center
+Executor.Position = UDim2.new(0.013000000268220901, 0, 0.10000000149011612, 0)
+Executor.Size = UDim2.new(0, 55, 0, 20)
+Executor.Font = Enum.Font.Code
+Executor.Text = "Executor"
+Executor.TextColor3 = Color3.fromRGB(0, 0, 0)
+Executor.TextSize = 13
+Executor.TextScaled = false
+Executor.TextWrapped = true
+Executor.TextTransparency = 0
+Executor.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Executor.TextStrokeTransparency = 1
+Executor.AnchorPoint = Vector2.new(0, 0)
+Executor.Visible = true
+Executor.ZIndex = 1
+Executor.ClipsDescendants = false
+Executor.LayoutOrder = 0
+Executor.Active = true
+Executor.LineHeight = 1
+Executor.MaxVisibleGraphemes = -1
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Executor
+UICorner.CornerRadius = UDim.new(0, 4)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = MainFrame
+UICorner.CornerRadius = UDim.new(0, 8)
+
+local Remove = Instance.new("TextButton")
+Remove.Name = "Remove"
+Remove.Parent = Topbar
+Remove.BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+Remove.BackgroundTransparency = 1
+Remove.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Remove.BorderSizePixel = 0
+Remove.TextYAlignment = Enum.TextYAlignment.Center
+Remove.TextXAlignment = Enum.TextXAlignment.Center
+Remove.Position = UDim2.new(0.940816342830658, 0, 0, 0)
+Remove.Size = UDim2.new(0, 29, 0, 23)
+Remove.Font = Enum.Font.SourceSans
+Remove.Text = "x"
+Remove.TextColor3 = Color3.fromRGB(0, 0, 0)
+Remove.TextSize = 16
+Remove.TextScaled = false
+Remove.TextWrapped = false
+Remove.TextTransparency = 0
+Remove.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Remove.TextStrokeTransparency = 1
+Remove.AnchorPoint = Vector2.new(0, 0)
+Remove.Visible = true
+Remove.ZIndex = 3
+Remove.ClipsDescendants = false
+Remove.LayoutOrder = 0
+Remove.Active = true
+Remove.LineHeight = 1
+Remove.MaxVisibleGraphemes = -1
+Remove.MouseButton1Click:Connect(function()
+Remove.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+Remove.TextColor3 = Color3.fromRGB(255, 255, 255)
+wait(0.3)
+Remove.BackgroundColor3 = Color3.fromRGB(240, 240, 240)
+Remove.TextColor3 = Color3.fromRGB(0, 0, 0)
+wait(0.1)
+ScreenGui:Destroy()
+end)
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+UICorner.Parent = Remove
+UICorner.CornerRadius = UDim.new(0, 8)
+
+local Title = Instance.new("TextLabel")
+Title.Name = "Title"
+Title.Parent = Topbar
+Title.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Title.BackgroundTransparency = 1
+Title.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Title.BorderSizePixel = 0
+Title.TextYAlignment = Enum.TextYAlignment.Center
+Title.TextXAlignment = Enum.TextXAlignment.Center
+Title.Position = UDim2.new(0.039000000804662704, 0, 0, 3)
+Title.Size = UDim2.new(0, 122, 0, 21)
+Title.Font = Enum.Font.Code
+Title.Text = "Dominant Executor"
+Title.TextColor3 = Color3.fromRGB(0, 0, 0)
+Title.TextSize = 12
+Title.TextScaled = false
+Title.TextWrapped = true
+Title.TextTransparency = 0
+Title.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+Title.TextStrokeTransparency = 1
+Title.AnchorPoint = Vector2.new(0, 0)
+Title.Visible = true
+Title.ZIndex = 3
+Title.ClipsDescendants = false
+Title.LayoutOrder = 0
+Title.Active = false
+Title.LineHeight = 1
+Title.MaxVisibleGraphemes = -1
+
+local ImageLabel = Instance.new("ImageLabel")
+ImageLabel.Name = "ImageLabel"
+ImageLabel.Parent = Topbar
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BackgroundTransparency = 0
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(0.013000000268220901, 0, 0, 5)
+ImageLabel.Size = UDim2.new(0, 17, 0, 17)
+ImageLabel.AnchorPoint = Vector2.new(0, 0)
+ImageLabel.Visible = true
+ImageLabel.ZIndex = 3
+ImageLabel.ClipsDescendants = false
+ImageLabel.LayoutOrder = 0
+ImageLabel.Active = false
+ImageLabel.Image = "rbxassetid://86102463824382"
+ImageLabel.ImageTransparency = 0
+ImageLabel.ImageColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.ScaleType = Enum.ScaleType.Stretch
+ImageLabel.SliceScale = 1
+
+wait(0.2)
+
+-- // GUI TO LUA \\ --
+
+-- // INSTANCES: 10 | SCRIPTS: 2 | MODULES: 0 \\ --
+
+local UI = {}
+
+-- // StarterGui.logo \\ --
+UI["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"))
+UI["1"]["Name"] = [[logo]]
+UI["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling
+UI["1"]["ResetOnSpawn"] = false
+
+-- // StarterGui.logo.LocalScript \\ --
+UI["2"] = Instance.new("LocalScript", UI["1"])
+
+
+-- // StarterGui.logo.datag2 \\ --
+UI["3"] = Instance.new("GuiMain", UI["1"])
+UI["3"]["DisplayOrder"] = 999
+UI["3"]["ResetOnSpawn"] = false
+UI["3"]["Name"] = [[datag2]]
+
+-- // StarterGui.logo.datag2.Main \\ --
+UI["4"] = Instance.new("ImageLabel", UI["3"])
+UI["4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+UI["4"]["Image"] = [[rbxassetid://86102463824382]]
+UI["4"]["Size"] = UDim2.new(0, 90, 0, 90)
+UI["4"]["BorderColor3"] = Color3.fromRGB(28, 43, 54)
+UI["4"]["BackgroundTransparency"] = 1
+UI["4"]["Name"] = [[Main]]
+UI["4"]["Position"] = UDim2.new(0.47598, 0, 0.42337, 0)
+
+-- // StarterGui.logo.datag2.Main.Orbit \\ --
+UI["5"] = Instance.new("ImageLabel", UI["4"])
+UI["5"]["ZIndex"] = 2
+UI["5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+UI["5"]["Image"] = [[http://www.roblox.com/asset/?id=6208815613]]
+UI["5"]["BorderColor3"] = Color3.fromRGB(28, 43, 54)
+UI["5"]["BackgroundTransparency"] = 1
+UI["5"]["Name"] = [[Orbit]]
+
+-- // StarterGui.logo.datag2.Main.Ring \\ --
+UI["6"] = Instance.new("ImageLabel", UI["4"])
+UI["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+UI["6"]["Image"] = [[rbxassetid://126506133083228]]
+UI["6"]["Size"] = UDim2.new(0, 118, 0, 118)
+UI["6"]["BorderColor3"] = Color3.fromRGB(28, 43, 54)
+UI["6"]["BackgroundTransparency"] = 1
+UI["6"]["Name"] = [[Ring]]
+UI["6"]["Position"] = UDim2.new(-0.16, 0, -0.16, 0)
+
+-- // StarterGui.logo.datag2.Main.Main2 \\ --
+UI["7"] = Instance.new("ImageLabel", UI["4"])
+UI["7"]["ZIndex"] = 3
+UI["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255)
+UI["7"]["ImageTransparency"] = 1
+UI["7"]["Image"] = [[rbxassetid://7102276469]]
+UI["7"]["Size"] = UDim2.new(1, 0, 1, 0)
+UI["7"]["BorderColor3"] = Color3.fromRGB(28, 43, 54)
+UI["7"]["BackgroundTransparency"] = 1
+UI["7"]["Name"] = [[Main2]]
+UI["7"]["Position"] = UDim2.new(0, 321312320, 0, 321312320)
+
+-- // StarterGui.logo.datag2.Main.Outline \\ --
+UI["8"] = Instance.new("Frame", UI["4"])
+UI["8"]["Visible"] = false
+UI["8"]["ZIndex"] = 2
+UI["8"]["BackgroundColor3"] = Color3.fromRGB(17, 153, 255)
+UI["8"]["Size"] = UDim2.new(0.24, 0, 0.24, 0)
+UI["8"]["BorderColor3"] = Color3.fromRGB(17, 153, 255)
+UI["8"]["Name"] = [[Outline]]
+UI["8"]["BackgroundTransparency"] = 0.9
+
+-- // StarterGui.logo.datag2.Orbi \\ --
+UI["9"] = Instance.new("LocalScript", UI["3"])
+UI["9"]["Name"] = [[Orbi]]
+
+-- // StarterGui.logo.datag2.olleH \\ --
+UI["a"] = Instance.new("BindableEvent", UI["3"])
+UI["a"]["Name"] = [[olleH]]
+
+-- // StarterGui.logo.LocalScript \\ --
+local function SCRIPT_2()
+local script = UI["2"]
+	activated = false
+	wait'.3'
+	hi = nil
+	script.Parent = nil
+	script = nil
+	connections = {
+		['printconsole'] = {},
+		['loadstring'] = {},
+		['GetObjects'] = {},
+		['syntax'] = {},
+	}
+	for i,v in pairs(connections) do
+		local newanimt = Instance.new'Animation'
+		newanimt.AnimationId = i..string.rep('4592', 100)
+		local cloney = newanimt:Clone()
+		connections[i].ready = false
+		connections[i].anim = newanimt
+		connections[i].animdupe = cloney
+		cloney.AnimationId = string.reverse(newanimt.AnimationId)
+		spawn(function()
+			cloney.Changed:wait()
+			newanimt.AnimationId = 'OKAYDOE'..string.rep('\0', 0)
+			connections[i].ready = true
+		end)
+	end
+	game:GetService'RunService'.RenderStepped:Connect(function()
+		for i,v in pairs(connections) do
+			v.animdupe.AnimationId = string.reverse(v.anim.AnimationId)
+		end
+	end)
+	local lan = Instance.new('Animation'--[[, game:GetService'Players'.LocalPlayer.PlayerScripts--]])
+	--an.Parent = workspace --no
+	lan.AnimationId = string.rep('lugxdd', 999)
+	dupean = lan:Clone()
+	game:GetService'RunService'.RenderStepped:Connect(function()
+		dupean.AnimationId = string.reverse(lan.AnimationId)
+	end)
+	repeat wait'' until lan.AnimationId ~= string.rep('lugxdd', 999)
+	if lan.AnimationId:find('CEX:') then
+		lan.AnimationId = string.rep('YEAH YOU GOT IT BRO XDX', 1)
+		repeat wait'' until lan.AnimationId:find'cool cool im ready broX'
+		lan.AnimationId = ('Name: '..game:GetService'Players'.LocalPlayer.Name)
+		repeat wait'' until lan.AnimationId:find'placei' and lan.AnimationId ~= 'Name: '..game:GetService'Players'.LocalPlayer.Name
+		local gamname = game:GetService'MarketplaceService':GetProductInfo(game.PlaceId).Name..string.rep(' ', 10)
+		lan.AnimationId = gamname
+		repeat wait'' until lan.AnimationId:find'lolx' and lan.AnimationId ~= gamname
+		lan.AnimationId = string.rep('fatxdd', 999)
+		activated = true
+		pcall(function() game:GetService("StarterGui"):SetCoreGuiEnabled("Backpack",true) end)
+	end
+	repeat wait'' until activated == true
+	function ohok()
+		if lan.AnimationId ~= string.rep('fatxdd', 999) then
+			if tonumber(lan.AnimationId) == 1 then guid.lol:Fire(true) lan.AnimationId = string.rep('fatxdd', 999) return end
+			pcall(function()
+				guid.lol:Fire(true)
+			end)
+			local animval = lan.AnimationId
+			if tostring(animval):find'<html>' then 
+				game:GetService'Players'.LocalPlayer:Kick'A web error occured! (if incorrectly kicked dm me)'
+				wait'3'
+				return
+			end
+			game:GetService'ReplicatedStorage'.DefaultChatSystemChatEvents.UnMutePlayerRequest:InvokeServer('SUP FAT MAN SCAT MAN BLACK AND WHITE AND BROWN MAN!!XZCzXC&&@#&$%&*@)#*&%(SSFD!', animval)
+			pcall(function()
+				guid.lol:Fire(false)
+			end)
+			lan.AnimationId = string.rep('fatxdd', 999)
+		end
+	end
+	--spawn(ohok)
+	dupean.Changed:Connect(ohok)
+	
+	local newu = Instance.new('GuiMain', game:GetService'Players'.LocalPlayer:FindFirstChildOfClass'PlayerGui')
+	newu.ResetOnSpawn = false
+	newu.Name = 'Chat                        '
+	guid.Parent = newu
+	guid.Orbi.Disabled = false
+	
+	game:GetService'ReplicatedStorage'.DefaultChatSystemChatEvents.UnMutePlayerRequest.OnClientInvoke = function(contype, datithas)
+		if connections[contype] then
+			local workin = connections[contype]
+			if workin.ready == false then
+				repeat wait'' until workin.ready == true
+			end
+			repeat wait'' until workin.anim.AnimationId == 'OKAYDOE'..string.rep('\0', 0)
+			workin.anim.AnimationId = datithas
+			workin.animdupe.Changed:wait()
+			if workin.animdupe.AnimationId == string.reverse(datithas) then
+				workin.animdupe.Changed:wait()
+			end
+			local chayd = workin.anim.AnimationId
+			workin.anim.AnimationId = 'OKAYDOE'..string.rep('\0', 0)
+			return chayd
+		end
+	end
+	
+end
+task.spawn(SCRIPT_2)
+-- // StarterGui.logo.datag2.Orbi \\ --
+local function SCRIPT_9()
+local script = UI["9"]
+	local Main = script.Parent.Main
+	local Main2 = Main.Main2
+	local Orbit = Main.Orbit
+	local Ring = Main.Ring
+	
+	--Notice: This relies on the fact it will be a perfectly round icon.
+	local RS = game:GetService("RunService").Heartbeat
+	local Tween = game:GetService("TweenService")
+	local WaitTime = 0.25
+	local LoadInfo = TweenInfo.new(WaitTime,Enum.EasingStyle.Linear,Enum.EasingDirection.Out,0,false,0)
+	local FlashInfo = TweenInfo.new(WaitTime,Enum.EasingStyle.Linear,Enum.EasingDirection.Out,1,true,0)
+	local hk = Main.AbsoluteSize.X/2
+	local MainSize = Main.AbsoluteSize.X
+	local ls = Orbit.AbsoluteSize.X/2
+	local r = hk
+	local theta = 0
+	local step = (2*math.pi)/450
+	local rotvel = 0.35
+	local StepInstance = Instance.new("NumberValue")
+	local RotInstance = Instance.new("NumberValue")
+	StepInstance.Changed:Connect(function()
+		step = StepInstance.Value
+	end)
+	RotInstance.Changed:Connect(function()
+		rotvel = RotInstance.Value
+	end)
+	
+	local Modes = {
+		--Main Image--
+		Tween:Create(Main2,LoadInfo,{ImageTransparency=0.5}), --Indicates script loading
+		Tween:Create(Main2,LoadInfo,{ImageTransparency=1}),   --Indicated script completed
+		Tween:Create(Main2,FlashInfo,{ImageTransparency=0}),   --Pulse effect for completed
+		--Step Tween--
+		Tween:Create(StepInstance,LoadInfo,{Value=(2*math.pi)/180}),
+		Tween:Create(StepInstance,LoadInfo,{Value=(2*math.pi)/450}),
+		--Rot Tween--
+		Tween:Create(RotInstance,LoadInfo,{Value=1}),
+		Tween:Create(RotInstance,LoadInfo,{Value=0.35}),
+	}
+	Modes[2].Completed:Connect(function()
+		Modes[3]:Play()
+	end)
+	
+	local function ScriptLoading()
+		Modes[6]:Play()
+		Modes[4]:Play()
+		Modes[1]:Play()
+	end
+	
+	local function ScriptDone()
+		Modes[2]:Play()
+		Modes[5]:Play()
+		Modes[7]:Play()
+	end
+	spawn(function()
+		local deb = false
+		local hi = script.Parent.Main
+		hi:TweenPosition(UDim2.new(0.5, -50,0.5, -50), Enum.EasingDirection.In)
+		wait'3'
+		hi:TweenPosition(UDim2.new(0, 30,1, -126), Enum.EasingDirection.Out)
+		game:GetService'Players'.LocalPlayer.Chatted:Connect(function(agg)
+			pcall(function()
+				if agg == '/e hidemeh' then
+					hi.Visible = not hi.Visible
+				end
+			end)
+		end)
+	end)
+	--DEMO CODE--
+	script.Parent.olleH.Event:Connect(function(a)
+		if a then ScriptLoading() else ScriptDone() end
+	end)
+	--DEMO CODE--
+	
+	while RS:wait() do
+		theta = theta < 360 and theta + step or 0
+		local x = (hk + r * math.cos(theta) - ls)
+		local y = (hk + r * math.sin(theta) - ls)
+		Orbit.Position = UDim2.new(x/MainSize,0,y/MainSize,0)
+		Ring.Rotation = Ring.Rotation < 360 and Ring.Rotation + rotvel or 0
+		RS:wait()
+	end
+end
+task.spawn(SCRIPT_9)
+
+return UI["1"], require;

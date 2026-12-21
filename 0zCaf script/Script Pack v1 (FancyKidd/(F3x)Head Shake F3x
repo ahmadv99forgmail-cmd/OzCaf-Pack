@@ -1,0 +1,60 @@
+local player = game.Players.LocalPlayer
+local char = player.Character or player.CharacterAdded:Wait()
+
+local tool
+for _, v in pairs(player:GetDescendants()) do
+    if v.Name == "SyncAPI" then
+        tool = v.Parent
+        break
+    end
+end
+if not tool then
+    for _, v in pairs(game.ReplicatedStorage:GetDescendants()) do
+        if v.Name == "SyncAPI" then
+            tool = v.Parent
+            break
+        end
+    end
+end
+if not tool then
+    return
+end
+
+local remote = tool.SyncAPI.ServerEndpoint
+
+local head = char:FindFirstChild("Head")
+if not head then return end
+
+local headMesh = head:FindFirstChildWhichIsA("SpecialMesh")
+if not headMesh then return end
+
+local hats = {}
+for _, acc in pairs(char:GetChildren()) do
+    if acc:IsA("Accessory") and acc:FindFirstChild("Handle") then
+        local handleMesh = acc.Handle:FindFirstChildWhichIsA("SpecialMesh")
+        if handleMesh then
+            table.insert(hats, {Part = acc.Handle, MeshId = handleMesh.MeshId})
+        end
+    end
+end
+
+local RunService = game:GetService("RunService")
+
+local t = 0
+RunService.RenderStepped:Connect(function(dt)
+    t = t + dt
+    local speed = 6
+    local amplitude = 0.7
+    local offsetValue = math.sin(t * speed) * amplitude
+
+    local partsToSync = {
+        {Part = head, MeshId = headMesh.MeshId, Offset = Vector3.new(offsetValue, 0, 0)}
+    }
+    for _, h in pairs(hats) do
+        table.insert(partsToSync, {Part = h.Part, MeshId = h.MeshId, Offset = Vector3.new(offsetValue, 0, 0)})
+    end
+
+    pcall(function()
+        remote:InvokeServer("SyncMesh", partsToSync)
+    end)
+end)

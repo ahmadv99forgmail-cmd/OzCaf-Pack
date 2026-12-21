@@ -1,0 +1,221 @@
+local UIS = game:GetService("UserInputService")
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local Lighting = game:GetService("Lighting")
+local player = Players.LocalPlayer
+
+-- GUI
+local project = Instance.new("ScreenGui")
+project.Parent = player:WaitForChild("PlayerGui")
+project.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+project.Name = "R0vanGUI"
+
+local frame = Instance.new("Frame")
+frame.Parent = project
+frame.BackgroundColor3 = Color3.fromRGB(0,0,0)
+frame.Size = UDim2.new(0, 268, 0, 424)
+frame.Position = UDim2.new(0,250,0,50)
+frame.BorderColor3 = Color3.fromRGB(85,245,255)
+frame.Name = "MainFrame"
+
+local title = Instance.new("TextLabel")
+title.Parent = frame
+title.Text = "R0van GUI"
+title.TextColor3 = Color3.fromRGB(85,245,255)
+title.BackgroundColor3 = Color3.fromRGB(0,0,0)
+title.Size = UDim2.new(0,202,0,54)
+title.Position = UDim2.new(0,28,0,34)
+title.BorderSizePixel = 0
+title.TextSize = 14
+title.Name = "TitleLabel"
+
+local function createButton(text, size, position, parent)
+    local btn = Instance.new("TextButton")
+    btn.Parent = parent
+    btn.Text = text
+    btn.Size = size
+    btn.Position = position
+    btn.TextColor3 = Color3.fromRGB(85,245,255)
+    btn.BackgroundColor3 = Color3.fromRGB(0,0,0)
+    btn.BorderColor3 = Color3.fromRGB(85,245,255)
+    return btn
+end
+
+-- Particle
+local button_particle = createButton("particle", UDim2.new(0,108,0,32), UDim2.new(0,8,0,142), frame)
+button_particle.MouseButton1Click:Connect(function()
+    local ID = "129040246467134"
+    for _,v in pairs(Workspace:GetDescendants()) do
+        if v:IsA("BasePart") then
+            local p = Instance.new("ParticleEmitter")
+            p.Texture = "rbxassetid://"..ID
+            p.Rate = 200
+            p.Parent = v
+        end
+    end
+end)
+
+-- Decal Spam
+local button_decalspam = createButton("decalspam", UDim2.new(0,108,0,32), UDim2.new(0,148,0,94), frame)
+button_decalspam.MouseButton1Click:Connect(function()
+    local ID = 129040246467134
+    for _,v in pairs(Workspace:GetDescendants()) do
+        if v:IsA("BasePart") then
+            for _,face in pairs({"Front","Top","Left","Right","Bottom","Back"}) do
+                for i=1,5 do -- spam 5 kali per face
+                    local decal = Instance.new("Decal")
+                    decal.Texture = "http://www.roblox.com/asset/?id="..ID
+                    decal.Face = Enum.NormalId[face]
+                    decal.Parent = v
+                end
+            end
+        end
+    end
+end)
+
+-- Massage
+local button_massage = createButton("massage", UDim2.new(0,108,0,32), UDim2.new(0,148,0,190), frame)
+button_massage.MouseButton1Click:Connect(function()
+    local text = "Lol this game bet hacking by R0van"
+    local duration = 5
+    local message = Instance.new("Message", Workspace)
+    message.Text = text
+    wait(duration)
+    message:Destroy()
+end)
+
+-- Skybox
+local button_skybox = createButton("skybox", UDim2.new(0,108,0,32), UDim2.new(0,8,0,94), frame)
+button_skybox.MouseButton1Click:Connect(function()
+    local ID = "129040246467134"
+    local sky = Instance.new("Sky")
+    sky.Parent = Lighting
+    for _,face in pairs({"Bk","Dn","Ft","Lf","Rt","Up"}) do
+        sky["Skybox"..face] = "http://www.roblox.com/asset/?id="..ID
+    end
+end)
+
+-- Hint 2
+local button_hint2 = createButton("hint 2", UDim2.new(0,108,0,32), UDim2.new(0,8,0,192), frame)
+button_hint2.MouseButton1Click:Connect(function()
+    local h = Instance.new("Hint", Workspace)
+    h.Text = "Team R0van Hacking this game lol"
+    wait(999999999)
+    h:Destroy()
+end)
+
+-- Hint
+local button_hint = createButton("hint", UDim2.new(0,108,0,32), UDim2.new(0,148,0,142), frame)
+button_hint.MouseButton1Click:Connect(function()
+    local h = Instance.new("Hint", Workspace)
+    h.Text = "Team R0van Join Today!!"
+    wait(999999999)
+    h:Destroy()
+end)
+
+-- Jumpscare
+local button_jumpscare = createButton("Jumpscare", UDim2.new(0,244,0,56), UDim2.new(0,10,0,236), frame)
+button_jumpscare.MouseButton1Click:Connect(function()
+    local player = game.Players.LocalPlayer
+    if not player.PlayerGui:FindFirstChild("Screamer") then
+        local sg = Instance.new("ScreenGui")
+        sg.Name = "Screamer"
+        sg.ResetOnSpawn = false
+        sg.Parent = player:WaitForChild("PlayerGui")
+
+        local img = Instance.new("ImageLabel")
+        img.Size = UDim2.new(1,0,1,0)
+        img.Position = UDim2.new(0,0,0,0)
+        img.BackgroundTransparency = 1
+        img.Image = "rbxassetid://93975396335908"
+        img.Parent = sg
+
+        local s = Instance.new("Sound")
+        s.SoundId = "rbxassetid://6018028320"
+        s.Volume = 1
+        s.Looped = false
+        s.Parent = sg
+        s:Play()
+
+        s.Ended:Connect(function()
+            sg:Destroy()
+        end)
+    end
+end)
+
+-- Skeletons
+local button_skeletons = createButton("spooky scary skeletons", UDim2.new(0,254,0,32), UDim2.new(0,8,0,390), frame)
+button_skeletons.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Backdoor-Spooky-Scary-Skeletons-42558"))()
+end)
+
+-- AK47
+local button_ak47 = createButton("ak 47", UDim2.new(0,108,0,32), UDim2.new(0,8,0,300), frame)
+button_ak47.MouseButton1Click:Connect(function() 
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/sinret/rbxscript.com-scripts-reuploads-/main/ak47", true))()
+end)
+
+-- c00lgui
+local button_c00lgui = createButton("c00lgui", UDim2.new(0,108,0,32), UDim2.new(0,8,0,344), frame)
+button_c00lgui.MouseButton1Click:Connect(function() 
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/MiRw3b/c00lgui-v3rx/main/c00lguiv3rx.lua"))()
+end)
+
+-- Epicgui
+local button_epicgui = createButton("Epicgui", UDim2.new(0,108,0,32), UDim2.new(0,146,0,300), frame)
+button_epicgui.MouseButton1Click:Connect(function() 
+    loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-EpicGui-V2-Crack-by-LionArcHelon-65599"))()
+end)
+
+-- Secret service
+local button_secret = createButton("secret service panel", UDim2.new(0,108,0,32), UDim2.new(0,146,0,344), frame)
+button_secret.MouseButton1Click:Connect(function() 
+    loadstring(game:HttpGet("https://pastefy.app/t2gUwfXy/raw",true))()
+end)
+
+-- RE
+local button_RE = createButton("RE", UDim2.new(0,32,0,30), UDim2.new(0,36,0,0), frame)
+button_RE.MouseButton1Click:Connect(function() 
+    if player.Character then
+        player.Character.Humanoid.Health = 0
+    end
+end)
+
+-- R6
+local button_R6 = createButton("R6", UDim2.new(0,36,0,30), UDim2.new(0,0,0,0), frame)
+button_R6.MouseButton1Click:Connect(function() 
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/sunday102711-bit/E00KIDD-r6-by-me/refs/heads/main/R6%20Real", true))()
+end)
+
+-- Drag GUI
+local dragging = false
+local dragInput, dragStart, startPos
+local function update(input)
+    local delta = input.Position - dragStart
+    frame.Position = UDim2.new(startPos.X.Scale,startPos.X.Offset+delta.X,startPos.Y.Scale,startPos.Y.Offset+delta.Y)
+end
+
+frame.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        dragging = true
+        dragStart = input.Position
+        startPos = frame.Position
+        input.Changed:Connect(function()
+            if input.UserInputState == Enum.UserInputState.End then
+                dragging = false
+            end
+        end)
+    end
+end)
+
+frame.InputChanged:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+        dragInput = input
+    end
+end)
+
+UIS.InputChanged:Connect(function(input)
+    if input == dragInput and dragging then
+        update(input)
+    end
+end)

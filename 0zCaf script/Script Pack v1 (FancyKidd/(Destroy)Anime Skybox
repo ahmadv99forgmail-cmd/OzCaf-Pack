@@ -1,0 +1,85 @@
+wait()
+local s = Instance.new("Sky")
+s.Parent = game.Lighting
+s.Name = "awesome skybox"
+
+while true do
+    s.SkyboxBk = "rbxassetid://21076888"
+    s.SkyboxDn = "rbxassetid://21076888"
+    s.SkyboxFt = "rbxassetid://21076888"
+    s.SkyboxLf = "rbxassetid://21076888"
+    s.SkyboxRt = "rbxassetid://21076888"
+    s.SkyboxUp = "rbxassetid://21076888"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21076945"
+    s.SkyboxDn = "rbxassetid://21076945"
+    s.SkyboxFt = "rbxassetid://21076945"
+    s.SkyboxLf = "rbxassetid://21076945"
+    s.SkyboxRt = "rbxassetid://21076945"
+    s.SkyboxUp = "rbxassetid://21076945"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077007"
+    s.SkyboxDn = "rbxassetid://21077007"
+    s.SkyboxFt = "rbxassetid://21077007"
+    s.SkyboxLf = "rbxassetid://21077007"
+    s.SkyboxRt = "rbxassetid://21077007"
+    s.SkyboxUp = "rbxassetid://21077007"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077125"
+    s.SkyboxDn = "rbxassetid://21077125"
+    s.SkyboxFt = "rbxassetid://21077125"
+    s.SkyboxLf = "rbxassetid://21077125"
+    s.SkyboxRt = "rbxassetid://21077125"
+    s.SkyboxUp = "rbxassetid://21077125"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077227"
+    s.SkyboxDn = "rbxassetid://21077227"
+    s.SkyboxFt = "rbxassetid://21077227"
+    s.SkyboxLf = "rbxassetid://21077227"
+    s.SkyboxRt = "rbxassetid://21077227"
+    s.SkyboxUp = "rbxassetid://21077227"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077345"
+    s.SkyboxDn = "rbxassetid://21077345"
+    s.SkyboxFt = "rbxassetid://21077345"
+    s.SkyboxLf = "rbxassetid://21077345"
+    s.SkyboxRt = "rbxassetid://21077345"
+    s.SkyboxUp = "rbxassetid://21077345"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077227"
+    s.SkyboxDn = "rbxassetid://21077227"
+    s.SkyboxFt = "rbxassetid://21077227"
+    s.SkyboxLf = "rbxassetid://21077227"
+    s.SkyboxRt = "rbxassetid://21077227"
+    s.SkyboxUp = "rbxassetid://21077227"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077125"
+    s.SkyboxDn = "rbxassetid://21077125"
+    s.SkyboxFt = "rbxassetid://21077125"
+    s.SkyboxLf = "rbxassetid://21077125"
+    s.SkyboxRt = "rbxassetid://21077125"
+    s.SkyboxUp = "rbxassetid://21077125"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21077007"
+    s.SkyboxDn = "rbxassetid://21077007"
+    s.SkyboxFt = "rbxassetid://21077007"
+    s.SkyboxLf = "rbxassetid://21077007"
+    s.SkyboxRt = "rbxassetid://21077007"
+    s.SkyboxUp = "rbxassetid://21077007"
+    wait(0.1)
+
+    s.SkyboxBk = "rbxassetid://21076945"
+    s.SkyboxDn = "rbxassetid://21076945"
+    s.SkyboxFt = "rbxassetid://21076945"
+    s.SkyboxLf = "rbxassetid://21076945"
+    s.SkyboxRt = "rbxassetid://21076945"
+    s.SkyboxUp = "rbxassetid://21076945"
+end

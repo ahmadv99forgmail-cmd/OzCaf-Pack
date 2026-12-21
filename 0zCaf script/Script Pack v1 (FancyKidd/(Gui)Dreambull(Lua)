@@ -1,0 +1,2830 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local TextLabel = Instance.new("TextLabel")
+local TextLabel_2 = Instance.new("TextLabel")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local ImageLabel = Instance.new("ImageLabel")
+local TextButton = Instance.new("TextButton")
+local _666 = Instance.new("TextButton")
+local Particles = Instance.new("TextButton")
+local R6 = Instance.new("TextButton")
+local Hint = Instance.new("TextButton")
+local USPSS = Instance.new("TextButton")
+local GermanFlag = Instance.new("TextButton")
+local Thomas = Instance.new("TextButton")
+local ballercrasher = Instance.new("TextButton")
+local MLGparticles = Instance.new("TextButton")
+local d = Instance.new("TextButton")
+local r = Instance.new("TextButton")
+local x = Instance.new("TextButton")
+local f = Instance.new("TextButton")
+local f_2 = Instance.new("TextButton")
+local catfunnydecal = Instance.new("TextButton")
+local catfunnydecal_2 = Instance.new("TextButton")
+local _1s1s = Instance.new("TextButton")
+local _1s1s_2 = Instance.new("TextButton")
+local catfunnydecal_3 = Instance.new("TextButton")
+local catfunnydecal_4 = Instance.new("TextButton")
+local USPSS_2 = Instance.new("TextButton")
+local Elysamini = Instance.new("TextButton")
+local _1s1s_3 = Instance.new("TextButton")
+local cursegui = Instance.new("TextButton")
+local k00p = Instance.new("TextButton")
+local k00p2v = Instance.new("TextButton")
+local TextLabel_3 = Instance.new("TextLabel")
+local kartoraudio = Instance.new("TextButton")
+local kartoraudio_2 = Instance.new("TextButton")
+local kartoraudio_3 = Instance.new("TextButton")
+local kartoraudio_4 = Instance.new("TextButton")
+local kartoraudio_5 = Instance.new("TextButton")
+local kartoraudio_6 = Instance.new("TextButton")
+local WhatAButton = Instance.new("TextButton")
+local kartoraudio_7 = Instance.new("TextButton")
+local kartoraudio_8 = Instance.new("TextButton")
+local kartoraudio_9 = Instance.new("TextButton")
+local R6_2 = Instance.new("TextButton")
+local Textbox = Instance.new("TextButton")
+local Textbox_2 = Instance.new("TextButton")
+local k00p2v_2 = Instance.new("TextButton")
+local T = Instance.new("TextButton")
+local InfYieldSS = Instance.new("TextButton")
+local K_aaX = Instance.new("TextButton")
+local WhatAButton_2 = Instance.new("TextButton")
+local WhatAButton_3 = Instance.new("TextButton")
+local WhatAButton_4 = Instance.new("TextButton")
+local WhatAButton_5 = Instance.new("TextButton")
+local WhatAButton_6 = Instance.new("TextButton")
+local Hint_2 = Instance.new("TextButton")
+local Ohmanwhatabutton = Instance.new("TextButton")
+local WhatAButton_7 = Instance.new("TextButton")
+local WhatAButton_8 = Instance.new("TextButton")
+local WhatAButton_9 = Instance.new("TextButton")
+local WhatAButton_10 = Instance.new("TextButton")
+local WhatAButton_11 = Instance.new("TextButton")
+local WhatAButton_12 = Instance.new("TextButton")
+local WhatAButton_13 = Instance.new("TextButton")
+local Hint_3 = Instance.new("TextButton")
+local WhatAButton_14 = Instance.new("TextButton")
+local WhatAButton_15 = Instance.new("TextButton")
+local WhatAButton_16 = Instance.new("TextButton")
+local WhatAButton_17 = Instance.new("TextButton")
+local WhatAButton_18 = Instance.new("TextButton")
+local WhatAButton_19 = Instance.new("TextButton")
+local WhatAButton_20 = Instance.new("TextButton")
+local WhatAButton_21 = Instance.new("TextButton")
+local WhatAButton_22 = Instance.new("TextButton")
+local WhatAButton_23 = Instance.new("TextButton")
+local WhatAButton_24 = Instance.new("TextButton")
+local WhatAButton_25 = Instance.new("TextButton")
+local WhatAButton_26 = Instance.new("TextButton")
+local WhatAButton_27 = Instance.new("TextButton")
+local WhatAButton_28 = Instance.new("TextButton")
+local WhatAButton_29 = Instance.new("TextButton")
+local WhatAButton_30 = Instance.new("TextButton")
+local WhatAButton_31 = Instance.new("TextButton")
+local WhatAButton_32 = Instance.new("TextButton")
+local WhatAButton_33 = Instance.new("TextButton")
+local WhatAButton_34 = Instance.new("TextButton")
+local WhatAButton_35 = Instance.new("TextButton")
+local WhatAButton_36 = Instance.new("TextButton")
+local WhatAButton_37 = Instance.new("TextButton")
+local SR = Instance.new("TextButton")
+local WhatAButton_38 = Instance.new("TextButton")
+local WhatAButton_39 = Instance.new("TextButton")
+local Rain = Instance.new("TextButton")
+local SR_2 = Instance.new("TextButton")
+local Whatabutton = Instance.new("TextButton")
+local Whatabutton_2 = Instance.new("TextButton")
+local WhatAButton_40 = Instance.new("TextButton")
+local WhatAButton_41 = Instance.new("TextButton")
+local WhatAButton_42 = Instance.new("TextButton")
+local WhatAButton_43 = Instance.new("TextButton")
+local WhatAButton_44 = Instance.new("TextButton")
+local WhatAButton_45 = Instance.new("TextButton")
+local WhatAButton_46 = Instance.new("TextButton")
+local WhatAButton_47 = Instance.new("TextButton")
+local WhatAButton_48 = Instance.new("TextButton")
+local WhatAButton_49 = Instance.new("TextButton")
+local WhatAButton_50 = Instance.new("TextButton")
+local WhatAButton_51 = Instance.new("TextButton")
+local WhatAButton_52 = Instance.new("TextButton")
+local WhatAButton_53 = Instance.new("TextButton")
+local WhatAButton_54 = Instance.new("TextButton")
+local WhatAButton_55 = Instance.new("TextButton")
+local WhatAButton_56 = Instance.new("TextButton")
+local WhatAButton_57 = Instance.new("TextButton")
+local WhatAButton_58 = Instance.new("TextButton")
+local WhatAButton_59 = Instance.new("TextButton")
+local WhatAButton_60 = Instance.new("TextButton")
+local WhatAButton_61 = Instance.new("TextButton")
+local WhatAButton_62 = Instance.new("TextButton")
+local WhatAButton_63 = Instance.new("TextButton")
+local WhatAButton_64 = Instance.new("TextButton")
+local WhatAButton_65 = Instance.new("TextButton")
+local WhatAButton_66 = Instance.new("TextButton")
+local WhatAButton_67 = Instance.new("TextButton")
+local WhatAButton_68 = Instance.new("TextButton")
+local WhatAButton_69 = Instance.new("TextButton")
+local WhatAButton_70 = Instance.new("TextButton")
+local WhatAButton_71 = Instance.new("TextButton")
+local WhatAButton_72 = Instance.new("TextButton")
+local WhatAButton_73 = Instance.new("TextButton")
+local WhatAButton_74 = Instance.new("TextButton")
+local WhatAButton_75 = Instance.new("TextButton")
+local WhatAButton_76 = Instance.new("TextButton")
+local WhatAButton_77 = Instance.new("TextButton")
+local WhatAButton_78 = Instance.new("TextButton")
+local WhatAButton_79 = Instance.new("TextButton")
+local WhatAButton_80 = Instance.new("TextButton")
+local WhatAButton_81 = Instance.new("TextButton")
+local WhatAButton_82 = Instance.new("TextButton")
+local WhatAButton_83 = Instance.new("TextButton")
+local WhatAButton_84 = Instance.new("TextButton")
+local WhatAButton_85 = Instance.new("TextButton")
+local WhatAButton_86 = Instance.new("TextButton")
+local WhatAButton_87 = Instance.new("TextButton")
+local WhatAButton_88 = Instance.new("TextButton")
+local WhatAButton_89 = Instance.new("TextButton")
+local WhatAButton_90 = Instance.new("TextButton")
+local WhatAButton_91 = Instance.new("TextButton")
+local WhatAButton_92 = Instance.new("TextButton")
+local WhatAButton_93 = Instance.new("TextButton")
+local WhatAButton_94 = Instance.new("TextButton")
+local WhatAButton_95 = Instance.new("TextButton")
+local WhatAButton_96 = Instance.new("TextButton")
+local WhatAButton_97 = Instance.new("TextButton")
+local WhatAButton_98 = Instance.new("TextButton")
+local WhatAButton_99 = Instance.new("TextButton")
+local WhatAButton_100 = Instance.new("TextButton")
+local WhatAButton_101 = Instance.new("TextButton")
+local WhatAButton_102 = Instance.new("TextButton")
+local WhatAButton_103 = Instance.new("TextButton")
+local WhatAButton_104 = Instance.new("TextButton")
+local WhatAButton_105 = Instance.new("TextButton")
+local WhatAButton_106 = Instance.new("TextButton")
+local WhatAButton_107 = Instance.new("TextButton")
+local WhatAButton_108 = Instance.new("TextButton")
+local WhatAButton_109 = Instance.new("TextButton")
+local WhatAButton_110 = Instance.new("TextButton")
+local WhatAButton_111 = Instance.new("TextButton")
+local WhatAButton_112 = Instance.new("TextButton")
+local WhatAButton_113 = Instance.new("TextButton")
+local WhatAButton_114 = Instance.new("TextButton")
+local WhatAButton_115 = Instance.new("TextButton")
+local WhatAButton_116 = Instance.new("TextButton")
+local WhatAButton_117 = Instance.new("TextButton")
+local WhatAButton_118 = Instance.new("TextButton")
+local WhatAButton_119 = Instance.new("TextButton")
+local WhatAButton_120 = Instance.new("TextButton")
+local WhatAButton_121 = Instance.new("TextButton")
+local WhatAButton_122 = Instance.new("TextButton")
+local WhatAButton_123 = Instance.new("TextButton")
+local WhatAButton_124 = Instance.new("TextButton")
+local WhatAButton_125 = Instance.new("TextButton")
+local WhatAButton_126 = Instance.new("TextButton")
+local TextLabel_4 = Instance.new("TextLabel")
+local TextLabel_5 = Instance.new("TextLabel")
+local VgzvDqz = Instance.new("TextBox")
+local PasswordFrame = Instance.new("Frame")
+local Pass = Instance.new("TextBox")
+local UICorner = Instance.new("UICorner")
+local TextButton_2 = Instance.new("TextButton")
+local UICorner_2 = Instance.new("UICorner")
+local UICorner_3 = Instance.new("UICorner")
+local TextLabel_6 = Instance.new("TextLabel")
+local TextLabel_7 = Instance.new("TextLabel")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = ScreenGui
+MainFrame.BackgroundColor3 = Color3.fromRGB(68, 51, 255)
+MainFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MainFrame.BorderSizePixel = 5
+MainFrame.Position = UDim2.new(-0.000402325619, 0, 0.0104549732, 0)
+MainFrame.Size = UDim2.new(0, 945, 0, 645)
+MainFrame.Visible = false
+
+TextLabel.Parent = MainFrame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.234920636, 0, 0, 0)
+TextLabel.Size = UDim2.new(0, 412, 0, 34)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "dreambull gui"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+TextLabel_2.Parent = MainFrame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.539266467, 0, 0.00350842136, 0)
+TextLabel_2.Size = UDim2.new(0, 224, 0, 50)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "made by dumbcheesem & Supreme Skid"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+
+ScrollingFrame.Parent = MainFrame
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ScrollingFrame.BackgroundTransparency = 1.000
+ScrollingFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ScrollingFrame.BorderSizePixel = 0
+ScrollingFrame.Position = UDim2.new(0, 0, 0.0775719956, 0)
+ScrollingFrame.Size = UDim2.new(0, 945, 0, 594)
+
+ImageLabel.Parent = ScrollingFrame
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BackgroundTransparency = 1.000
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(0, 0, 0.0260000005, 0)
+ImageLabel.Size = UDim2.new(0, 930, 0, 1291)
+ImageLabel.Image = "rbxassetid://140169794602425"
+
+TextButton.Parent = ImageLabel
+TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderColor3 = Color3.fromRGB(0, 65, 85)
+TextButton.Position = UDim2.new(0.0282462835, 0, 0.0280633233, 0)
+TextButton.Size = UDim2.new(0, 109, 0, 33)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "Decal"
+TextButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.TextScaled = true
+TextButton.TextSize = 32.000
+TextButton.TextWrapped = true
+TextButton.MouseButton1Down:connect(function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-DecalSpam-DreamBull-32512"))()
+end)
+
+_666.Name = "666"
+_666.Parent = ImageLabel
+_666.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_666.BorderColor3 = Color3.fromRGB(5, 29, 85)
+_666.Position = UDim2.new(0.41125685, 0, 0.0275371503, 0)
+_666.Size = UDim2.new(0, 109, 0, 33)
+_666.Font = Enum.Font.SourceSans
+_666.Text = "666"
+_666.TextColor3 = Color3.fromRGB(255, 255, 255)
+_666.TextSize = 32.000
+
+Particles.Name = "Particles"
+Particles.Parent = ImageLabel
+Particles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Particles.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Particles.Position = UDim2.new(0.155545667, 0, 0.0278604571, 0)
+Particles.Size = UDim2.new(0, 109, 0, 33)
+Particles.Font = Enum.Font.SourceSans
+Particles.Text = "Particels"
+Particles.TextColor3 = Color3.fromRGB(255, 255, 255)
+Particles.TextScaled = true
+Particles.TextSize = 32.000
+Particles.TextWrapped = true
+
+R6.Name = "R6"
+R6.Parent = ImageLabel
+R6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+R6.BorderColor3 = Color3.fromRGB(0, 85, 0)
+R6.Position = UDim2.new(0.0287083779, 0, -0.0190057252, 0)
+R6.Size = UDim2.new(0, 91, 0, 24)
+R6.Font = Enum.Font.SourceSans
+R6.Text = "R6"
+R6.TextColor3 = Color3.fromRGB(255, 255, 255)
+R6.TextScaled = true
+R6.TextSize = 32.000
+R6.TextWrapped = true
+
+Hint.Name = "Hint"
+Hint.Parent = ImageLabel
+Hint.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Hint.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Hint.Position = UDim2.new(0.537924886, 0, 0.027661005, 0)
+Hint.Size = UDim2.new(0, 109, 0, 33)
+Hint.Font = Enum.Font.SourceSans
+Hint.Text = "Hint"
+Hint.TextColor3 = Color3.fromRGB(255, 255, 255)
+Hint.TextSize = 32.000
+
+USPSS.Name = "USP SS"
+USPSS.Parent = ImageLabel
+USPSS.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+USPSS.BorderColor3 = Color3.fromRGB(0, 85, 0)
+USPSS.Position = UDim2.new(0.285242498, 0, 0.027543189, 0)
+USPSS.Size = UDim2.new(0, 109, 0, 33)
+USPSS.Font = Enum.Font.SourceSans
+USPSS.Text = "Fire"
+USPSS.TextColor3 = Color3.fromRGB(255, 255, 255)
+USPSS.TextScaled = true
+USPSS.TextSize = 32.000
+USPSS.TextWrapped = true
+
+GermanFlag.Name = "German Flag"
+GermanFlag.Parent = ImageLabel
+GermanFlag.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+GermanFlag.BorderColor3 = Color3.fromRGB(0, 85, 0)
+GermanFlag.Position = UDim2.new(0.155096471, 0, 0.0604385994, 0)
+GermanFlag.Size = UDim2.new(0, 109, 0, 33)
+GermanFlag.Font = Enum.Font.SourceSans
+GermanFlag.Text = "DreamyBull Jumpscare"
+GermanFlag.TextColor3 = Color3.fromRGB(255, 255, 255)
+GermanFlag.TextScaled = true
+GermanFlag.TextSize = 37.000
+GermanFlag.TextWrapped = true
+
+Thomas.Name = "Thomas"
+Thomas.Parent = ImageLabel
+Thomas.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Thomas.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Thomas.Position = UDim2.new(0.670978665, 0, 0.0271400083, 0)
+Thomas.Size = UDim2.new(0, 109, 0, 33)
+Thomas.Font = Enum.Font.SourceSans
+Thomas.Text = "Thomas"
+Thomas.TextColor3 = Color3.fromRGB(255, 255, 255)
+Thomas.TextSize = 32.000
+
+ballercrasher.Name = "ballercrasher"
+ballercrasher.Parent = ImageLabel
+ballercrasher.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ballercrasher.BorderColor3 = Color3.fromRGB(0, 85, 0)
+ballercrasher.Position = UDim2.new(0.796198905, 0, 0.0269123558, 0)
+ballercrasher.Size = UDim2.new(0, 109, 0, 33)
+ballercrasher.Font = Enum.Font.SourceSans
+ballercrasher.Text = "k00pkidd realm"
+ballercrasher.TextColor3 = Color3.fromRGB(255, 255, 255)
+ballercrasher.TextScaled = true
+ballercrasher.TextSize = 32.000
+ballercrasher.TextWrapped = true
+
+MLGparticles.Name = "MLG particles"
+MLGparticles.Parent = ImageLabel
+MLGparticles.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+MLGparticles.BorderColor3 = Color3.fromRGB(0, 85, 0)
+MLGparticles.Position = UDim2.new(0.795577645, 0, 0.0584133379, 0)
+MLGparticles.Size = UDim2.new(0, 109, 0, 33)
+MLGparticles.Font = Enum.Font.SourceSans
+MLGparticles.Text = "MLG Particles"
+MLGparticles.TextColor3 = Color3.fromRGB(255, 255, 255)
+MLGparticles.TextScaled = true
+MLGparticles.TextSize = 32.000
+MLGparticles.TextWrapped = true
+
+d.Name = "d"
+d.Parent = ImageLabel
+d.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+d.BorderColor3 = Color3.fromRGB(0, 85, 0)
+d.Position = UDim2.new(0.285655946, 0, 0.0602828078, 0)
+d.Size = UDim2.new(0, 109, 0, 33)
+d.Font = Enum.Font.SourceSans
+d.Text = "John doe R6"
+d.TextColor3 = Color3.fromRGB(255, 255, 255)
+d.TextScaled = true
+d.TextSize = 32.000
+d.TextWrapped = true
+
+r.Name = "r"
+r.Parent = ImageLabel
+r.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+r.BorderColor3 = Color3.fromRGB(0, 85, 0)
+r.Position = UDim2.new(0.0277950168, 0, 0.0605407767, 0)
+r.Size = UDim2.new(0, 109, 0, 33)
+r.Font = Enum.Font.SourceSans
+r.Text = "TP to game"
+r.TextColor3 = Color3.fromRGB(255, 255, 255)
+r.TextScaled = true
+r.TextSize = 32.000
+r.TextWrapped = true
+
+x.Name = "x"
+x.Parent = ImageLabel
+x.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+x.BorderColor3 = Color3.fromRGB(0, 85, 0)
+x.Position = UDim2.new(0.0278754458, 0, 0.0926037133, 0)
+x.Size = UDim2.new(0, 109, 0, 33)
+x.Font = Enum.Font.SourceSans
+x.Text = "c00lgui"
+x.TextColor3 = Color3.fromRGB(255, 255, 255)
+x.TextScaled = true
+x.TextSize = 32.000
+x.TextWrapped = true
+
+f.Name = "f"
+f.Parent = ImageLabel
+f.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+f.BorderColor3 = Color3.fromRGB(0, 85, 0)
+f.Position = UDim2.new(0.41172111, 0, 0.0598006472, 0)
+f.Size = UDim2.new(0, 109, 0, 33)
+f.Font = Enum.Font.SourceSans
+f.Text = "guns"
+f.TextColor3 = Color3.fromRGB(255, 255, 255)
+f.TextScaled = true
+f.TextSize = 32.000
+f.TextWrapped = true
+
+f_2.Name = "f"
+f_2.Parent = ImageLabel
+f_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+f_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+f_2.Position = UDim2.new(0.538727283, 0, 0.0595736802, 0)
+f_2.Size = UDim2.new(0, 109, 0, 33)
+f_2.Font = Enum.Font.SourceSans
+f_2.Text = "some arab map"
+f_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+f_2.TextScaled = true
+f_2.TextSize = 32.000
+f_2.TextWrapped = true
+
+catfunnydecal.Name = "catfunnydecal"
+catfunnydecal.Parent = ImageLabel
+catfunnydecal.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+catfunnydecal.BorderColor3 = Color3.fromRGB(0, 85, 0)
+catfunnydecal.Position = UDim2.new(0.154360697, 0, 0.0928884149, 0)
+catfunnydecal.Size = UDim2.new(0, 109, 0, 33)
+catfunnydecal.Font = Enum.Font.SourceSans
+catfunnydecal.Text = "Disco"
+catfunnydecal.TextColor3 = Color3.fromRGB(255, 255, 255)
+catfunnydecal.TextScaled = true
+catfunnydecal.TextSize = 32.000
+catfunnydecal.TextWrapped = true
+catfunnydecal.MouseButton1Down:connect(function()
+local Lighting = game:GetService("Lighting")
+		local ColorCorrection = Instance.new("ColorCorrectionEffect", Lighting)
+	
+		function zigzag(X) 
+			return math.acos(math.cos(X*math.pi))/math.pi
+		end
+	
+		Counter = 0
+	
+		Lighting.TimeOfDay = "12:00"
+	
+		while wait(0.1) do 
+			ColorCorrection.TintColor = Color3.fromHSV(zigzag(Counter),1,1)
+			Lighting.Ambient = Color3.fromHSV(zigzag(Counter),1,1)
+			Counter += 0.01
+		end
+end)
+
+catfunnydecal_2.Name = "catfunnydecal"
+catfunnydecal_2.Parent = ImageLabel
+catfunnydecal_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+catfunnydecal_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+catfunnydecal_2.Position = UDim2.new(0.285653204, 0, 0.0924658254, 0)
+catfunnydecal_2.Size = UDim2.new(0, 109, 0, 33)
+catfunnydecal_2.Font = Enum.Font.SourceSans
+catfunnydecal_2.Text = "flag spam idk"
+catfunnydecal_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+catfunnydecal_2.TextScaled = true
+catfunnydecal_2.TextSize = 32.000
+catfunnydecal_2.TextWrapped = true
+
+_1s1s.Name = "1s1s"
+_1s1s.Parent = ImageLabel
+_1s1s.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_1s1s.BorderColor3 = Color3.fromRGB(0, 85, 0)
+_1s1s.Position = UDim2.new(0.671730399, 0, 0.0589417592, 0)
+_1s1s.Size = UDim2.new(0, 109, 0, 33)
+_1s1s.Font = Enum.Font.SourceSans
+_1s1s.Text = "Kill All"
+_1s1s.TextColor3 = Color3.fromRGB(255, 255, 255)
+_1s1s.TextScaled = true
+_1s1s.TextSize = 32.000
+_1s1s.TextWrapped = true
+_1s1s.MouseButton1Down:connect(function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Kill-all-Thai-soldier-game-31099"))()
+end)
+
+_1s1s_2.Name = "1s1s"
+_1s1s_2.Parent = ImageLabel
+_1s1s_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_1s1s_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+_1s1s_2.Position = UDim2.new(0.411068678, 0, 0.0925362483, 0)
+_1s1s_2.Size = UDim2.new(0, 109, 0, 33)
+_1s1s_2.Font = Enum.Font.SourceSans
+_1s1s_2.Text = "Ballz rain"
+_1s1s_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+_1s1s_2.TextScaled = true
+_1s1s_2.TextSize = 32.000
+_1s1s_2.TextWrapped = true
+
+catfunnydecal_3.Name = "catfunnydecal"
+catfunnydecal_3.Parent = ImageLabel
+catfunnydecal_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+catfunnydecal_3.BorderColor3 = Color3.fromRGB(0, 85, 0)
+catfunnydecal_3.Position = UDim2.new(0.538294137, 0, 0.0928470939, 0)
+catfunnydecal_3.Size = UDim2.new(0, 109, 0, 33)
+catfunnydecal_3.Font = Enum.Font.SourceSans
+catfunnydecal_3.Text = "1S1S Jumpscare"
+catfunnydecal_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+catfunnydecal_3.TextScaled = true
+catfunnydecal_3.TextSize = 32.000
+catfunnydecal_3.TextWrapped = true
+
+catfunnydecal_4.Name = "catfunnydecal"
+catfunnydecal_4.Parent = ImageLabel
+catfunnydecal_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+catfunnydecal_4.BorderColor3 = Color3.fromRGB(0, 85, 0)
+catfunnydecal_4.Position = UDim2.new(0.670507669, 0, 0.0930536762, 0)
+catfunnydecal_4.Size = UDim2.new(0, 109, 0, 33)
+catfunnydecal_4.Font = Enum.Font.SourceSans
+catfunnydecal_4.Text = "canada decal and skybox"
+catfunnydecal_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+catfunnydecal_4.TextScaled = true
+catfunnydecal_4.TextSize = 32.000
+catfunnydecal_4.TextWrapped = true
+
+USPSS_2.Name = "USP SS"
+USPSS_2.Parent = ImageLabel
+USPSS_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+USPSS_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+USPSS_2.Position = UDim2.new(0.795418799, 0, 0.0927278623, 0)
+USPSS_2.Size = UDim2.new(0, 109, 0, 33)
+USPSS_2.Font = Enum.Font.SourceSans
+USPSS_2.Text = "Explode sky"
+USPSS_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+USPSS_2.TextScaled = true
+USPSS_2.TextSize = 32.000
+USPSS_2.TextWrapped = true
+
+Elysamini.Name = "Elysa mini"
+Elysamini.Parent = ImageLabel
+Elysamini.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Elysamini.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Elysamini.Position = UDim2.new(0.0277437922, 0, 0.125072718, 0)
+Elysamini.Size = UDim2.new(0, 109, 0, 33)
+Elysamini.Font = Enum.Font.SourceSans
+Elysamini.Text = "fire block rain"
+Elysamini.TextColor3 = Color3.fromRGB(255, 255, 255)
+Elysamini.TextScaled = true
+Elysamini.TextSize = 32.000
+Elysamini.TextWrapped = true
+
+_1s1s_3.Name = "1s1s"
+_1s1s_3.Parent = ImageLabel
+_1s1s_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_1s1s_3.BorderColor3 = Color3.fromRGB(0, 85, 0)
+_1s1s_3.Position = UDim2.new(0.153432444, 0, 0.125249296, 0)
+_1s1s_3.Size = UDim2.new(0, 109, 0, 33)
+_1s1s_3.Font = Enum.Font.SourceSans
+_1s1s_3.Text = "1S1S jumpscare"
+_1s1s_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+_1s1s_3.TextScaled = true
+_1s1s_3.TextSize = 32.000
+_1s1s_3.TextWrapped = true
+
+cursegui.Name = "curse gui"
+cursegui.Parent = ImageLabel
+cursegui.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+cursegui.BorderColor3 = Color3.fromRGB(0, 85, 0)
+cursegui.Position = UDim2.new(0.285192221, 0, 0.125020429, 0)
+cursegui.Size = UDim2.new(0, 109, 0, 33)
+cursegui.Font = Enum.Font.SourceSans
+cursegui.Text = "Game Cursor Gui 2"
+cursegui.TextColor3 = Color3.fromRGB(255, 255, 255)
+cursegui.TextScaled = true
+cursegui.TextSize = 15.000
+cursegui.TextWrapped = true
+
+k00p.Name = "k00p"
+k00p.Parent = ImageLabel
+k00p.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+k00p.BorderColor3 = Color3.fromRGB(0, 85, 0)
+k00p.Position = UDim2.new(0.79612273, 0, 0.123011798, 0)
+k00p.Size = UDim2.new(0, 109, 0, 33)
+k00p.Font = Enum.Font.SourceSans
+k00p.Text = "k00pgui v3 pocket"
+k00p.TextColor3 = Color3.fromRGB(255, 255, 255)
+k00p.TextScaled = true
+k00p.TextSize = 32.000
+k00p.TextWrapped = true
+
+k00p2v.Name = "k00p2v"
+k00p2v.Parent = ImageLabel
+k00p2v.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+k00p2v.BorderColor3 = Color3.fromRGB(0, 85, 0)
+k00p2v.Position = UDim2.new(0.0276301559, 0, 0.158348545, 0)
+k00p2v.Size = UDim2.new(0, 109, 0, 33)
+k00p2v.Font = Enum.Font.SourceSans
+k00p2v.Text = "K00pgui 2v"
+k00p2v.TextColor3 = Color3.fromRGB(255, 255, 255)
+k00p2v.TextScaled = true
+k00p2v.TextSize = 32.000
+k00p2v.TextWrapped = true
+
+TextLabel_3.Parent = ImageLabel
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.BackgroundTransparency = 1.000
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(-0.000334052631, 0, 0.938094437, 0)
+TextLabel_3.Size = UDim2.new(0, 143, 0, 41)
+TextLabel_3.Font = Enum.Font.SourceSans
+TextLabel_3.Text = "made by dumbcheesem & Supreme Skid"
+TextLabel_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.TextScaled = true
+TextLabel_3.TextSize = 14.000
+TextLabel_3.TextWrapped = true
+
+kartoraudio.Name = "kartor audio"
+kartoraudio.Parent = ImageLabel
+kartoraudio.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio.Position = UDim2.new(0.285501868, 0, 0.15892382, 0)
+kartoraudio.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio.Font = Enum.Font.SourceSans
+kartoraudio.Text = "KARTOR AUDIO"
+kartoraudio.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio.TextScaled = true
+kartoraudio.TextSize = 32.000
+kartoraudio.TextWrapped = true
+
+kartoraudio_2.Name = "kartor audio"
+kartoraudio_2.Parent = ImageLabel
+kartoraudio_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_2.Position = UDim2.new(0.795485616, 0, 0.227862254, 0)
+kartoraudio_2.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_2.Font = Enum.Font.SourceSans
+kartoraudio_2.Text = "Ranning taco"
+kartoraudio_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_2.TextScaled = true
+kartoraudio_2.TextSize = 32.000
+kartoraudio_2.TextWrapped = true
+
+kartoraudio_3.Name = "kartor audio"
+kartoraudio_3.Parent = ImageLabel
+kartoraudio_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_3.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_3.Position = UDim2.new(0.408477843, 0, 0.227639362, 0)
+kartoraudio_3.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_3.Font = Enum.Font.SourceSans
+kartoraudio_3.Text = "Phonk"
+kartoraudio_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_3.TextScaled = true
+kartoraudio_3.TextSize = 32.000
+kartoraudio_3.TextWrapped = true
+
+kartoraudio_4.Name = "kartor audio"
+kartoraudio_4.Parent = ImageLabel
+kartoraudio_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_4.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_4.Position = UDim2.new(0.410587966, 0, 0.124955177, 0)
+kartoraudio_4.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_4.Font = Enum.Font.SourceSans
+kartoraudio_4.Text = "Arabic son"
+kartoraudio_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_4.TextScaled = true
+kartoraudio_4.TextSize = 32.000
+kartoraudio_4.TextWrapped = true
+
+kartoraudio_5.Name = "kartor audio"
+kartoraudio_5.Parent = ImageLabel
+kartoraudio_5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_5.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_5.Position = UDim2.new(0.668692887, 0, 0.22892417, 0)
+kartoraudio_5.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_5.Font = Enum.Font.SourceSans
+kartoraudio_5.Text = "TUBARZ SOUNDE"
+kartoraudio_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_5.TextScaled = true
+kartoraudio_5.TextSize = 32.000
+kartoraudio_5.TextWrapped = true
+
+kartoraudio_6.Name = "kartor audio"
+kartoraudio_6.Parent = ImageLabel
+kartoraudio_6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_6.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_6.Position = UDim2.new(0.28498891, 0, 0.227727413, 0)
+kartoraudio_6.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_6.Font = Enum.Font.SourceSans
+kartoraudio_6.Text = "Jumpstyle"
+kartoraudio_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_6.TextScaled = true
+kartoraudio_6.TextSize = 32.000
+kartoraudio_6.TextWrapped = true
+kartoraudio_6.MouseButton1Down:connect(function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Music-FE-Thai-soldier-game-31100"))()
+end)
+
+WhatAButton.Name = "WhatAButton"
+WhatAButton.Parent = ImageLabel
+WhatAButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton.Position = UDim2.new(0.795372069, 0, 0.881818712, 0)
+WhatAButton.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton.Font = Enum.Font.SourceSans
+WhatAButton.Text = "Dance Party"
+WhatAButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton.TextScaled = true
+WhatAButton.TextSize = 32.000
+WhatAButton.TextWrapped = true
+
+kartoraudio_7.Name = "kartor audio"
+kartoraudio_7.Parent = ImageLabel
+kartoraudio_7.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_7.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_7.Position = UDim2.new(0.154981911, 0, 0.228169933, 0)
+kartoraudio_7.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_7.Font = Enum.Font.SourceSans
+kartoraudio_7.Text = "Phonk from 30s"
+kartoraudio_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_7.TextScaled = true
+kartoraudio_7.TextSize = 32.000
+kartoraudio_7.TextWrapped = true
+
+kartoraudio_8.Name = "kartor audio"
+kartoraudio_8.Parent = ImageLabel
+kartoraudio_8.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_8.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_8.Position = UDim2.new(0.536466062, 0, 0.228358269, 0)
+kartoraudio_8.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_8.Font = Enum.Font.SourceSans
+kartoraudio_8.Text = "PINK GUY - FURR SONG (Distored 30x"
+kartoraudio_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_8.TextScaled = true
+kartoraudio_8.TextSize = 32.000
+kartoraudio_8.TextWrapped = true
+
+kartoraudio_9.Name = "kartor audio"
+kartoraudio_9.Parent = ImageLabel
+kartoraudio_9.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+kartoraudio_9.BorderColor3 = Color3.fromRGB(0, 85, 0)
+kartoraudio_9.Position = UDim2.new(0.79612273, 0, 0.158345908, 0)
+kartoraudio_9.Size = UDim2.new(0, 109, 0, 33)
+kartoraudio_9.Font = Enum.Font.SourceSans
+kartoraudio_9.Text = "loud ass moan"
+kartoraudio_9.TextColor3 = Color3.fromRGB(255, 255, 255)
+kartoraudio_9.TextScaled = true
+kartoraudio_9.TextSize = 32.000
+kartoraudio_9.TextWrapped = true
+
+R6_2.Name = "R6"
+R6_2.Parent = ImageLabel
+R6_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+R6_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+R6_2.Position = UDim2.new(0.142686874, 0, -0.0190057252, 0)
+R6_2.Size = UDim2.new(0, 91, 0, 24)
+R6_2.Font = Enum.Font.SourceSans
+R6_2.Text = "R6 ALL"
+R6_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+R6_2.TextScaled = true
+R6_2.TextSize = 32.000
+R6_2.TextWrapped = true
+
+Textbox.Name = "Textbox"
+Textbox.Parent = ImageLabel
+Textbox.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Textbox.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Textbox.Position = UDim2.new(0.537469685, 0, 0.124955177, 0)
+Textbox.Size = UDim2.new(0, 109, 0, 33)
+Textbox.Font = Enum.Font.SourceSans
+Textbox.Text = "Romania Skybox"
+Textbox.TextColor3 = Color3.fromRGB(255, 255, 255)
+Textbox.TextScaled = true
+Textbox.TextSize = 32.000
+Textbox.TextWrapped = true
+
+Textbox_2.Name = "Textbox"
+Textbox_2.Parent = ImageLabel
+Textbox_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Textbox_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Textbox_2.Position = UDim2.new(0.669727743, 0, 0.124955177, 0)
+Textbox_2.Size = UDim2.new(0, 109, 0, 33)
+Textbox_2.Font = Enum.Font.SourceSans
+Textbox_2.Text = "Hint Animated"
+Textbox_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Textbox_2.TextScaled = true
+Textbox_2.TextSize = 32.000
+Textbox_2.TextWrapped = true
+
+k00p2v_2.Name = "k00p2v"
+k00p2v_2.Parent = ImageLabel
+k00p2v_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+k00p2v_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+k00p2v_2.Position = UDim2.new(0.154511869, 0, 0.158348545, 0)
+k00p2v_2.Size = UDim2.new(0, 109, 0, 33)
+k00p2v_2.Font = Enum.Font.SourceSans
+k00p2v_2.Text = "K00pgui 18v"
+k00p2v_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+k00p2v_2.TextScaled = true
+k00p2v_2.TextSize = 32.000
+k00p2v_2.TextWrapped = true
+
+T.Name = "T"
+T.Parent = ImageLabel
+T.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+T.BorderColor3 = Color3.fromRGB(0, 85, 0)
+T.Position = UDim2.new(0.410233051, 0, 0.158149227, 0)
+T.Size = UDim2.new(0, 109, 0, 33)
+T.Font = Enum.Font.SourceSans
+T.Text = "Burning funny flag skybox"
+T.TextColor3 = Color3.fromRGB(255, 255, 255)
+T.TextScaled = true
+T.TextSize = 32.000
+T.TextWrapped = true
+
+InfYieldSS.Name = "InfYieldSS"
+InfYieldSS.Parent = ImageLabel
+InfYieldSS.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+InfYieldSS.BorderColor3 = Color3.fromRGB(0, 85, 0)
+InfYieldSS.Position = UDim2.new(0.538382828, 0, 0.158348545, 0)
+InfYieldSS.Size = UDim2.new(0, 109, 0, 33)
+InfYieldSS.Font = Enum.Font.SourceSans
+InfYieldSS.Text = "Infinite Yield SS"
+InfYieldSS.TextColor3 = Color3.fromRGB(255, 255, 255)
+InfYieldSS.TextScaled = true
+InfYieldSS.TextSize = 32.000
+InfYieldSS.TextWrapped = true
+InfYieldSS.MouseButton1Down:connect(function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Infinite-Yield-ss-id-3-31749"))()
+end)
+
+K_aaX.Name = "K_aaX"
+K_aaX.Parent = ImageLabel
+K_aaX.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+K_aaX.BorderColor3 = Color3.fromRGB(0, 85, 0)
+K_aaX.Position = UDim2.new(0.669565618, 0, 0.158348545, 0)
+K_aaX.Size = UDim2.new(0, 109, 0, 33)
+K_aaX.Font = Enum.Font.SourceSans
+K_aaX.Text = "Kaax Server Killer"
+K_aaX.TextColor3 = Color3.fromRGB(255, 255, 255)
+K_aaX.TextScaled = true
+K_aaX.TextSize = 32.000
+K_aaX.TextWrapped = true
+
+WhatAButton_2.Name = "WhatAButton"
+WhatAButton_2.Parent = ImageLabel
+WhatAButton_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_2.Position = UDim2.new(0.0276301559, 0, 0.194754437, 0)
+WhatAButton_2.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_2.Font = Enum.Font.SourceSans
+WhatAButton_2.Text = "Make Everyone Become The Nerd Emoji [use R6 first]"
+WhatAButton_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_2.TextScaled = true
+WhatAButton_2.TextSize = 32.000
+WhatAButton_2.TextWrapped = true
+
+WhatAButton_3.Name = "WhatAButton"
+WhatAButton_3.Parent = ImageLabel
+WhatAButton_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_3.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_3.Position = UDim2.new(0.154511869, 0, 0.194754437, 0)
+WhatAButton_3.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_3.Font = Enum.Font.SourceSans
+WhatAButton_3.Text = "Mario All [use r6 all first]"
+WhatAButton_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_3.TextScaled = true
+WhatAButton_3.TextSize = 32.000
+WhatAButton_3.TextWrapped = true
+
+WhatAButton_4.Name = "WhatAButton"
+WhatAButton_4.Parent = ImageLabel
+WhatAButton_4.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_4.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_4.Position = UDim2.new(0.284619391, 0, 0.194754437, 0)
+WhatAButton_4.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_4.Font = Enum.Font.SourceSans
+WhatAButton_4.Text = "John Doe [R6]"
+WhatAButton_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_4.TextScaled = true
+WhatAButton_4.TextSize = 32.000
+WhatAButton_4.TextWrapped = true
+
+WhatAButton_5.Name = "WhatAButton"
+WhatAButton_5.Parent = ImageLabel
+WhatAButton_5.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_5.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_5.Position = UDim2.new(0.409350574, 0, 0.194754437, 0)
+WhatAButton_5.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_5.Font = Enum.Font.SourceSans
+WhatAButton_5.Text = "Message"
+WhatAButton_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_5.TextScaled = true
+WhatAButton_5.TextSize = 32.000
+WhatAButton_5.TextWrapped = true
+
+WhatAButton_6.Name = "WhatAButton"
+WhatAButton_6.Parent = ImageLabel
+WhatAButton_6.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_6.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_6.Position = UDim2.new(0.53730756, 0, 0.194754437, 0)
+WhatAButton_6.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_6.Font = Enum.Font.SourceSans
+WhatAButton_6.Text = "C00lgui v1.1 reborn"
+WhatAButton_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_6.TextScaled = true
+WhatAButton_6.TextSize = 32.000
+WhatAButton_6.TextWrapped = true
+WhatAButton_6.MouseButton1Down:connect(function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-C00lgui-Reborn-11-32410"))()
+end)
+
+Hint_2.Name = "Hint"
+Hint_2.Parent = ImageLabel
+Hint_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Hint_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Hint_2.Position = UDim2.new(0.669107676, 0, 0.194198579, 0)
+Hint_2.Size = UDim2.new(0, 109, 0, 33)
+Hint_2.Font = Enum.Font.SourceSans
+Hint_2.Text = "Hint 2"
+Hint_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Hint_2.TextSize = 32.000
+
+Ohmanwhatabutton.Name = "Ohman what a button"
+Ohmanwhatabutton.Parent = ImageLabel
+Ohmanwhatabutton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Ohmanwhatabutton.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Ohmanwhatabutton.Position = UDim2.new(0.794914126, 0, 0.194198579, 0)
+Ohmanwhatabutton.Size = UDim2.new(0, 109, 0, 33)
+Ohmanwhatabutton.Font = Enum.Font.SourceSans
+Ohmanwhatabutton.Text = "Spinning Chip Skybox"
+Ohmanwhatabutton.TextColor3 = Color3.fromRGB(255, 255, 255)
+Ohmanwhatabutton.TextScaled = true
+Ohmanwhatabutton.TextSize = 32.000
+Ohmanwhatabutton.TextWrapped = true
+
+WhatAButton_7.Name = "WhatAButton"
+WhatAButton_7.Parent = ImageLabel
+WhatAButton_7.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_7.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_7.Position = UDim2.new(0.0276301559, 0, 0.227287352, 0)
+WhatAButton_7.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_7.Font = Enum.Font.SourceSans
+WhatAButton_7.Text = "Make Everyone Become Dreambull [use R6 first]"
+WhatAButton_7.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_7.TextScaled = true
+WhatAButton_7.TextSize = 32.000
+WhatAButton_7.TextWrapped = true
+
+WhatAButton_8.Name = "WhatAButton"
+WhatAButton_8.Parent = ImageLabel
+WhatAButton_8.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_8.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_8.Position = UDim2.new(0.0287054256, 0, 0.260594875, 0)
+WhatAButton_8.Size = UDim2.new(0, 894, 0, 33)
+WhatAButton_8.Font = Enum.Font.SourceSans
+WhatAButton_8.Text = "Shutdown"
+WhatAButton_8.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_8.TextScaled = true
+WhatAButton_8.TextSize = 32.000
+WhatAButton_8.TextWrapped = true
+
+WhatAButton_9.Name = "WhatAButton"
+WhatAButton_9.Parent = ImageLabel
+WhatAButton_9.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_9.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_9.Position = UDim2.new(0.0276301559, 0, 0.294676989, 0)
+WhatAButton_9.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_9.Font = Enum.Font.SourceSans
+WhatAButton_9.Text = "Polish Cow Server Killer"
+WhatAButton_9.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_9.TextScaled = true
+WhatAButton_9.TextSize = 32.000
+WhatAButton_9.TextWrapped = true
+
+WhatAButton_10.Name = "WhatAButton"
+WhatAButton_10.Parent = ImageLabel
+WhatAButton_10.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_10.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_10.Position = UDim2.new(0.154511869, 0, 0.294676989, 0)
+WhatAButton_10.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_10.Font = Enum.Font.SourceSans
+WhatAButton_10.Text = "K_aaX Gui"
+WhatAButton_10.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_10.TextScaled = true
+WhatAButton_10.TextSize = 32.000
+WhatAButton_10.TextWrapped = true
+
+WhatAButton_11.Name = "WhatAButton"
+WhatAButton_11.Parent = ImageLabel
+WhatAButton_11.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_11.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_11.Position = UDim2.new(0.284619391, 0, 0.294676989, 0)
+WhatAButton_11.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_11.Font = Enum.Font.SourceSans
+WhatAButton_11.Text = "K00pgui Ultimate Private Edition"
+WhatAButton_11.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_11.TextScaled = true
+WhatAButton_11.TextSize = 32.000
+WhatAButton_11.TextWrapped = true
+
+WhatAButton_12.Name = "WhatAButton"
+WhatAButton_12.Parent = ImageLabel
+WhatAButton_12.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_12.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_12.Position = UDim2.new(0.409350574, 0, 0.294676989, 0)
+WhatAButton_12.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_12.Font = Enum.Font.SourceSans
+WhatAButton_12.Text = "Doge Army (R6)"
+WhatAButton_12.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_12.TextScaled = true
+WhatAButton_12.TextSize = 32.000
+WhatAButton_12.TextWrapped = true
+
+WhatAButton_13.Name = "WhatAButton"
+WhatAButton_13.Parent = ImageLabel
+WhatAButton_13.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_13.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_13.Position = UDim2.new(0.536232293, 0, 0.294676989, 0)
+WhatAButton_13.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_13.Font = Enum.Font.SourceSans
+WhatAButton_13.Text = "Excavator"
+WhatAButton_13.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_13.TextScaled = true
+WhatAButton_13.TextSize = 32.000
+WhatAButton_13.TextWrapped = true
+
+Hint_3.Name = "Hint"
+Hint_3.Parent = ImageLabel
+Hint_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Hint_3.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Hint_3.Position = UDim2.new(0.669107676, 0, 0.294121116, 0)
+Hint_3.Size = UDim2.new(0, 109, 0, 33)
+Hint_3.Font = Enum.Font.SourceSans
+Hint_3.Text = "Hint 3"
+Hint_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+Hint_3.TextSize = 32.000
+
+WhatAButton_14.Name = "WhatAButton"
+WhatAButton_14.Parent = ImageLabel
+WhatAButton_14.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_14.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_14.Position = UDim2.new(0.795372069, 0, 0.294676989, 0)
+WhatAButton_14.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_14.Font = Enum.Font.SourceSans
+WhatAButton_14.Text = "Mr.Bean Admin"
+WhatAButton_14.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_14.TextScaled = true
+WhatAButton_14.TextSize = 32.000
+WhatAButton_14.TextWrapped = true
+
+WhatAButton_15.Name = "WhatAButton"
+WhatAButton_15.Parent = ImageLabel
+WhatAButton_15.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_15.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_15.Position = UDim2.new(0.0287054256, 0, 0.331082851, 0)
+WhatAButton_15.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_15.Font = Enum.Font.SourceSans
+WhatAButton_15.Text = "c00lkiddz server console"
+WhatAButton_15.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_15.TextScaled = true
+WhatAButton_15.TextSize = 32.000
+WhatAButton_15.TextWrapped = true
+
+WhatAButton_16.Name = "WhatAButton"
+WhatAButton_16.Parent = ImageLabel
+WhatAButton_16.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_16.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_16.Position = UDim2.new(0.154511869, 0, 0.331082851, 0)
+WhatAButton_16.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_16.Font = Enum.Font.SourceSans
+WhatAButton_16.Text = "T0PK3K 5.3V"
+WhatAButton_16.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_16.TextScaled = true
+WhatAButton_16.TextSize = 32.000
+WhatAButton_16.TextWrapped = true
+
+WhatAButton_17.Name = "WhatAButton"
+WhatAButton_17.Parent = ImageLabel
+WhatAButton_17.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_17.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_17.Position = UDim2.new(0.284619391, 0, 0.330308259, 0)
+WhatAButton_17.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_17.Font = Enum.Font.SourceSans
+WhatAButton_17.Text = "rocky2u admin"
+WhatAButton_17.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_17.TextScaled = true
+WhatAButton_17.TextSize = 32.000
+WhatAButton_17.TextWrapped = true
+
+WhatAButton_18.Name = "WhatAButton"
+WhatAButton_18.Parent = ImageLabel
+WhatAButton_18.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_18.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_18.Position = UDim2.new(0.410425842, 0, 0.331082851, 0)
+WhatAButton_18.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_18.Font = Enum.Font.SourceSans
+WhatAButton_18.Text = "Dev-uzi"
+WhatAButton_18.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_18.TextScaled = true
+WhatAButton_18.TextSize = 32.000
+WhatAButton_18.TextWrapped = true
+
+WhatAButton_19.Name = "WhatAButton"
+WhatAButton_19.Parent = ImageLabel
+WhatAButton_19.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_19.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_19.Position = UDim2.new(0.536232293, 0, 0.330308259, 0)
+WhatAButton_19.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_19.Font = Enum.Font.SourceSans
+WhatAButton_19.Text = "cy4ngui OutDated"
+WhatAButton_19.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_19.TextScaled = true
+WhatAButton_19.TextSize = 32.000
+WhatAButton_19.TextWrapped = true
+
+WhatAButton_20.Name = "WhatAButton"
+WhatAButton_20.Parent = ImageLabel
+WhatAButton_20.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_20.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_20.Position = UDim2.new(0.66849035, 0, 0.331082851, 0)
+WhatAButton_20.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_20.Font = Enum.Font.SourceSans
+WhatAButton_20.Text = "iOrb OutDated"
+WhatAButton_20.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_20.TextScaled = true
+WhatAButton_20.TextSize = 32.000
+WhatAButton_20.TextWrapped = true
+
+WhatAButton_21.Name = "WhatAButton"
+WhatAButton_21.Parent = ImageLabel
+WhatAButton_21.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_21.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_21.Position = UDim2.new(0.795372069, 0, 0.330308259, 0)
+WhatAButton_21.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_21.Font = Enum.Font.SourceSans
+WhatAButton_21.Text = "GrabKnifeV1"
+WhatAButton_21.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_21.TextScaled = true
+WhatAButton_21.TextSize = 32.000
+WhatAButton_21.TextWrapped = true
+
+WhatAButton_22.Name = "WhatAButton"
+WhatAButton_22.Parent = ImageLabel
+WhatAButton_22.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_22.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_22.Position = UDim2.new(0.0287054256, 0, 0.369037926, 0)
+WhatAButton_22.Size = UDim2.new(0, 109, 0, 33)
+WhatAButton_22.Font = Enum.Font.SourceSans
+WhatAButton_22.Text = "Ban Hammer"
+WhatAButton_22.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_22.TextScaled = true
+WhatAButton_22.TextSize = 32.000
+WhatAButton_22.TextWrapped = true
+
+WhatAButton_23.Name = "WhatAButton"
+WhatAButton_23.Parent = ImageLabel
+WhatAButton_23.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_23.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_23.Position = UDim2.new(0.154511869, 0, 0.369037926, 0)
+WhatAButton_23.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_23.Font = Enum.Font.SourceSans
+WhatAButton_23.Text = "k00pz old realm"
+WhatAButton_23.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_23.TextScaled = true
+WhatAButton_23.TextSize = 32.000
+WhatAButton_23.TextWrapped = true
+
+WhatAButton_24.Name = "WhatAButton"
+WhatAButton_24.Parent = ImageLabel
+WhatAButton_24.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_24.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_24.Position = UDim2.new(0.410425842, 0, 0.369037926, 0)
+WhatAButton_24.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_24.Font = Enum.Font.SourceSans
+WhatAButton_24.Text = "elio blasio"
+WhatAButton_24.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_24.TextScaled = true
+WhatAButton_24.TextSize = 32.000
+WhatAButton_24.TextWrapped = true
+
+WhatAButton_25.Name = "WhatAButton"
+WhatAButton_25.Parent = ImageLabel
+WhatAButton_25.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_25.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_25.Position = UDim2.new(0.53730756, 0, 0.369037896, 0)
+WhatAButton_25.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_25.Font = Enum.Font.SourceSans
+WhatAButton_25.Text = "Freddy Fazbear (R6)"
+WhatAButton_25.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_25.TextScaled = true
+WhatAButton_25.TextSize = 32.000
+WhatAButton_25.TextWrapped = true
+
+WhatAButton_26.Name = "WhatAButton"
+WhatAButton_26.Parent = ImageLabel
+WhatAButton_26.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_26.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_26.Position = UDim2.new(0.66849035, 0, 0.369037896, 0)
+WhatAButton_26.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_26.Font = Enum.Font.SourceSans
+WhatAButton_26.Text = "Krono Hub"
+WhatAButton_26.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_26.TextScaled = true
+WhatAButton_26.TextSize = 32.000
+WhatAButton_26.TextWrapped = true
+
+WhatAButton_27.Name = "WhatAButton"
+WhatAButton_27.Parent = ImageLabel
+WhatAButton_27.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_27.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_27.Position = UDim2.new(0.795372069, 0, 0.369037896, 0)
+WhatAButton_27.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_27.Font = Enum.Font.SourceSans
+WhatAButton_27.Text = "Bean's Custom Admin Gui"
+WhatAButton_27.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_27.TextScaled = true
+WhatAButton_27.TextSize = 32.000
+WhatAButton_27.TextWrapped = true
+
+WhatAButton_28.Name = "WhatAButton"
+WhatAButton_28.Parent = ImageLabel
+WhatAButton_28.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_28.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_28.Position = UDim2.new(0.0287054256, 0, 0.402345419, 0)
+WhatAButton_28.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_28.Font = Enum.Font.SourceSans
+WhatAButton_28.Text = "Infection Virus"
+WhatAButton_28.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_28.TextScaled = true
+WhatAButton_28.TextSize = 32.000
+WhatAButton_28.TextWrapped = true
+
+WhatAButton_29.Name = "WhatAButton"
+WhatAButton_29.Parent = ImageLabel
+WhatAButton_29.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_29.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_29.Position = UDim2.new(0.154511869, 0, 0.402345419, 0)
+WhatAButton_29.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_29.Font = Enum.Font.SourceSans
+WhatAButton_29.Text = "Crykidd Server Killer (credits to kaax for the original)"
+WhatAButton_29.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_29.TextScaled = true
+WhatAButton_29.TextSize = 32.000
+WhatAButton_29.TextWrapped = true
+
+WhatAButton_30.Name = "WhatAButton"
+WhatAButton_30.Parent = ImageLabel
+WhatAButton_30.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_30.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_30.Position = UDim2.new(0.284619391, 0, 0.369037896, 0)
+WhatAButton_30.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_30.Font = Enum.Font.SourceSans
+WhatAButton_30.Text = "UTG/Ultimate Trolling Gui"
+WhatAButton_30.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_30.TextScaled = true
+WhatAButton_30.TextSize = 32.000
+WhatAButton_30.TextWrapped = true
+
+WhatAButton_31.Name = "WhatAButton"
+WhatAButton_31.Parent = ImageLabel
+WhatAButton_31.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_31.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_31.Position = UDim2.new(0.41150111, 0, 0.402345419, 0)
+WhatAButton_31.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_31.Font = Enum.Font.SourceSans
+WhatAButton_31.Text = "Shedletsky"
+WhatAButton_31.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_31.TextScaled = true
+WhatAButton_31.TextSize = 32.000
+WhatAButton_31.TextWrapped = true
+
+WhatAButton_32.Name = "WhatAButton"
+WhatAButton_32.Parent = ImageLabel
+WhatAButton_32.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_32.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_32.Position = UDim2.new(0.538382828, 0, 0.402345419, 0)
+WhatAButton_32.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_32.Font = Enum.Font.SourceSans
+WhatAButton_32.Text = "p00ntgui v6"
+WhatAButton_32.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_32.TextScaled = true
+WhatAButton_32.TextSize = 32.000
+WhatAButton_32.TextWrapped = true
+
+WhatAButton_33.Name = "WhatAButton"
+WhatAButton_33.Parent = ImageLabel
+WhatAButton_33.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_33.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_33.Position = UDim2.new(0.66849035, 0, 0.402345419, 0)
+WhatAButton_33.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_33.Font = Enum.Font.SourceSans
+WhatAButton_33.Text = "Teamfat gui v18 (pass is temfatguiv15eas)"
+WhatAButton_33.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_33.TextScaled = true
+WhatAButton_33.TextSize = 32.000
+WhatAButton_33.TextWrapped = true
+
+WhatAButton_34.Name = "WhatAButton"
+WhatAButton_34.Parent = ImageLabel
+WhatAButton_34.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_34.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_34.Position = UDim2.new(0.795372069, 0, 0.402345419, 0)
+WhatAButton_34.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_34.Font = Enum.Font.SourceSans
+WhatAButton_34.Text = "Teamfat gui v17"
+WhatAButton_34.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_34.TextScaled = true
+WhatAButton_34.TextSize = 32.000
+WhatAButton_34.TextWrapped = true
+
+WhatAButton_35.Name = "WhatAButton"
+WhatAButton_35.Parent = ImageLabel
+WhatAButton_35.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_35.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_35.Position = UDim2.new(0.0287054256, 0, 0.437202096, 0)
+WhatAButton_35.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_35.Font = Enum.Font.SourceSans
+WhatAButton_35.Text = "K_aaX Gui V7"
+WhatAButton_35.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_35.TextScaled = true
+WhatAButton_35.TextSize = 32.000
+WhatAButton_35.TextWrapped = true
+
+WhatAButton_36.Name = "WhatAButton"
+WhatAButton_36.Parent = ImageLabel
+WhatAButton_36.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_36.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_36.Position = UDim2.new(0.154511869, 0, 0.437202096, 0)
+WhatAButton_36.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_36.Font = Enum.Font.SourceSans
+WhatAButton_36.Text = "BTT's Console"
+WhatAButton_36.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_36.TextScaled = true
+WhatAButton_36.TextSize = 32.000
+WhatAButton_36.TextWrapped = true
+
+WhatAButton_37.Name = "WhatAButton"
+WhatAButton_37.Parent = ImageLabel
+WhatAButton_37.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_37.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_37.Position = UDim2.new(0.284619391, 0, 0.402345419, 0)
+WhatAButton_37.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_37.Font = Enum.Font.SourceSans
+WhatAButton_37.Text = "KaaX's Undetectble gui"
+WhatAButton_37.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_37.TextScaled = true
+WhatAButton_37.TextSize = 32.000
+WhatAButton_37.TextWrapped = true
+
+SR.Name = "SR"
+SR.Parent = ImageLabel
+SR.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+SR.BorderColor3 = Color3.fromRGB(0, 85, 0)
+SR.Position = UDim2.new(0.262041718, 0, -0.0190057252, 0)
+SR.Size = UDim2.new(0, 91, 0, 24)
+SR.Font = Enum.Font.SourceSans
+SR.Text = "Stop Rain"
+SR.TextColor3 = Color3.fromRGB(255, 255, 255)
+SR.TextScaled = true
+SR.TextSize = 32.000
+SR.TextWrapped = true
+
+WhatAButton_38.Name = "WhatAButton"
+WhatAButton_38.Parent = ImageLabel
+WhatAButton_38.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_38.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_38.Position = UDim2.new(0.284619391, 0, 0.437202096, 0)
+WhatAButton_38.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_38.Font = Enum.Font.SourceSans
+WhatAButton_38.Text = "Raining Ducks"
+WhatAButton_38.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_38.TextScaled = true
+WhatAButton_38.TextSize = 32.000
+WhatAButton_38.TextWrapped = true
+
+WhatAButton_39.Name = "WhatAButton"
+WhatAButton_39.Parent = ImageLabel
+WhatAButton_39.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_39.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_39.Position = UDim2.new(0.41150111, 0, 0.437202096, 0)
+WhatAButton_39.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_39.Font = Enum.Font.SourceSans
+WhatAButton_39.Text = "Rainbow Highlight"
+WhatAButton_39.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_39.TextScaled = true
+WhatAButton_39.TextSize = 32.000
+WhatAButton_39.TextWrapped = true
+
+Rain.Name = "Rain"
+Rain.Parent = ImageLabel
+Rain.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Rain.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Rain.Position = UDim2.new(0.538382828, 0, 0.437202096, 0)
+Rain.Size = UDim2.new(0, 110, 0, 33)
+Rain.Font = Enum.Font.SourceSans
+Rain.Text = "Raining asteroids"
+Rain.TextColor3 = Color3.fromRGB(255, 255, 255)
+Rain.TextScaled = true
+Rain.TextSize = 32.000
+Rain.TextWrapped = true
+
+SR_2.Name = "SR"
+SR_2.Parent = ImageLabel
+SR_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+SR_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+SR_2.Position = UDim2.new(0.368493319, 0, -0.0190057252, 0)
+SR_2.Size = UDim2.new(0, 91, 0, 24)
+SR_2.Font = Enum.Font.SourceSans
+SR_2.Text = "stop asteroids"
+SR_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+SR_2.TextScaled = true
+SR_2.TextSize = 32.000
+SR_2.TextWrapped = true
+
+Whatabutton.Name = "Whatabutton"
+Whatabutton.Parent = ImageLabel
+Whatabutton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Whatabutton.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Whatabutton.Position = UDim2.new(0.66849035, 0, 0.437202096, 0)
+Whatabutton.Size = UDim2.new(0, 110, 0, 33)
+Whatabutton.Font = Enum.Font.SourceSans
+Whatabutton.Text = "TrollFace Head"
+Whatabutton.TextColor3 = Color3.fromRGB(255, 255, 255)
+Whatabutton.TextScaled = true
+Whatabutton.TextSize = 32.000
+Whatabutton.TextWrapped = true
+
+Whatabutton_2.Name = "Whatabutton"
+Whatabutton_2.Parent = ImageLabel
+Whatabutton_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Whatabutton_2.BorderColor3 = Color3.fromRGB(0, 85, 0)
+Whatabutton_2.Position = UDim2.new(0.795372069, 0, 0.423259437, 0)
+Whatabutton_2.Size = UDim2.new(0, 110, 0, 33)
+Whatabutton_2.Font = Enum.Font.SourceSans
+Whatabutton_2.Text = "Dreamybullxxx Head"
+Whatabutton_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Whatabutton_2.TextScaled = true
+Whatabutton_2.TextSize = 32.000
+Whatabutton_2.TextWrapped = true
+
+WhatAButton_40.Name = "WhatAButton"
+WhatAButton_40.Parent = ImageLabel
+WhatAButton_40.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_40.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_40.Position = UDim2.new(0.0287054256, 0, 0.472058803, 0)
+WhatAButton_40.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_40.Font = Enum.Font.SourceSans
+WhatAButton_40.Text = "Wow, What A Hint!"
+WhatAButton_40.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_40.TextScaled = true
+WhatAButton_40.TextSize = 32.000
+WhatAButton_40.TextWrapped = true
+
+WhatAButton_41.Name = "WhatAButton"
+WhatAButton_41.Parent = ImageLabel
+WhatAButton_41.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_41.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_41.Position = UDim2.new(0.154511869, 0, 0.472058803, 0)
+WhatAButton_41.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_41.Font = Enum.Font.SourceSans
+WhatAButton_41.Text = "Blue Screen Of Death"
+WhatAButton_41.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_41.TextScaled = true
+WhatAButton_41.TextSize = 32.000
+WhatAButton_41.TextWrapped = true
+
+WhatAButton_42.Name = "WhatAButton"
+WhatAButton_42.Parent = ImageLabel
+WhatAButton_42.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_42.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_42.Position = UDim2.new(0.284619391, 0, 0.472058803, 0)
+WhatAButton_42.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_42.Font = Enum.Font.SourceSans
+WhatAButton_42.Text = "200 speed"
+WhatAButton_42.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_42.TextScaled = true
+WhatAButton_42.TextSize = 32.000
+WhatAButton_42.TextWrapped = true
+
+WhatAButton_43.Name = "WhatAButton"
+WhatAButton_43.Parent = ImageLabel
+WhatAButton_43.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_43.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_43.Position = UDim2.new(0.41150111, 0, 0.472058803, 0)
+WhatAButton_43.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_43.Font = Enum.Font.SourceSans
+WhatAButton_43.Text = "KaaX's skybox"
+WhatAButton_43.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_43.TextScaled = true
+WhatAButton_43.TextSize = 32.000
+WhatAButton_43.TextWrapped = true
+
+WhatAButton_44.Name = "WhatAButton"
+WhatAButton_44.Parent = ImageLabel
+WhatAButton_44.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_44.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_44.Position = UDim2.new(0.538382828, 0, 0.472058803, 0)
+WhatAButton_44.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_44.Font = Enum.Font.SourceSans
+WhatAButton_44.Text = "random decal id"
+WhatAButton_44.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_44.TextScaled = true
+WhatAButton_44.TextSize = 32.000
+WhatAButton_44.TextWrapped = true
+
+WhatAButton_45.Name = "WhatAButton"
+WhatAButton_45.Parent = ImageLabel
+WhatAButton_45.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_45.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_45.Position = UDim2.new(0.66849035, 0, 0.472058803, 0)
+WhatAButton_45.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_45.Font = Enum.Font.SourceSans
+WhatAButton_45.Text = "random decal id X 10"
+WhatAButton_45.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_45.TextScaled = true
+WhatAButton_45.TextSize = 32.000
+WhatAButton_45.TextWrapped = true
+
+WhatAButton_46.Name = "WhatAButton"
+WhatAButton_46.Parent = ImageLabel
+WhatAButton_46.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_46.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_46.Position = UDim2.new(0.795372069, 0, 0.472058803, 0)
+WhatAButton_46.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_46.Font = Enum.Font.SourceSans
+WhatAButton_46.Text = "Remove Skybox"
+WhatAButton_46.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_46.TextScaled = true
+WhatAButton_46.TextSize = 32.000
+WhatAButton_46.TextWrapped = true
+
+WhatAButton_47.Name = "WhatAButton"
+WhatAButton_47.Parent = ImageLabel
+WhatAButton_47.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_47.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_47.Position = UDim2.new(0.667415082, 0, 0.881818712, 0)
+WhatAButton_47.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_47.Font = Enum.Font.SourceSans
+WhatAButton_47.Text = "Spread The Corruption"
+WhatAButton_47.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_47.TextScaled = true
+WhatAButton_47.TextSize = 32.000
+WhatAButton_47.TextWrapped = true
+
+WhatAButton_48.Name = "WhatAButton"
+WhatAButton_48.Parent = ImageLabel
+WhatAButton_48.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_48.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_48.Position = UDim2.new(0.41150111, 0, 0.880269527, 0)
+WhatAButton_48.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_48.Font = Enum.Font.SourceSans
+WhatAButton_48.Text = "Spawn Dummy"
+WhatAButton_48.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_48.TextScaled = true
+WhatAButton_48.TextSize = 32.000
+WhatAButton_48.TextWrapped = true
+
+WhatAButton_49.Name = "WhatAButton"
+WhatAButton_49.Parent = ImageLabel
+WhatAButton_49.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_49.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_49.Position = UDim2.new(0.283544123, 0, 0.880269527, 0)
+WhatAButton_49.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_49.Font = Enum.Font.SourceSans
+WhatAButton_49.Text = "RollBack Decal SPam"
+WhatAButton_49.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_49.TextScaled = true
+WhatAButton_49.TextSize = 32.000
+WhatAButton_49.TextWrapped = true
+
+WhatAButton_50.Name = "WhatAButton"
+WhatAButton_50.Parent = ImageLabel
+WhatAButton_50.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_50.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_50.Position = UDim2.new(0.41150111, 0, 0.50691551, 0)
+WhatAButton_50.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_50.Font = Enum.Font.SourceSans
+WhatAButton_50.Text = "Anti-LAL*L Hub D**tr*yer"
+WhatAButton_50.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_50.TextScaled = true
+WhatAButton_50.TextSize = 32.000
+WhatAButton_50.TextWrapped = true
+
+WhatAButton_51.Name = "WhatAButton"
+WhatAButton_51.Parent = ImageLabel
+WhatAButton_51.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_51.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_51.Position = UDim2.new(0.538382828, 0, 0.881818712, 0)
+WhatAButton_51.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_51.Font = Enum.Font.SourceSans
+WhatAButton_51.Text = "EP1C GUI"
+WhatAButton_51.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_51.TextScaled = true
+WhatAButton_51.TextSize = 32.000
+WhatAButton_51.TextWrapped = true
+
+WhatAButton_52.Name = "WhatAButton"
+WhatAButton_52.Parent = ImageLabel
+WhatAButton_52.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_52.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_52.Position = UDim2.new(0.670640886, 0, 0.50691551, 0)
+WhatAButton_52.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_52.Font = Enum.Font.SourceSans
+WhatAButton_52.Text = "thomas"
+WhatAButton_52.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_52.TextScaled = true
+WhatAButton_52.TextSize = 32.000
+WhatAButton_52.TextWrapped = true
+
+WhatAButton_53.Name = "WhatAButton"
+WhatAButton_53.Parent = ImageLabel
+WhatAButton_53.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_53.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_53.Position = UDim2.new(0.795372069, 0, 0.50691551, 0)
+WhatAButton_53.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_53.Font = Enum.Font.SourceSans
+WhatAButton_53.Text = "HD Admin"
+WhatAButton_53.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_53.TextScaled = true
+WhatAButton_53.TextSize = 32.000
+WhatAButton_53.TextWrapped = true
+
+WhatAButton_54.Name = "WhatAButton"
+WhatAButton_54.Parent = ImageLabel
+WhatAButton_54.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_54.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_54.Position = UDim2.new(0.0287054256, 0, 0.540223002, 0)
+WhatAButton_54.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_54.Font = Enum.Font.SourceSans
+WhatAButton_54.Text = "Bytecode Sky"
+WhatAButton_54.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_54.TextScaled = true
+WhatAButton_54.TextSize = 32.000
+WhatAButton_54.TextWrapped = true
+
+WhatAButton_55.Name = "WhatAButton"
+WhatAButton_55.Parent = ImageLabel
+WhatAButton_55.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_55.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_55.Position = UDim2.new(0.154511869, 0, 0.540223002, 0)
+WhatAButton_55.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_55.Font = Enum.Font.SourceSans
+WhatAButton_55.Text = "Bytecode Spam"
+WhatAButton_55.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_55.TextScaled = true
+WhatAButton_55.TextSize = 32.000
+WhatAButton_55.TextWrapped = true
+
+WhatAButton_56.Name = "WhatAButton"
+WhatAButton_56.Parent = ImageLabel
+WhatAButton_56.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_56.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_56.Position = UDim2.new(0.284619391, 0, 0.540223002, 0)
+WhatAButton_56.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_56.Font = Enum.Font.SourceSans
+WhatAButton_56.Text = "Smoke All"
+WhatAButton_56.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_56.TextScaled = true
+WhatAButton_56.TextSize = 32.000
+WhatAButton_56.TextWrapped = true
+
+WhatAButton_57.Name = "WhatAButton"
+WhatAButton_57.Parent = ImageLabel
+WhatAButton_57.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_57.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_57.Position = UDim2.new(0.41150111, 0, 0.540223002, 0)
+WhatAButton_57.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_57.Font = Enum.Font.SourceSans
+WhatAButton_57.Text = "Grass Block"
+WhatAButton_57.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_57.TextScaled = true
+WhatAButton_57.TextSize = 32.000
+WhatAButton_57.TextWrapped = true
+
+WhatAButton_58.Name = "WhatAButton"
+WhatAButton_58.Parent = ImageLabel
+WhatAButton_58.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_58.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_58.Position = UDim2.new(0.538382828, 0, 0.540223002, 0)
+WhatAButton_58.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_58.Font = Enum.Font.SourceSans
+WhatAButton_58.Text = "F3x"
+WhatAButton_58.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_58.TextScaled = true
+WhatAButton_58.TextSize = 32.000
+WhatAButton_58.TextWrapped = true
+
+WhatAButton_59.Name = "WhatAButton"
+WhatAButton_59.Parent = ImageLabel
+WhatAButton_59.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_59.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_59.Position = UDim2.new(0.671716154, 0, 0.540223002, 0)
+WhatAButton_59.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_59.Font = Enum.Font.SourceSans
+WhatAButton_59.Text = "RaiUUning boy k**##9 )kKiISkiSiii"
+WhatAButton_59.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_59.TextScaled = true
+WhatAButton_59.TextSize = 32.000
+WhatAButton_59.TextWrapped = true
+
+WhatAButton_60.Name = "WhatAButton"
+WhatAButton_60.Parent = ImageLabel
+WhatAButton_60.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_60.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_60.Position = UDim2.new(0.795372069, 0, 0.540997624, 0)
+WhatAButton_60.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_60.Font = Enum.Font.SourceSans
+WhatAButton_60.Text = "Spinning Skull Sky"
+WhatAButton_60.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_60.TextScaled = true
+WhatAButton_60.TextSize = 32.000
+WhatAButton_60.TextWrapped = true
+
+WhatAButton_61.Name = "WhatAButton"
+WhatAButton_61.Parent = ImageLabel
+WhatAButton_61.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_61.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_61.Position = UDim2.new(0.0287054256, 0, 0.573530555, 0)
+WhatAButton_61.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_61.Font = Enum.Font.SourceSans
+WhatAButton_61.Text = "Dancing Troll Sky"
+WhatAButton_61.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_61.TextScaled = true
+WhatAButton_61.TextSize = 32.000
+WhatAButton_61.TextWrapped = true
+
+WhatAButton_62.Name = "WhatAButton"
+WhatAButton_62.Parent = ImageLabel
+WhatAButton_62.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_62.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_62.Position = UDim2.new(0.153436601, 0, 0.573530555, 0)
+WhatAButton_62.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_62.Font = Enum.Font.SourceSans
+WhatAButton_62.Text = "Make Everything Become Neon"
+WhatAButton_62.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_62.TextScaled = true
+WhatAButton_62.TextSize = 32.000
+WhatAButton_62.TextWrapped = true
+
+WhatAButton_63.Name = "WhatAButton"
+WhatAButton_63.Parent = ImageLabel
+WhatAButton_63.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_63.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_63.Position = UDim2.new(0.284619391, 0, 0.573530555, 0)
+WhatAButton_63.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_63.Font = Enum.Font.SourceSans
+WhatAButton_63.Text = "you are now entering the world of k**pki*d"
+WhatAButton_63.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_63.TextScaled = true
+WhatAButton_63.TextSize = 32.000
+WhatAButton_63.TextWrapped = true
+
+WhatAButton_64.Name = "WhatAButton"
+WhatAButton_64.Parent = ImageLabel
+WhatAButton_64.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_64.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_64.Position = UDim2.new(0.41150111, 0, 0.573530555, 0)
+WhatAButton_64.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_64.Font = Enum.Font.SourceSans
+WhatAButton_64.Text = "White Dex FIXED"
+WhatAButton_64.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_64.TextScaled = true
+WhatAButton_64.TextSize = 32.000
+WhatAButton_64.TextWrapped = true
+
+WhatAButton_65.Name = "WhatAButton"
+WhatAButton_65.Parent = ImageLabel
+WhatAButton_65.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_65.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_65.Position = UDim2.new(0.538382828, 0, 0.572755933, 0)
+WhatAButton_65.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_65.Font = Enum.Font.SourceSans
+WhatAButton_65.Text = "Invert Colors"
+WhatAButton_65.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_65.TextScaled = true
+WhatAButton_65.TextSize = 32.000
+WhatAButton_65.TextWrapped = true
+
+WhatAButton_66.Name = "WhatAButton"
+WhatAButton_66.Parent = ImageLabel
+WhatAButton_66.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_66.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_66.Position = UDim2.new(0.671716154, 0, 0.640920162, 0)
+WhatAButton_66.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_66.Font = Enum.Font.SourceSans
+WhatAButton_66.Text = "X To X-Ray"
+WhatAButton_66.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_66.TextScaled = true
+WhatAButton_66.TextSize = 32.000
+WhatAButton_66.TextWrapped = true
+
+WhatAButton_67.Name = "WhatAButton"
+WhatAButton_67.Parent = ImageLabel
+WhatAButton_67.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_67.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_67.Position = UDim2.new(0.671716154, 0, 0.573530555, 0)
+WhatAButton_67.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_67.Font = Enum.Font.SourceSans
+WhatAButton_67.Text = "Black And White"
+WhatAButton_67.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_67.TextScaled = true
+WhatAButton_67.TextSize = 32.000
+WhatAButton_67.TextWrapped = true
+
+WhatAButton_68.Name = "WhatAButton"
+WhatAButton_68.Parent = ImageLabel
+WhatAButton_68.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_68.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_68.Position = UDim2.new(0.795372069, 0, 0.573530555, 0)
+WhatAButton_68.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_68.Font = Enum.Font.SourceSans
+WhatAButton_68.Text = "No Gravity"
+WhatAButton_68.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_68.TextScaled = true
+WhatAButton_68.TextSize = 32.000
+WhatAButton_68.TextWrapped = true
+
+WhatAButton_69.Name = "WhatAButton"
+WhatAButton_69.Parent = ImageLabel
+WhatAButton_69.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_69.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_69.Position = UDim2.new(0.0287054256, 0, 0.606838048, 0)
+WhatAButton_69.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_69.Font = Enum.Font.SourceSans
+WhatAButton_69.Text = "Gravity"
+WhatAButton_69.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_69.TextScaled = true
+WhatAButton_69.TextSize = 32.000
+WhatAButton_69.TextWrapped = true
+
+WhatAButton_70.Name = "WhatAButton"
+WhatAButton_70.Parent = ImageLabel
+WhatAButton_70.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_70.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_70.Position = UDim2.new(0.154511869, 0, 0.606838048, 0)
+WhatAButton_70.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_70.Font = Enum.Font.SourceSans
+WhatAButton_70.Text = "Water Workspace"
+WhatAButton_70.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_70.TextScaled = true
+WhatAButton_70.TextSize = 32.000
+WhatAButton_70.TextWrapped = true
+
+WhatAButton_71.Name = "WhatAButton"
+WhatAButton_71.Parent = ImageLabel
+WhatAButton_71.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_71.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_71.Position = UDim2.new(0.283544123, 0, 0.606838048, 0)
+WhatAButton_71.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_71.Font = Enum.Font.SourceSans
+WhatAButton_71.Text = "AntiLeave From Old **0pz Map"
+WhatAButton_71.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_71.TextScaled = true
+WhatAButton_71.TextSize = 32.000
+WhatAButton_71.TextWrapped = true
+
+WhatAButton_72.Name = "WhatAButton"
+WhatAButton_72.Parent = ImageLabel
+WhatAButton_72.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_72.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_72.Position = UDim2.new(0.41150111, 0, 0.606838048, 0)
+WhatAButton_72.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_72.Font = Enum.Font.SourceSans
+WhatAButton_72.Text = "Make Everything Become Invisible"
+WhatAButton_72.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_72.TextScaled = true
+WhatAButton_72.TextSize = 32.000
+WhatAButton_72.TextWrapped = true
+
+WhatAButton_73.Name = "WhatAButton"
+WhatAButton_73.Parent = ImageLabel
+WhatAButton_73.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_73.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_73.Position = UDim2.new(0.538382828, 0, 0.606838048, 0)
+WhatAButton_73.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_73.Font = Enum.Font.SourceSans
+WhatAButton_73.Text = "Make Everything Become Visible"
+WhatAButton_73.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_73.TextScaled = true
+WhatAButton_73.TextSize = 32.000
+WhatAButton_73.TextWrapped = true
+
+WhatAButton_74.Name = "WhatAButton"
+WhatAButton_74.Parent = ImageLabel
+WhatAButton_74.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_74.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_74.Position = UDim2.new(0.671716154, 0, 0.606838048, 0)
+WhatAButton_74.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_74.Font = Enum.Font.SourceSans
+WhatAButton_74.Text = "Make Everything Become Reflective"
+WhatAButton_74.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_74.TextScaled = true
+WhatAButton_74.TextSize = 32.000
+WhatAButton_74.TextWrapped = true
+
+WhatAButton_75.Name = "WhatAButton"
+WhatAButton_75.Parent = ImageLabel
+WhatAButton_75.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_75.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_75.Position = UDim2.new(0.795372069, 0, 0.606838048, 0)
+WhatAButton_75.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_75.Font = Enum.Font.SourceSans
+WhatAButton_75.Text = "Make Everything Become Non-Reflective"
+WhatAButton_75.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_75.TextScaled = true
+WhatAButton_75.TextSize = 32.000
+WhatAButton_75.TextWrapped = true
+
+WhatAButton_76.Name = "WhatAButton"
+WhatAButton_76.Parent = ImageLabel
+WhatAButton_76.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_76.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_76.Position = UDim2.new(0.0287054256, 0, 0.640920162, 0)
+WhatAButton_76.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_76.Font = Enum.Font.SourceSans
+WhatAButton_76.Text = "Destroy Everything"
+WhatAButton_76.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_76.TextScaled = true
+WhatAButton_76.TextSize = 32.000
+WhatAButton_76.TextWrapped = true
+
+WhatAButton_77.Name = "WhatAButton"
+WhatAButton_77.Parent = ImageLabel
+WhatAButton_77.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_77.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_77.Position = UDim2.new(0.154511869, 0, 0.640920162, 0)
+WhatAButton_77.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_77.Font = Enum.Font.SourceSans
+WhatAButton_77.Text = "Destroy Models"
+WhatAButton_77.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_77.TextScaled = true
+WhatAButton_77.TextSize = 32.000
+WhatAButton_77.TextWrapped = true
+
+WhatAButton_78.Name = "WhatAButton"
+WhatAButton_78.Parent = ImageLabel
+WhatAButton_78.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_78.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_78.Position = UDim2.new(0.283544123, 0, 0.640920162, 0)
+WhatAButton_78.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_78.Font = Enum.Font.SourceSans
+WhatAButton_78.Text = "Respawn"
+WhatAButton_78.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_78.TextScaled = true
+WhatAButton_78.TextSize = 32.000
+WhatAButton_78.TextWrapped = true
+
+WhatAButton_79.Name = "WhatAButton"
+WhatAButton_79.Parent = ImageLabel
+WhatAButton_79.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_79.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_79.Position = UDim2.new(0.41150111, 0, 0.640920162, 0)
+WhatAButton_79.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_79.Font = Enum.Font.SourceSans
+WhatAButton_79.Text = "Respawn At Same Position"
+WhatAButton_79.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_79.TextScaled = true
+WhatAButton_79.TextSize = 32.000
+WhatAButton_79.TextWrapped = true
+
+WhatAButton_80.Name = "WhatAButton"
+WhatAButton_80.Parent = ImageLabel
+WhatAButton_80.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_80.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_80.Position = UDim2.new(0.536232293, 0, 0.640920162, 0)
+WhatAButton_80.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_80.Font = Enum.Font.SourceSans
+WhatAButton_80.Text = "T0pk3k V5 For textchatservice"
+WhatAButton_80.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_80.TextScaled = true
+WhatAButton_80.TextSize = 32.000
+WhatAButton_80.TextWrapped = true
+
+WhatAButton_81.Name = "WhatAButton"
+WhatAButton_81.Parent = ImageLabel
+WhatAButton_81.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_81.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_81.Position = UDim2.new(0.795372069, 0, 0.640920162, 0)
+WhatAButton_81.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_81.Font = Enum.Font.SourceSans
+WhatAButton_81.Text = "Doge Particalz!11"
+WhatAButton_81.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_81.TextScaled = true
+WhatAButton_81.TextSize = 32.000
+WhatAButton_81.TextWrapped = true
+
+WhatAButton_82.Name = "WhatAButton"
+WhatAButton_82.Parent = ImageLabel
+WhatAButton_82.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_82.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_82.Position = UDim2.new(0.0287054256, 0, 0.673453093, 0)
+WhatAButton_82.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_82.Font = Enum.Font.SourceSans
+WhatAButton_82.Text = "Pepe Particalz!11"
+WhatAButton_82.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_82.TextScaled = true
+WhatAButton_82.TextSize = 32.000
+WhatAButton_82.TextWrapped = true
+
+WhatAButton_83.Name = "WhatAButton"
+WhatAButton_83.Parent = ImageLabel
+WhatAButton_83.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_83.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_83.Position = UDim2.new(0.153436601, 0, 0.673453093, 0)
+WhatAButton_83.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_83.Font = Enum.Font.SourceSans
+WhatAButton_83.Text = "Dancing Skeleton Skybox"
+WhatAButton_83.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_83.TextScaled = true
+WhatAButton_83.TextSize = 32.000
+WhatAButton_83.TextWrapped = true
+
+WhatAButton_84.Name = "WhatAButton"
+WhatAButton_84.Parent = ImageLabel
+WhatAButton_84.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_84.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_84.Position = UDim2.new(0.283544123, 0, 0.673453093, 0)
+WhatAButton_84.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_84.Font = Enum.Font.SourceSans
+WhatAButton_84.Text = "Spongibob Particalz!11"
+WhatAButton_84.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_84.TextScaled = true
+WhatAButton_84.TextSize = 32.000
+WhatAButton_84.TextWrapped = true
+
+WhatAButton_85.Name = "WhatAButton"
+WhatAButton_85.Parent = ImageLabel
+WhatAButton_85.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_85.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_85.Position = UDim2.new(0.41150111, 0, 0.673453093, 0)
+WhatAButton_85.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_85.Font = Enum.Font.SourceSans
+WhatAButton_85.Text = "Become Lukymaxor"
+WhatAButton_85.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_85.TextScaled = true
+WhatAButton_85.TextSize = 32.000
+WhatAButton_85.TextWrapped = true
+
+WhatAButton_86.Name = "WhatAButton"
+WhatAButton_86.Parent = ImageLabel
+WhatAButton_86.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_86.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_86.Position = UDim2.new(0.538382828, 0, 0.673453093, 0)
+WhatAButton_86.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_86.Font = Enum.Font.SourceSans
+WhatAButton_86.Text = "Become shedletsky"
+WhatAButton_86.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_86.TextScaled = true
+WhatAButton_86.TextSize = 32.000
+WhatAButton_86.TextWrapped = true
+
+WhatAButton_87.Name = "WhatAButton"
+WhatAButton_87.Parent = ImageLabel
+WhatAButton_87.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_87.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_87.Position = UDim2.new(0.671716154, 0, 0.673453093, 0)
+WhatAButton_87.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_87.Font = Enum.Font.SourceSans
+WhatAButton_87.Text = "Fake PlayerList"
+WhatAButton_87.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_87.TextScaled = true
+WhatAButton_87.TextSize = 32.000
+WhatAButton_87.TextWrapped = true
+
+WhatAButton_88.Name = "WhatAButton"
+WhatAButton_88.Parent = ImageLabel
+WhatAButton_88.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_88.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_88.Position = UDim2.new(0.795372069, 0, 0.673453093, 0)
+WhatAButton_88.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_88.Font = Enum.Font.SourceSans
+WhatAButton_88.Text = "Add Roblox In PlayerList [ PRESS FAKE PLAYERLIST FIRST ]"
+WhatAButton_88.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_88.TextScaled = true
+WhatAButton_88.TextSize = 32.000
+WhatAButton_88.TextWrapped = true
+
+WhatAButton_89.Name = "WhatAButton"
+WhatAButton_89.Parent = ImageLabel
+WhatAButton_89.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_89.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_89.Position = UDim2.new(0.0287054256, 0, 0.705211401, 0)
+WhatAButton_89.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_89.Font = Enum.Font.SourceSans
+WhatAButton_89.Text = "Break PlayerList"
+WhatAButton_89.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_89.TextScaled = true
+WhatAButton_89.TextSize = 32.000
+WhatAButton_89.TextWrapped = true
+
+WhatAButton_90.Name = "WhatAButton"
+WhatAButton_90.Parent = ImageLabel
+WhatAButton_90.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_90.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_90.Position = UDim2.new(0.154511869, 0, 0.705211401, 0)
+WhatAButton_90.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_90.Font = Enum.Font.SourceSans
+WhatAButton_90.Text = "Break Old Chat"
+WhatAButton_90.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_90.TextScaled = true
+WhatAButton_90.TextSize = 32.000
+WhatAButton_90.TextWrapped = true
+
+WhatAButton_91.Name = "WhatAButton"
+WhatAButton_91.Parent = ImageLabel
+WhatAButton_91.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_91.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_91.Position = UDim2.new(0.283544123, 0, 0.705211401, 0)
+WhatAButton_91.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_91.Font = Enum.Font.SourceSans
+WhatAButton_91.Text = "Break New Chat"
+WhatAButton_91.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_91.TextScaled = true
+WhatAButton_91.TextSize = 32.000
+WhatAButton_91.TextWrapped = true
+
+WhatAButton_92.Name = "WhatAButton"
+WhatAButton_92.Parent = ImageLabel
+WhatAButton_92.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_92.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_92.Position = UDim2.new(0.410425842, 0, 0.705211401, 0)
+WhatAButton_92.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_92.Font = Enum.Font.SourceSans
+WhatAButton_92.Text = "1x1x1x1 Skybox"
+WhatAButton_92.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_92.TextScaled = true
+WhatAButton_92.TextSize = 32.000
+WhatAButton_92.TextWrapped = true
+
+WhatAButton_93.Name = "WhatAButton"
+WhatAButton_93.Parent = ImageLabel
+WhatAButton_93.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_93.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_93.Position = UDim2.new(0.536232293, 0, 0.705211401, 0)
+WhatAButton_93.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_93.Font = Enum.Font.SourceSans
+WhatAButton_93.Text = "c0rruption sky"
+WhatAButton_93.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_93.TextScaled = true
+WhatAButton_93.TextSize = 32.000
+WhatAButton_93.TextWrapped = true
+
+WhatAButton_94.Name = "WhatAButton"
+WhatAButton_94.Parent = ImageLabel
+WhatAButton_94.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_94.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_94.Position = UDim2.new(0.670640886, 0, 0.705211401, 0)
+WhatAButton_94.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_94.Font = Enum.Font.SourceSans
+WhatAButton_94.Text = "Neptunian V"
+WhatAButton_94.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_94.TextScaled = true
+WhatAButton_94.TextSize = 32.000
+WhatAButton_94.TextWrapped = true
+
+WhatAButton_95.Name = "WhatAButton"
+WhatAButton_95.Parent = ImageLabel
+WhatAButton_95.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_95.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_95.Position = UDim2.new(0.795372069, 0, 0.705211341, 0)
+WhatAButton_95.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_95.Font = Enum.Font.SourceSans
+WhatAButton_95.Text = "ROFL"
+WhatAButton_95.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_95.TextScaled = true
+WhatAButton_95.TextSize = 32.000
+WhatAButton_95.TextWrapped = true
+
+WhatAButton_96.Name = "WhatAButton"
+WhatAButton_96.Parent = ImageLabel
+WhatAButton_96.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_96.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_96.Position = UDim2.new(0.0287054256, 0, 0.739293516, 0)
+WhatAButton_96.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_96.Font = Enum.Font.SourceSans
+WhatAButton_96.Text = "Hide localplayer"
+WhatAButton_96.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_96.TextScaled = true
+WhatAButton_96.TextSize = 32.000
+WhatAButton_96.TextWrapped = true
+
+WhatAButton_97.Name = "WhatAButton"
+WhatAButton_97.Parent = ImageLabel
+WhatAButton_97.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_97.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_97.Position = UDim2.new(0.153436601, 0, 0.739293516, 0)
+WhatAButton_97.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_97.Font = Enum.Font.SourceSans
+WhatAButton_97.Text = "Meepcity 4"
+WhatAButton_97.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_97.TextScaled = true
+WhatAButton_97.TextSize = 32.000
+WhatAButton_97.TextWrapped = true
+
+WhatAButton_98.Name = "WhatAButton"
+WhatAButton_98.Parent = ImageLabel
+WhatAButton_98.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_98.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_98.Position = UDim2.new(0.283544123, 0, 0.739293516, 0)
+WhatAButton_98.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_98.Font = Enum.Font.SourceSans
+WhatAButton_98.Text = "TrollFace Particales"
+WhatAButton_98.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_98.TextScaled = true
+WhatAButton_98.TextSize = 32.000
+WhatAButton_98.TextWrapped = true
+
+WhatAButton_99.Name = "WhatAButton"
+WhatAButton_99.Parent = ImageLabel
+WhatAButton_99.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_99.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_99.Position = UDim2.new(0.41150111, 0, 0.739293516, 0)
+WhatAButton_99.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_99.Font = Enum.Font.SourceSans
+WhatAButton_99.Text = "Remove All Hats"
+WhatAButton_99.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_99.TextScaled = true
+WhatAButton_99.TextSize = 32.000
+WhatAButton_99.TextWrapped = true
+
+WhatAButton_100.Name = "WhatAButton"
+WhatAButton_100.Parent = ImageLabel
+WhatAButton_100.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_100.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_100.Position = UDim2.new(0.538382828, 0, 0.739293516, 0)
+WhatAButton_100.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_100.Font = Enum.Font.SourceSans
+WhatAButton_100.Text = "Stummy Guns "
+WhatAButton_100.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_100.TextScaled = true
+WhatAButton_100.TextSize = 32.000
+WhatAButton_100.TextWrapped = true
+
+WhatAButton_101.Name = "WhatAButton"
+WhatAButton_101.Parent = ImageLabel
+WhatAButton_101.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_101.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_101.Position = UDim2.new(0.670640886, 0, 0.739293516, 0)
+WhatAButton_101.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_101.Font = Enum.Font.SourceSans
+WhatAButton_101.Text = "Colorize And Meshify [LOOP]"
+WhatAButton_101.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_101.TextScaled = true
+WhatAButton_101.TextSize = 32.000
+WhatAButton_101.TextWrapped = true
+
+WhatAButton_102.Name = "WhatAButton"
+WhatAButton_102.Parent = ImageLabel
+WhatAButton_102.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_102.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_102.Position = UDim2.new(0.795372069, 0, 0.739293516, 0)
+WhatAButton_102.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_102.Font = Enum.Font.SourceSans
+WhatAButton_102.Text = "Raining Heads"
+WhatAButton_102.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_102.TextScaled = true
+WhatAButton_102.TextSize = 32.000
+WhatAButton_102.TextWrapped = true
+
+WhatAButton_103.Name = "WhatAButton"
+WhatAButton_103.Parent = ImageLabel
+WhatAButton_103.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_103.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_103.Position = UDim2.new(0.0287054256, 0, 0.77337563, 0)
+WhatAButton_103.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_103.Font = Enum.Font.SourceSans
+WhatAButton_103.Text = "TrollFace Particales 2"
+WhatAButton_103.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_103.TextScaled = true
+WhatAButton_103.TextSize = 32.000
+WhatAButton_103.TextWrapped = true
+
+WhatAButton_104.Name = "WhatAButton"
+WhatAButton_104.Parent = ImageLabel
+WhatAButton_104.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_104.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_104.Position = UDim2.new(0.153436601, 0, 0.77337563, 0)
+WhatAButton_104.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_104.Font = Enum.Font.SourceSans
+WhatAButton_104.Text = "Team f*t DESTROYER"
+WhatAButton_104.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_104.TextScaled = true
+WhatAButton_104.TextSize = 32.000
+WhatAButton_104.TextWrapped = true
+
+WhatAButton_105.Name = "WhatAButton"
+WhatAButton_105.Parent = ImageLabel
+WhatAButton_105.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_105.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_105.Position = UDim2.new(0.284619391, 0, 0.77337563, 0)
+WhatAButton_105.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_105.Font = Enum.Font.SourceSans
+WhatAButton_105.Text = "anony particles"
+WhatAButton_105.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_105.TextScaled = true
+WhatAButton_105.TextSize = 32.000
+WhatAButton_105.TextWrapped = true
+
+WhatAButton_106.Name = "WhatAButton"
+WhatAButton_106.Parent = ImageLabel
+WhatAButton_106.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_106.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_106.Position = UDim2.new(0.410425842, 0, 0.77337563, 0)
+WhatAButton_106.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_106.Font = Enum.Font.SourceSans
+WhatAButton_106.Text = "Classic avatar"
+WhatAButton_106.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_106.TextScaled = true
+WhatAButton_106.TextSize = 32.000
+WhatAButton_106.TextWrapped = true
+
+WhatAButton_107.Name = "WhatAButton"
+WhatAButton_107.Parent = ImageLabel
+WhatAButton_107.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_107.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_107.Position = UDim2.new(0.538382828, 0, 0.77337563, 0)
+WhatAButton_107.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_107.Font = Enum.Font.SourceSans
+WhatAButton_107.Text = "RC7 (ss)"
+WhatAButton_107.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_107.TextScaled = true
+WhatAButton_107.TextSize = 32.000
+WhatAButton_107.TextWrapped = true
+
+WhatAButton_108.Name = "WhatAButton"
+WhatAButton_108.Parent = ImageLabel
+WhatAButton_108.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_108.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_108.Position = UDim2.new(0.670640886, 0, 0.77337563, 0)
+WhatAButton_108.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_108.Font = Enum.Font.SourceSans
+WhatAButton_108.Text = "TeamF*t Popups"
+WhatAButton_108.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_108.TextScaled = true
+WhatAButton_108.TextSize = 32.000
+WhatAButton_108.TextWrapped = true
+
+WhatAButton_109.Name = "WhatAButton"
+WhatAButton_109.Parent = ImageLabel
+WhatAButton_109.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_109.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_109.Position = UDim2.new(0.795372069, 0, 0.77337563, 0)
+WhatAButton_109.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_109.Font = Enum.Font.SourceSans
+WhatAButton_109.Text = "Ad PopUps"
+WhatAButton_109.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_109.TextScaled = true
+WhatAButton_109.TextSize = 32.000
+WhatAButton_109.TextWrapped = true
+
+WhatAButton_110.Name = "WhatAButton"
+WhatAButton_110.Parent = ImageLabel
+WhatAButton_110.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_110.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_110.Position = UDim2.new(0.0287054256, 0, 0.809781551, 0)
+WhatAButton_110.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_110.Font = Enum.Font.SourceSans
+WhatAButton_110.Text = "funi hamsta sky"
+WhatAButton_110.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_110.TextScaled = true
+WhatAButton_110.TextSize = 32.000
+WhatAButton_110.TextWrapped = true
+
+WhatAButton_111.Name = "WhatAButton"
+WhatAButton_111.Parent = ImageLabel
+WhatAButton_111.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_111.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_111.Position = UDim2.new(0.165264562, 0, 0.94223702, 0)
+WhatAButton_111.Size = UDim2.new(0, 767, 0, 33)
+WhatAButton_111.Font = Enum.Font.SourceSans
+WhatAButton_111.Text = "coffee shop"
+WhatAButton_111.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_111.TextScaled = true
+WhatAButton_111.TextSize = 32.000
+WhatAButton_111.TextWrapped = true
+
+WhatAButton_112.Name = "WhatAButton"
+WhatAButton_112.Parent = ImageLabel
+WhatAButton_112.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_112.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_112.Position = UDim2.new(0.153436601, 0, 0.809781551, 0)
+WhatAButton_112.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_112.Font = Enum.Font.SourceSans
+WhatAButton_112.Text = "k**pa popups"
+WhatAButton_112.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_112.TextScaled = true
+WhatAButton_112.TextSize = 32.000
+WhatAButton_112.TextWrapped = true
+
+WhatAButton_113.Name = "WhatAButton"
+WhatAButton_113.Parent = ImageLabel
+WhatAButton_113.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_113.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_113.Position = UDim2.new(0.284619391, 0, 0.809781551, 0)
+WhatAButton_113.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_113.Font = Enum.Font.SourceSans
+WhatAButton_113.Text = "Toadroast Remake"
+WhatAButton_113.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_113.TextScaled = true
+WhatAButton_113.TextSize = 32.000
+WhatAButton_113.TextWrapped = true
+
+WhatAButton_114.Name = "WhatAButton"
+WhatAButton_114.Parent = ImageLabel
+WhatAButton_114.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_114.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_114.Position = UDim2.new(0.410425842, 0, 0.810556114, 0)
+WhatAButton_114.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_114.Font = Enum.Font.SourceSans
+WhatAButton_114.Text = "Kaax Toadroast"
+WhatAButton_114.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_114.TextScaled = true
+WhatAButton_114.TextSize = 32.000
+WhatAButton_114.TextWrapped = true
+
+WhatAButton_115.Name = "WhatAButton"
+WhatAButton_115.Parent = ImageLabel
+WhatAButton_115.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_115.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_115.Position = UDim2.new(0.538382828, 0, 0.809781551, 0)
+WhatAButton_115.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_115.Font = Enum.Font.SourceSans
+WhatAButton_115.Text = "TeamF*t Decal"
+WhatAButton_115.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_115.TextScaled = true
+WhatAButton_115.TextSize = 32.000
+WhatAButton_115.TextWrapped = true
+
+WhatAButton_116.Name = "WhatAButton"
+WhatAButton_116.Parent = ImageLabel
+WhatAButton_116.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_116.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_116.Position = UDim2.new(0.670640886, 0, 0.810556114, 0)
+WhatAButton_116.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_116.Font = Enum.Font.SourceSans
+WhatAButton_116.Text = "TeamF*t SkyBox"
+WhatAButton_116.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_116.TextScaled = true
+WhatAButton_116.TextSize = 32.000
+WhatAButton_116.TextWrapped = true
+
+WhatAButton_117.Name = "WhatAButton"
+WhatAButton_117.Parent = ImageLabel
+WhatAButton_117.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_117.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_117.Position = UDim2.new(0.795372069, 0, 0.810556114, 0)
+WhatAButton_117.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_117.Font = Enum.Font.SourceSans
+WhatAButton_117.Text = "TeamF*t Jumpscare"
+WhatAButton_117.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_117.TextScaled = true
+WhatAButton_117.TextSize = 32.000
+WhatAButton_117.TextWrapped = true
+
+WhatAButton_118.Name = "WhatAButton"
+WhatAButton_118.Parent = ImageLabel
+WhatAButton_118.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_118.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_118.Position = UDim2.new(0.0287054256, 0, 0.843863666, 0)
+WhatAButton_118.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_118.Font = Enum.Font.SourceSans
+WhatAButton_118.Text = "Delete Ad PopUps"
+WhatAButton_118.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_118.TextScaled = true
+WhatAButton_118.TextSize = 32.000
+WhatAButton_118.TextWrapped = true
+
+WhatAButton_119.Name = "WhatAButton"
+WhatAButton_119.Parent = ImageLabel
+WhatAButton_119.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_119.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_119.Position = UDim2.new(0.154511869, 0, 0.843863666, 0)
+WhatAButton_119.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_119.Font = Enum.Font.SourceSans
+WhatAButton_119.Text = "Pink Guns"
+WhatAButton_119.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_119.TextScaled = true
+WhatAButton_119.TextSize = 32.000
+WhatAButton_119.TextWrapped = true
+
+WhatAButton_120.Name = "WhatAButton"
+WhatAButton_120.Parent = ImageLabel
+WhatAButton_120.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_120.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_120.Position = UDim2.new(0.283544123, 0, 0.843863666, 0)
+WhatAButton_120.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_120.Font = Enum.Font.SourceSans
+WhatAButton_120.Text = "Op Guns"
+WhatAButton_120.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_120.TextScaled = true
+WhatAButton_120.TextSize = 32.000
+WhatAButton_120.TextWrapped = true
+
+WhatAButton_121.Name = "WhatAButton"
+WhatAButton_121.Parent = ImageLabel
+WhatAButton_121.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_121.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_121.Position = UDim2.new(0.409350574, 0, 0.843863666, 0)
+WhatAButton_121.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_121.Font = Enum.Font.SourceSans
+WhatAButton_121.Text = "New John Doe"
+WhatAButton_121.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_121.TextScaled = true
+WhatAButton_121.TextSize = 32.000
+WhatAButton_121.TextWrapped = true
+
+WhatAButton_122.Name = "WhatAButton"
+WhatAButton_122.Parent = ImageLabel
+WhatAButton_122.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_122.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_122.Position = UDim2.new(0.53730756, 0, 0.843863666, 0)
+WhatAButton_122.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_122.Font = Enum.Font.SourceSans
+WhatAButton_122.Text = "rat sky"
+WhatAButton_122.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_122.TextScaled = true
+WhatAButton_122.TextSize = 32.000
+WhatAButton_122.TextWrapped = true
+
+WhatAButton_123.Name = "WhatAButton"
+WhatAButton_123.Parent = ImageLabel
+WhatAButton_123.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_123.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_123.Position = UDim2.new(0.66849035, 0, 0.843863666, 0)
+WhatAButton_123.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_123.Font = Enum.Font.SourceSans
+WhatAButton_123.Text = "Raining  Sparkles"
+WhatAButton_123.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_123.TextScaled = true
+WhatAButton_123.TextSize = 32.000
+WhatAButton_123.TextWrapped = true
+
+WhatAButton_124.Name = "WhatAButton"
+WhatAButton_124.Parent = ImageLabel
+WhatAButton_124.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_124.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_124.Position = UDim2.new(0.795372069, 0, 0.843863666, 0)
+WhatAButton_124.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_124.Font = Enum.Font.SourceSans
+WhatAButton_124.Text = "Raining Smoke"
+WhatAButton_124.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_124.TextScaled = true
+WhatAButton_124.TextSize = 32.000
+WhatAButton_124.TextWrapped = true
+
+WhatAButton_125.Name = "WhatAButton"
+WhatAButton_125.Parent = ImageLabel
+WhatAButton_125.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_125.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_125.Position = UDim2.new(0.0287054256, 0, 0.880269527, 0)
+WhatAButton_125.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_125.Font = Enum.Font.SourceSans
+WhatAButton_125.Text = "Cleetus"
+WhatAButton_125.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_125.TextScaled = true
+WhatAButton_125.TextSize = 32.000
+WhatAButton_125.TextWrapped = true
+
+WhatAButton_126.Name = "WhatAButton"
+WhatAButton_126.Parent = ImageLabel
+WhatAButton_126.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WhatAButton_126.BorderColor3 = Color3.fromRGB(0, 85, 0)
+WhatAButton_126.Position = UDim2.new(0.154511869, 0, 0.880269527, 0)
+WhatAButton_126.Size = UDim2.new(0, 110, 0, 33)
+WhatAButton_126.Font = Enum.Font.SourceSans
+WhatAButton_126.Text = "Cleetus JampScare"
+WhatAButton_126.TextColor3 = Color3.fromRGB(255, 255, 255)
+WhatAButton_126.TextScaled = true
+WhatAButton_126.TextSize = 32.000
+WhatAButton_126.TextWrapped = true
+
+TextLabel_4.Parent = MainFrame
+TextLabel_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.BackgroundTransparency = 1.000
+TextLabel_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.Position = UDim2.new(0.927919984, 0, 0.00465116277, 0)
+TextLabel_4.Size = UDim2.new(0, 68, 0, 34)
+TextLabel_4.Font = Enum.Font.SourceSans
+TextLabel_4.Text = "18V"
+TextLabel_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.TextScaled = true
+TextLabel_4.TextSize = 14.000
+TextLabel_4.TextWrapped = true
+
+TextLabel_5.Parent = MainFrame
+TextLabel_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.BackgroundTransparency = 1.000
+TextLabel_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.Position = UDim2.new(0.22815536, 0, 0.0395700857, 0)
+TextLabel_5.Size = UDim2.new(0, 424, 0, 26)
+TextLabel_5.Font = Enum.Font.SourceSans
+TextLabel_5.Text = "UI by k00pkidd"
+TextLabel_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.TextScaled = true
+TextLabel_5.TextSize = 14.000
+TextLabel_5.TextWrapped = true
+
+VgzvDqz.Name = "VgzvDqz"
+VgzvDqz.Parent = MainFrame
+VgzvDqz.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+VgzvDqz.BorderColor3 = Color3.fromRGB(0, 85, 0)
+VgzvDqz.Position = UDim2.new(0.0275950599, 0, 0.0372093022, 0)
+VgzvDqz.Size = UDim2.new(0, 263, 0, 24)
+VgzvDqz.ClearTextOnFocus = false
+VgzvDqz.Font = Enum.Font.SourceSans
+VgzvDqz.MultiLine = true
+VgzvDqz.PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+VgzvDqz.PlaceholderText = "Search..."
+VgzvDqz.Text = ""
+VgzvDqz.TextColor3 = Color3.fromRGB(255, 255, 255)
+VgzvDqz.TextScaled = true
+VgzvDqz.TextSize = 14.000
+VgzvDqz.TextWrapped = true
+
+PasswordFrame.Name = "PasswordFrame"
+PasswordFrame.Parent = ScreenGui
+PasswordFrame.BackgroundColor3 = Color3.fromRGB(75, 75, 75)
+PasswordFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+PasswordFrame.BorderSizePixel = 0
+PasswordFrame.Position = UDim2.new(0.357448369, 0, 0.31030944, 0)
+PasswordFrame.Size = UDim2.new(0, 375, 0, 234)
+
+Pass.Name = "Pass"
+Pass.Parent = PasswordFrame
+Pass.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Pass.BorderColor3 = Color3.fromRGB(255, 255, 255)
+Pass.BorderSizePixel = 3
+Pass.Position = UDim2.new(0.190945312, 0, 0.210969329, 0)
+Pass.Size = UDim2.new(0, 243, 0, 50)
+Pass.Font = Enum.Font.SourceSans
+Pass.Text = ""
+Pass.TextColor3 = Color3.fromRGB(0, 0, 0)
+Pass.TextScaled = true
+Pass.TextSize = 14.000
+Pass.TextWrapped = true
+
+UICorner.Parent = Pass
+
+TextButton_2.Parent = PasswordFrame
+TextButton_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_2.BorderColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_2.BorderSizePixel = 3
+TextButton_2.Position = UDim2.new(0.247563958, 0, 0.614959836, 0)
+TextButton_2.Size = UDim2.new(0, 200, 0, 50)
+TextButton_2.Font = Enum.Font.SourceSans
+TextButton_2.Text = "Enter"
+TextButton_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.TextScaled = true
+TextButton_2.TextSize = 14.000
+TextButton_2.TextWrapped = true
+
+UICorner_2.Parent = TextButton_2
+
+UICorner_3.Parent = PasswordFrame
+
+TextLabel_6.Parent = PasswordFrame
+TextLabel_6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_6.BackgroundTransparency = 1.000
+TextLabel_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_6.BorderSizePixel = 0
+TextLabel_6.Size = UDim2.new(0, 375, 0, 27)
+TextLabel_6.Font = Enum.Font.SourceSans
+TextLabel_6.Text = "Dreamybull  V18 Password Frame"
+TextLabel_6.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_6.TextScaled = true
+TextLabel_6.TextSize = 14.000
+TextLabel_6.TextWrapped = true
+
+TextLabel_7.Parent = PasswordFrame
+TextLabel_7.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_7.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_7.BorderSizePixel = 0
+TextLabel_7.Position = UDim2.new(0.218257651, 0, 0.465171099, 0)
+TextLabel_7.Size = UDim2.new(0, 222, 0, 16)
+TextLabel_7.Font = Enum.Font.SourceSans
+TextLabel_7.Text = "Login Â¬Pass Is DreamÂ¬"
+TextLabel_7.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_7.TextScaled = true
+TextLabel_7.TextSize = 14.000
+TextLabel_7.TextWrapped = true
+
+-- Scripts:
+
+local function CDHY_fake_script() -- MainFrame.Smooth GUI Dragging 
+	local script = Instance.new('LocalScript', MainFrame)
+
+	local UserInputService = game:GetService("UserInputService")
+	local runService = (game:GetService("RunService"));
+	
+	local gui = script.Parent
+	
+	local dragging
+	local dragInput
+	local dragStart
+	local startPos
+	
+	function Lerp(a, b, m)
+		return a + (b - a) * m
+	end;
+	
+	local lastMousePos
+	local lastGoalPos
+	local DRAG_SPEED = (8); -- // The speed of the UI darg.
+	function Update(dt)
+		if not (startPos) then return end;
+		if not (dragging) and (lastGoalPos) then
+			gui.Position = UDim2.new(startPos.X.Scale, Lerp(gui.Position.X.Offset, lastGoalPos.X.Offset, dt * DRAG_SPEED), startPos.Y.Scale, Lerp(gui.Position.Y.Offset, lastGoalPos.Y.Offset, dt * DRAG_SPEED))
+			return 
+		end;
+	
+		local delta = (lastMousePos - UserInputService:GetMouseLocation())
+		local xGoal = (startPos.X.Offset - delta.X);
+		local yGoal = (startPos.Y.Offset - delta.Y);
+		lastGoalPos = UDim2.new(startPos.X.Scale, xGoal, startPos.Y.Scale, yGoal)
+		gui.Position = UDim2.new(startPos.X.Scale, Lerp(gui.Position.X.Offset, xGoal, dt * DRAG_SPEED), startPos.Y.Scale, Lerp(gui.Position.Y.Offset, yGoal, dt * DRAG_SPEED))
+	end;
+	
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+			lastMousePos = UserInputService:GetMouseLocation()
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	runService.Heartbeat:Connect(Update)
+end
+coroutine.wrap(CDHY_fake_script)()
+local function GXNOUN_fake_script() -- VgzvDqz.NqecnUetkrv 
+	local script = Instance.new('LocalScript', VgzvDqz)
+
+	local focused = false
+	local uis = game:GetService("UserInputService")
+	
+	script.Parent.Focused:Connect(function()
+		focused = true
+	end)
+	
+	script.Parent.FocusLost:Connect(function()
+		focused = false
+	end)
+	
+	uis.InputBegan:Connect(function(input)
+		if focused and input.KeyCode == Enum.KeyCode.Return then
+			script.Parent.Text = script.Parent.Text:sub(1,string.len(script.Parent.Text)-1)
+			script.Parent:ReleaseFocus()
+		end
+	end)
+	
+	function Update()
+		local e = script.Parent.Parent.ScrollingFrame:GetChildren()
+		for i,v in pairs(e) do
+			local f = v:FindFirstChild("Categories")
+			if v:IsA("TextButton") then
+				if not string.find(string.lower(v.Text), string.lower(script.Parent.Text)) then
+					v.Visible = false
+				elseif string.find(string.lower(v.Text), string.lower(script.Parent.Text)) then
+					v.Visible = true
+				end
+			end
+		end
+	end
+	
+	script.Parent.Changed:Connect(Update)
+end
+coroutine.wrap(GXNOUN_fake_script)()
+local function TATXYU_fake_script() -- TextButton_2.LocalScript 
+	local script = Instance.new('LocalScript', TextButton_2)
+
+	local pass = script.Parent.Parent.Pass
+	local gui = script.Parent.Parent.Parent.MainFrame
+	local passwordframe = script.Parent.Parent
+	
+	
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		if pass.Text == "Dream"
+			then
+			wait(0.5)
+			passwordframe.Visible = false
+			gui.Visible = true
+		else
+			-- kick:(error occured please retry!")
+			game.Players.LocalPlayer:kick("pass is Dream")
+		end
+	end)
+end
+coroutine.wrap(TATXYU_fake_script)()

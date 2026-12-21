@@ -1,0 +1,413 @@
+local p = game.Players.LocalPlayer
+local g = Instance.new("ScreenGui", p:WaitForChild("PlayerGui"))
+g.Name = "EpikFaceV2"
+
+local f = Instance.new("Frame", g)
+f.Size = UDim2.new(0, 430, 0, 208)
+f.Position = UDim2.new(0, 120, 0, 2)
+f.BackgroundColor3 = Color3.fromRGB(255,255,255)
+
+local UIS = game:GetService("UserInputService")
+local dragging = false
+local dragStart, startPos
+
+f.InputBegan:Connect(function(i)
+	if i.UserInputType == Enum.UserInputType.MouseButton1
+	or i.UserInputType == Enum.UserInputType.Touch then
+		dragging = true
+		dragStart = i.Position
+		startPos = f.Position
+	end
+end)
+
+f.InputEnded:Connect(function(i)
+	if i.UserInputType == Enum.UserInputType.MouseButton1
+	or i.UserInputType == Enum.UserInputType.Touch then
+		dragging = false
+	end
+end)
+
+UIS.InputChanged:Connect(function(i)
+	if dragging and (i.UserInputType == Enum.UserInputType.MouseMovement
+	or i.UserInputType == Enum.UserInputType.Touch) then
+		local delta = i.Position - dragStart
+		f.Position = UDim2.new(
+			startPos.X.Scale, startPos.X.Offset + delta.X,
+			startPos.Y.Scale, startPos.Y.Offset + delta.Y
+		)
+	end
+end)
+
+local title = Instance.new("TextLabel", f)
+title.Size = UDim2.new(0, 426, 0, 20)
+title.Position = UDim2.new(0, 2, 0, 2)
+title.BackgroundTransparency = 1
+title.TextXAlignment = Enum.TextXAlignment.Left
+title.TextColor3 = Color3.fromRGB(0,0,0)
+title.Text = "Project Epik Face v2 by R0van_exploiter"
+
+local box = Instance.new("TextBox", f)
+box.Size = UDim2.new(0, 328, 0, 132)
+box.Position = UDim2.new(0, 20, 0, 26)
+box.BackgroundColor3 = Color3.fromRGB(255,255,255)
+box.TextColor3 = Color3.fromRGB(0,0,0)
+box.TextXAlignment = Enum.TextXAlignment.Left
+box.TextYAlignment = Enum.TextYAlignment.Top
+box.ClearTextOnFocus = false
+box.Text = ""
+
+local execute = Instance.new("TextButton", f)
+execute.Size = UDim2.new(0, 64, 0, 26)
+execute.Position = UDim2.new(0, 20, 0, 166)
+execute.BackgroundColor3 = Color3.fromRGB(255,255,255)
+execute.TextColor3 = Color3.fromRGB(0,0,0)
+execute.Text = "Execute"
+
+local clear = Instance.new("TextButton", f)
+clear.Size = UDim2.new(0, 64, 0, 26)
+clear.Position = UDim2.new(0, 92, 0, 166)
+clear.BackgroundColor3 = Color3.fromRGB(255,255,255)
+clear.TextColor3 = Color3.fromRGB(0,0,0)
+clear.Text = "Clear"
+
+local r6 = Instance.new("TextButton", f)
+r6.Size = UDim2.new(0, 64, 0, 26)
+r6.Position = UDim2.new(0, 164, 0, 166)
+r6.BackgroundColor3 = Color3.fromRGB(255,255,255)
+r6.TextColor3 = Color3.fromRGB(0,0,0)
+r6.Text = "R6"
+
+local logo = Instance.new("TextButton", f)
+logo.Size = UDim2.new(0, 64, 0, 26)
+logo.Position = UDim2.new(0, 236, 0, 166)
+logo.BackgroundColor3 = Color3.fromRGB(255,255,255)
+logo.TextColor3 = Color3.fromRGB(0,0,0)
+logo.Text = "Logo"
+
+local hub = Instance.new("Frame", f)
+hub.Size = UDim2.new(0, 64, 0, 176)
+hub.Position = UDim2.new(0, 356, 0, 14)
+hub.BackgroundColor3 = Color3.fromRGB(255,255,255)
+
+local spp = Instance.new("TextButton", hub)
+spp.Size = UDim2.new(0, 64, 0, 20)
+spp.Position = UDim2.new(0, 0, 0, 0)
+spp.BackgroundColor3 = Color3.fromRGB(255,255,255)
+spp.TextColor3 = Color3.fromRGB(0,0,0)
+spp.Text = "ssp.text"
+
+local cad = Instance.new("TextButton", hub)
+cad.Size = UDim2.new(0, 64, 0, 20)
+cad.Position = UDim2.new(0, 0, 0, 20)
+cad.BackgroundColor3 = Color3.fromRGB(255,255,255)
+cad.TextColor3 = Color3.fromRGB(0,0,0)
+cad.Text = "caducus.text"
+
+local gon = Instance.new("TextButton", hub)
+gon.Size = UDim2.new(0, 64, 0, 20)
+gon.Position = UDim2.new(0, 0, 0, 40)
+gon.BackgroundColor3 = Color3.fromRGB(255,255,255)
+gon.TextColor3 = Color3.fromRGB(0,0,0)
+gon.Text = "goner.text"
+
+local soul = Instance.new("TextButton", hub)
+soul.Size = UDim2.new(0, 64, 0, 20)
+soul.Position = UDim2.new(0, 0, 0, 60)
+soul.BackgroundColor3 = Color3.fromRGB(255,255,255)
+soul.TextColor3 = Color3.fromRGB(0,0,0)
+soul.Text = "soul ss.txt"
+
+local ful = Instance.new("TextButton", hub)
+ful.Size = UDim2.new(0, 64, 0, 20)
+ful.Position = UDim2.new(0, 0, 0, 80)
+ful.BackgroundColor3 = Color3.fromRGB(255,255,255)
+ful.TextColor3 = Color3.fromRGB(0,0,0)
+ful.Text = "fluxus.txt"
+
+local c00l = Instance.new("TextButton", hub)
+c00l.Size = UDim2.new(0, 64, 0, 20)
+c00l.Position = UDim2.new(0, 0, 0,100)
+c00l.BackgroundColor3 = Color3.fromRGB(255,255,255)
+c00l.TextColor3 = Color3.fromRGB(0,0,0)
+c00l.Text = "c00lgui.txt"
+
+local hand = Instance.new("TextButton", hub)
+hand.Size = UDim2.new(0, 64, 0, 20)
+hand.Position = UDim2.new(0, 0, 0, 152)
+hand.BackgroundColor3 = Color3.fromRGB(255,255,255)
+hand.TextColor3 = Color3.fromRGB(0,0,0)
+hand.Text = "hand.txt"
+
+local rc7 = Instance.new("TextButton", hub)
+rc7.Size = UDim2.new(0, 64, 0, 20)
+rc7.Position = UDim2.new(0, 0, 0, 115)
+rc7.BackgroundColor3 = Color3.fromRGB(255,255,255)
+rc7.TextColor3 = Color3.fromRGB(0,0,0)
+rc7.Text = "rc7.txt"
+
+execute.MouseButton1Click:Connect(function()
+    local code = box.Text
+
+    if code and code ~= "" then
+        local success, err = pcall(function()
+            loadstring(code)()
+        end)
+
+        if not success then
+            warn("Error executing code:", err)
+        end
+    end
+end)
+
+clear.MouseButton1Click:Connect(function()
+    box.Text = ""
+end)
+
+r6.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/sunday102711-bit/E00KIDD-r6-by-me/refs/heads/main/R6%20Real"))()
+end)
+
+logo.MouseButton1Click:Connect(function()
+    local gui = Instance.new("ScreenGui")
+gui.Name = "support mobile"
+gui.Parent = game.CoreGui
+
+local Frame = Instance.new("Frame")
+Frame.Size = UDim2.new(0.1, 0, 0.0, 00)
+Frame.Position = UDim2.new(0.0, 0, 0.0, 0)
+Frame.BackgroundColor3 = Color3.new(1, 1, 1)
+Frame.BorderColor3 = Color3.new(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Active = true
+Frame.BackgroundTransparency = 0
+Frame.Draggable = true
+Frame.Parent = gui
+
+local ImageLabel = Instance.new("ImageLabel")
+ImageLabel.Size = UDim2.new(0.9, 53, 0.9, 36)
+ImageLabel.Position = UDim2.new(0.0, 0, 0.0, 0)
+ImageLabel.BackgroundColor3 = Color3.new(0, 0, 0)
+ImageLabel.ImageColor3 = Color3.new(1, 1, 1)
+ImageLabel.Image = "rbxassetid://"
+ImageLabel.ImageTransparency = 0
+ImageLabel.Parent = Frame
+
+ImageLabel.BackgroundTransparency = 1
+
+local TextBox = Instance.new("TextBox")
+TextBox.Size = UDim2.new(0.7, 29, 0.5, 19)
+TextBox.Position = UDim2.new(0.0, 23, 0.1, 15)
+TextBox.BackgroundColor3 = Color3.new(0, 0, 0)
+TextBox.BorderColor3 = Color3.new(0, 0, 0)
+TextBox.BorderSizePixel = 0
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.new(0, 0, 0)
+TextBox.BackgroundTransparency = 1
+TextBox.Font = Enum.Font.Code
+TextBox.TextSize = 15
+TextBox.Parent = Frame
+TextBox.TextYAlignment = Enum.TextYAlignment.Top
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+TextBox.ClearTextOnFocus = failed
+TextBox.MultiLine = true
+TextBox.TextWrapped = true
+
+local Output = Instance.new("TextBox")
+Output.Size = UDim2.new(0.5, 31, 0.2, 16)
+Output.Position = UDim2.new(0.2, 19, 0.7, 5)
+Output.BackgroundColor3 = Color3.new(0, 0, 0)
+Output.BorderColor3 = Color3.new(0, 0, 0)
+Output.BorderSizePixel = 0
+Output.Text = ""
+Output.TextColor3 = Color3.new(0, 0, 0)
+Output.BackgroundTransparency = 1
+Output.Font = Enum.Font.Code
+Output.TextSize = 15
+Output.Parent = Frame
+Output.TextYAlignment = Enum.TextYAlignment.Top
+Output.TextXAlignment = Enum.TextXAlignment.Left
+Output.ClearTextOnFocus = failed
+Output.MultiLine = true
+Output.TextWrapped = true
+
+local exe = Instance.new("TextButton")
+exe.Size = UDim2.new(0.2, 4, 0.0, 22)
+exe.Position = UDim2.new(0.0, 8, 0.7, 5)
+exe.BackgroundColor3 = Color3.new(0, 0, 0)
+exe.BorderColor3 = Color3.new(0, 0, 0)
+exe.BorderSizePixel = 0
+exe.Text = ""
+exe.BackgroundTransparency = 1
+exe.TextColor3 = Color3.new(255, 255, 255)
+exe.Font = Enum.Font.Code
+exe.Parent = Frame
+exe.MouseButton1Click:Connect(function()
+assert(loadstring(TextBox.Text))()
+end)
+
+local clea = Instance.new("TextButton")
+clea.Size = UDim2.new(0.2, 4, 0.0, 22)
+clea.Position = UDim2.new(0.0, 8, 0.8, 0)
+clea.BackgroundColor3 = Color3.new(0, 0, 0)
+clea.BorderColor3 = Color3.new(0, 0, 0)
+clea.BorderSizePixel = 0
+clea.Text = ""
+clea.BackgroundTransparency = 1
+clea.TextColor3 = Color3.new(255, 255, 255)
+clea.Font = Enum.Font.Code
+clea.Parent = Frame
+clea.MouseButton1Click:Connect(function()
+TextBox.Text = ""
+end)
+
+local Fileide = Instance.new("TextButton")
+Fileide.Size = UDim2.new(0.2, 4, 0.0, 22)
+Fileide.Position = UDim2.new(0.0, 8, 0.8, 28)
+Fileide.BackgroundColor3 = Color3.new(0, 0, 0)
+Fileide.BorderColor3 = Color3.new(0, 0, 0)
+Fileide.BorderSizePixel = 0
+Fileide.Text = ""
+Fileide.BackgroundTransparency = 1
+Fileide.TextColor3 = Color3.new(255, 255, 255)
+Fileide.Font = Enum.Font.Code
+Fileide.Parent = Frame
+Fileide.MouseButton1Click:Connect(function()
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "file"
+gui.Parent = game.CoreGui
+
+local file = Instance.new("Frame")
+file.Size = UDim2.new(0.7, 0, 0.9, 59)
+file.Position = UDim2.new(0.2, 0, 0.0, 0)
+file.BackgroundColor3 = Color3.new(1, 1, 1)
+file.BorderColor3 = Color3.new(0, 0, 0)
+file.BorderSizePixel = 0
+file.Active = true
+file.BackgroundTransparency = 1
+file.Draggable = true
+file.Parent = gui
+
+local file1 = Instance.new("ImageLabel")
+file1.Size = UDim2.new(0.9, 53, 0.9, 35)
+file1.Position = UDim2.new(0.0, 0, 0.0, 0)
+file1.BackgroundColor3 = Color3.new(0, 0, 0)
+file1.ImageColor3 = Color3.new(1, 1, 1)
+file1.Image = "rbxassetid://"
+file1.ImageTransparency = 0
+file1.Parent = file
+
+file1.BackgroundTransparency = 1
+
+local bir = Instance.new("TextButton")
+bir.Size = UDim2.new(0.0, 0, 0.0, 00)
+bir.Position = UDim2.new(0.1, 49, 0.8, 24)
+bir.BackgroundColor3 = Color3.new(0, 0, 0)
+bir.BorderColor3 = Color3.new(0, 0, 0)
+bir.BorderSizePixel = 0
+bir.Text = ""
+bir.BackgroundTransparency = 1
+bir.TextColor3 = Color3.new(255, 255, 255)
+bir.Font = Enum.Font.Code
+bir.Parent = file
+bir.MouseButton1Click:Connect(function()
+ TextBox.Text = "loadstring(game:HttpGet('https://raw.githubusercontent.com/ryand56/Scripts/refs/heads/Scripts/Wings.txt'))()"
+file:Remove()
+end)
+
+local Xfile = Instance.new("TextButton")
+Xfile.Size = UDim2.new(0.0, 00, 0.0, 00)
+Xfile.Position = UDim2.new(0.9, 28, 0.0, 0)
+Xfile.BackgroundColor3 = Color3.new(0, 0, 0)
+Xfile.BorderColor3 = Color3.new(0, 0, 0)
+Xfile.BorderSizePixel = 0
+Xfile.Text = ""
+Xfile.BackgroundTransparency = 1
+Xfile.TextColor3 = Color3.new(255, 255, 255)
+Xfile.Font = Enum.Font.Code
+Xfile.Parent = file
+Xfile.MouseButton1Click:Connect(function()
+file:Remove()
+end)
+end)
+
+local X = Instance.new("TextButton")
+X.Size = UDim2.new(0.0, 29, 0.0, 25)
+X.Position = UDim2.new(0.9, 19, 0.0, 0)
+X.BackgroundColor3 = Color3.new(0, 1, 0)
+X.BorderColor3 = Color3.new(0, 0, 0)
+X.BorderSizePixel = 0
+X.Text = ""
+X.BackgroundTransparency = 1
+X.TextColor3 = Color3.new(255, 255, 255)
+X.Font = Enum.Font.Code
+X.Parent = Frame
+X.MouseButton1Click:Connect(function()
+Frame:Remove()
+end)
+
+local Orbit = Instance.new("ImageLabel")
+
+local ImageLel = Instance.new("ImageLabel")
+ImageLel.Size = UDim2.new(0.1, 19, 0.3, 0)
+ImageLel.Position = UDim2.new(-0.127000004, 0, 0.407999992, 0)
+ImageLel.BackgroundColor3 = Color3.new(0, 0, 0)
+ImageLel.ImageColor3 = Color3.new(1, 1, 1)
+ImageLel.Image = "rbxassetid://11084241313"
+ImageLel.ImageTransparency = 0
+ImageLel.Parent = gui
+
+ImageLel.BackgroundTransparency = 1
+
+Orbit.Size = UDim2.new(0.1, 39, 0.3, 19)
+Orbit.Position = UDim2.new(-0.127000004, 0, 0.407999992, 0)
+Orbit.BackgroundColor3 = Color3.new(0, 0, 0)
+Orbit.ImageColor3 = Color3.new(1, 1, 1)
+Orbit.Image = "rbxassetid://139019879823094"
+Orbit.ImageTransparency = 0
+Orbit.Parent = gui
+
+Orbit.BackgroundTransparency = 1
+
+ImageLel:TweenPosition(UDim2.new(0.458, 0, 0.408, 0), "Out", "Linear", 0.4, false)
+Orbit:TweenPosition(UDim2.new(0.446, 0, 0.379, 0), "Out", "Linear", 0.4, false)
+wait(3)
+Orbit:TweenPosition(UDim2.new(0.00, 0, 0.59,  0), "Out", "Sine", 0.7, false)
+ImageLel:TweenPosition(UDim2.new(0.00, 10, 0.62, 0), "Out", "Sine", 0.7, false)
+
+while wait() do
+Orbit.Rotation = Orbit.Rotation + 1
+end
+end)
+
+spp.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://pastefy.app/t2gUwfXy/raw",true))()
+end)
+
+cad.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/CADUCUS%20(FIXED)"))()
+end)
+
+gon.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/My-Converts/refs/heads/main/Goner.lua"))()
+end)
+
+soul.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://pastebin.com/raw/adceDwMv"))()
+end)
+
+ful.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://pastefy.app/egXQ8zhz/raw"))()
+end)
+
+c00l.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-C00lgui-reborn-NOT-MINE-58498"))()
+end)
+
+hand.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/hand"))()
+end)
+
+rc7.MouseButton1Click:Connect(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/CoreGui/Scripts/main/RC7"))()
+end)
