@@ -1,0 +1,4132 @@
+
+local function notify(Title, Text) Text = Text or "desaku" Title = Title or "text" con = "rbxthumb://type=Asset&id=82978264396917&w=420&h=420" Duration = 10
+    game:GetService("StarterGui"):SetCore("SendNotification", { Title = Title; Text = Text; Duration = Duration; Icon = con; })
+end
+notify("Sended!", "Hello Converter/ZXConverter was here")
+local LMG2L = {};
+local hiddenParent = gethui()
+--local rbxmssetid = getcustomasset 
+local FuckingName = [[ ����[0zcaf]����]]
+LMG2L["PLer_1"] = Instance.new("ScreenGui", hiddenParent);
+LMG2L["PLer_1"]["Name"] = FuckingName
+LMG2L["PLer_1"].ScreenInsets = Enum.ScreenInsets.None
+LMG2L["PLer_1"].ResetOnSpawn = false
+
+-- Players.gavinRGB2.PlayerGui.PLer.TextButton
+LMG2L["TextButton_2"] = Instance.new("TextButton", LMG2L["PLer_1"]);
+LMG2L["TextButton_2"]["TextWrapped"] = true;
+LMG2L["TextButton_2"]["BorderSizePixel"] = 2;
+LMG2L["TextButton_2"]["TextScaled"] = true;
+LMG2L["TextButton_2"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextButton_2"]["BackgroundColor3"] = Color3.fromRGB(116, 116, 116);
+LMG2L["TextButton_2"]["FontFace"] = Font.new([[rbxasset://fonts/families/Inconsolata.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["TextButton_2"]["AnchorPoint"] = Vector2.new(0, 1);
+LMG2L["TextButton_2"]["Size"] = UDim2.new(0, 32, 0, 36);
+LMG2L["TextButton_2"]["Text"] = [[<]];
+LMG2L["TextButton_2"]["Position"] = UDim2.new(0, 6, 0, 44);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.TextButton.TextLa
+LMG2L["TextLa_3"] = Instance.new("TextLabel", LMG2L["TextButton_2"]);
+LMG2L["TextLa_3"]["TextWrapped"] = true;
+LMG2L["TextLa_3"]["BorderSizePixel"] = 0;
+LMG2L["TextLa_3"]["TextScaled"] = true;
+LMG2L["TextLa_3"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLa_3"]["Size"] = UDim2.new(0, 94, 0, 20);
+LMG2L["TextLa_3"]["Text"] = [[『  c.t.l  』Convert smth To Luau]];
+LMG2L["TextLa_3"]["Name"] = [[TextLa]];
+LMG2L["TextLa_3"]["Position"] = UDim2.new(0, -2, 0, 40);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame
+LMG2L["Frame_4"] = Instance.new("Frame", LMG2L["PLer_1"]);
+LMG2L["Frame_4"]["BorderSizePixel"] = 4;
+LMG2L["Frame_4"].Visible = false
+LMG2L["Frame_4"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Frame_4"]["Size"] = UDim2.new(0, 550, 0, 272);
+LMG2L["Frame_4"]["Position"] = UDim2.new(0, 146, 0, 10);
+LMG2L["Frame_4"]["BorderColor3"] = Color3.fromRGB(46, 88, 199);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.close
+LMG2L["close_5"] = Instance.new("TextButton", LMG2L["PLer_1"]);
+LMG2L["close_5"]["TextWrapped"] = true;
+LMG2L["close_5"]["TextStrokeTransparency"] = 0;
+LMG2L["close_5"]["BorderSizePixel"] = 0;
+LMG2L["close_5"]["TextScaled"] = true;
+LMG2L["close_5"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["close_5"]["BackgroundColor3"] = Color3.fromRGB(255, 17, 90);
+LMG2L["close_5"]["Size"] = UDim2.new(0, 40, 0, 44);
+LMG2L["close_5"]["Text"] = [[x]];
+LMG2L["close_5"]["Name"] = [[close]];
+LMG2L["close_5"]["Position"] = UDim2.new(0, 6, 0, 116);
+LMG2L["close_5"].MouseButton1Click:Connect(function()	
+       LMG2L["PLer_1"]:Destroy()
+end)	
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.close.UICorner
+LMG2L["UICorner_6"] = Instance.new("UICorner", LMG2L["close_5"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.close.LocalScript
+LMG2L["LocalScript_7"] = Instance.new("LocalScript", LMG2L["close_5"]);
+
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.close.UIStroke
+LMG2L["UIStroke_9"] = Instance.new("UIStroke", LMG2L["close_5"]);
+LMG2L["UIStroke_9"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.VBOX
+LMG2L["VBOX_a"] = Instance.new("TextBox", LMG2L["Frame_4"]);
+LMG2L["VBOX_a"]["Name"] = [[VBOX]];
+LMG2L["VBOX_a"]["BorderSizePixel"] = 2;
+LMG2L["VBOX_a"]["TextWrapped"] = true;
+LMG2L["VBOX_a"]["TextScaled"] = true;
+LMG2L["VBOX_a"]["BackgroundColor3"] = Color3.fromRGB(255, 248, 245);
+LMG2L["VBOX_a"]["PlaceholderText"] = [[Your Id or your name hare]];
+LMG2L["VBOX_a"]["Size"] = UDim2.new(0, 110, 0, 26);
+LMG2L["VBOX_a"]["Position"] = UDim2.new(0, 114, 0, 4);
+LMG2L["VBOX_a"]["Text"] = [[]];
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Copy
+LMG2L["Copy_b"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["Copy_b"]["TextWrapped"] = true;
+LMG2L["Copy_b"]["TextStrokeTransparency"] = 0;
+LMG2L["Copy_b"]["BorderSizePixel"] = 0;
+LMG2L["Copy_b"]["TextScaled"] = true;
+LMG2L["Copy_b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Copy_b"]["BackgroundColor3"] = Color3.fromRGB(86, 255, 34);
+LMG2L["Copy_b"]["Size"] = UDim2.new(0, 158, 0, 32);
+LMG2L["Copy_b"]["Text"] = [[Copy source]];
+LMG2L["Copy_b"]["Name"] = [[Copy]];
+LMG2L["Copy_b"]["Position"] = UDim2.new(0, 388, 0, 236);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Copy.UICorner
+LMG2L["UICorner_c"] = Instance.new("UICorner", LMG2L["Copy_b"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Copy.UIStroke
+LMG2L["UIStroke_d"] = Instance.new("UIStroke", LMG2L["Copy_b"]);
+LMG2L["UIStroke_d"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Safe
+LMG2L["Safe_e"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["Safe_e"]["TextWrapped"] = true;
+LMG2L["Safe_e"]["TextStrokeTransparency"] = 0;
+LMG2L["Safe_e"]["BorderSizePixel"] = 0;
+LMG2L["Safe_e"]["TextScaled"] = true;
+LMG2L["Safe_e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Safe_e"]["BackgroundColor3"] = Color3.fromRGB(45, 133, 18);
+LMG2L["Safe_e"]["Size"] = UDim2.new(0, 156, 0, 16);
+LMG2L["Safe_e"]["Text"] = [[Copy To File]];
+LMG2L["Safe_e"]["Name"] = [[Safe]];
+LMG2L["Safe_e"]["Position"] = UDim2.new(0, 390, 0, 278);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Safe.UICorner
+LMG2L["UICorner_f"] = Instance.new("UICorner", LMG2L["Safe_e"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Safe.UIStroke
+LMG2L["UIStroke_10"] = Instance.new("UIStroke", LMG2L["Safe_e"]);
+LMG2L["UIStroke_10"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs
+LMG2L["ScriptHubs_11"] = Instance.new("ScrollingFrame", LMG2L["Frame_4"]);
+LMG2L["ScriptHubs_11"]["Visible"] = false;
+LMG2L["ScriptHubs_11"]["BorderSizePixel"] = 0;
+LMG2L["ScriptHubs_11"]["BackgroundColor3"] = Color3.fromRGB(49, 49, 49);
+LMG2L["ScriptHubs_11"]["Size"] = UDim2.new(0, 178, 0, 264);
+LMG2L["ScriptHubs_11"]["Position"] = UDim2.new(0, 564, 0, -2);
+LMG2L["ScriptHubs_11"]["Name"] = [[ScriptHubs]];
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy
+LMG2L["spy_12"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["spy_12"]["TextWrapped"] = true;
+LMG2L["spy_12"]["TextStrokeTransparency"] = 0;
+LMG2L["spy_12"]["BorderSizePixel"] = 0;
+LMG2L["spy_12"]["TextScaled"] = true;
+LMG2L["spy_12"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["spy_12"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["spy_12"]["Size"] = UDim2.new(0, 150, 0, 24);
+LMG2L["spy_12"]["Text"] = [[RemoteSpy]];
+LMG2L["spy_12"]["Name"] = [[spy]];
+LMG2L["spy_12"]["Position"] = UDim2.new(0, 12, 0, 230);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy.UICorner
+LMG2L["UICorner_13"] = Instance.new("UICorner", LMG2L["spy_12"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy.UIStroke
+LMG2L["UIStroke_14"] = Instance.new("UIStroke", LMG2L["spy_12"]);
+LMG2L["UIStroke_14"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Dek
+LMG2L["Dek_15"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["Dek_15"]["TextWrapped"] = true;
+LMG2L["Dek_15"]["TextStrokeTransparency"] = 0;
+LMG2L["Dek_15"]["BorderSizePixel"] = 0;
+LMG2L["Dek_15"]["TextScaled"] = true;
+LMG2L["Dek_15"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Dek_15"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["Dek_15"]["Size"] = UDim2.new(0, 40, 0, 36);
+LMG2L["Dek_15"]["Text"] = [[Dex]];
+LMG2L["Dek_15"]["Name"] = [[Dek]];
+LMG2L["Dek_15"]["Position"] = UDim2.new(0, 126, 0, 12);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Dek.UICorner
+LMG2L["UICorner_16"] = Instance.new("UICorner", LMG2L["Dek_15"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Dek.UIStroke
+LMG2L["UIStroke_17"] = Instance.new("UIStroke", LMG2L["Dek_15"]);
+LMG2L["UIStroke_17"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6
+LMG2L["R6_18"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["R6_18"]["TextWrapped"] = true;
+LMG2L["R6_18"]["TextStrokeTransparency"] = 0;
+LMG2L["R6_18"]["BorderSizePixel"] = 0;
+LMG2L["R6_18"]["TextScaled"] = true;
+LMG2L["R6_18"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["R6_18"]["BackgroundColor3"] = Color3.fromRGB(255, 140, 255);
+LMG2L["R6_18"]["Size"] = UDim2.new(0, 42, 0, 36);
+LMG2L["R6_18"]["Text"] = [[CONSOLE]];
+LMG2L["R6_18"]["Name"] = [[R6]];
+LMG2L["R6_18"]["Position"] = UDim2.new(0, 128, 0, 62);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6.UICorner
+LMG2L["UICorner_19"] = Instance.new("UICorner", LMG2L["R6_18"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6.UIStroke
+LMG2L["UIStroke_1a"] = Instance.new("UIStroke", LMG2L["R6_18"]);
+LMG2L["UIStroke_1a"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly
+LMG2L["Fly_1b"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["Fly_1b"]["TextWrapped"] = true;
+LMG2L["Fly_1b"]["TextStrokeTransparency"] = 0;
+LMG2L["Fly_1b"]["BorderSizePixel"] = 0;
+LMG2L["Fly_1b"]["TextScaled"] = true;
+LMG2L["Fly_1b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Fly_1b"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["Fly_1b"]["Size"] = UDim2.new(0, 72, 0, 42);
+LMG2L["Fly_1b"]["Text"] = [[gavindR Hub(v) ]];
+LMG2L["Fly_1b"]["Name"] = [[Fly]];
+LMG2L["Fly_1b"]["Position"] = UDim2.new(0, 14, 0, 108);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly.UICorner
+LMG2L["UICorner_1c"] = Instance.new("UICorner", LMG2L["Fly_1b"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly.UIStroke
+LMG2L["UIStroke_1d"] = Instance.new("UIStroke", LMG2L["Fly_1b"]);
+LMG2L["UIStroke_1d"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly
+LMG2L["Fly_1e"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["Fly_1e"]["TextWrapped"] = true;
+LMG2L["Fly_1e"]["TextStrokeTransparency"] = 0;
+LMG2L["Fly_1e"]["BorderSizePixel"] = 0;
+LMG2L["Fly_1e"]["TextScaled"] = true;
+LMG2L["Fly_1e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Fly_1e"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["Fly_1e"]["Size"] = UDim2.new(0, 152, 0, 24);
+LMG2L["Fly_1e"]["Text"] = [[fly]];
+LMG2L["Fly_1e"]["Name"] = [[Fly]];
+LMG2L["Fly_1e"]["Position"] = UDim2.new(0, 12, 0, 160);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly.UICorner
+LMG2L["UICorner_1f"] = Instance.new("UICorner", LMG2L["Fly_1e"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.Fly.UIStroke
+LMG2L["UIStroke_20"] = Instance.new("UIStroke", LMG2L["Fly_1e"]);
+LMG2L["UIStroke_20"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.UICorner
+LMG2L["UICorner_21"] = Instance.new("UICorner", LMG2L["ScriptHubs_11"]);
+LMG2L["UICorner_21"]["CornerRadius"] = UDim.new(0, 14);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.RE
+LMG2L["RE_22"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["RE_22"]["TextWrapped"] = true;
+LMG2L["RE_22"]["TextStrokeTransparency"] = 0;
+LMG2L["RE_22"]["BorderSizePixel"] = 0;
+LMG2L["RE_22"]["TextScaled"] = true;
+LMG2L["RE_22"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["RE_22"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["RE_22"]["Size"] = UDim2.new(0, 38, 0, 36);
+LMG2L["RE_22"]["Text"] = [[RES]];
+LMG2L["RE_22"]["Name"] = [[RE]];
+LMG2L["RE_22"]["Position"] = UDim2.new(0, 16, 0, 12);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.RE.UICorner
+LMG2L["UICorner_23"] = Instance.new("UICorner", LMG2L["RE_22"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.RE.UIStroke
+LMG2L["UIStroke_24"] = Instance.new("UIStroke", LMG2L["RE_22"]);
+LMG2L["UIStroke_24"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.TextLabel
+LMG2L["TextLabel_25"] = Instance.new("TextLabel", LMG2L["ScriptHubs_11"]);
+LMG2L["TextLabel_25"]["TextWrapped"] = true;
+LMG2L["TextLabel_25"]["BorderSizePixel"] = 2;
+LMG2L["TextLabel_25"]["TextScaled"] = true;
+LMG2L["TextLabel_25"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_25"]["TextColor3"] = Color3.fromRGB(123, 218, 242);
+LMG2L["TextLabel_25"]["BackgroundTransparency"] = 1;
+LMG2L["TextLabel_25"]["Size"] = UDim2.new(0, 144, 0, 20);
+LMG2L["TextLabel_25"]["BorderColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["TextLabel_25"]["Text"] = [[Scripts]];
+LMG2L["TextLabel_25"]["Position"] = UDim2.new(0, 18, 0, 8);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6
+LMG2L["R6_26"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["R6_26"]["TextWrapped"] = true;
+LMG2L["R6_26"]["TextStrokeTransparency"] = 0;
+LMG2L["R6_26"]["BorderSizePixel"] = 0;
+LMG2L["R6_26"]["TextScaled"] = true;
+LMG2L["R6_26"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["R6_26"]["BackgroundColor3"] = Color3.fromRGB(255, 140, 255);
+LMG2L["R6_26"]["Size"] = UDim2.new(0, 38, 0, 36);
+LMG2L["R6_26"]["Text"] = [[Rejoin]];
+LMG2L["R6_26"]["Name"] = [[R6]];
+LMG2L["R6_26"]["Position"] = UDim2.new(0, 16, 0, 62);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6.UICorner
+LMG2L["UICorner_27"] = Instance.new("UICorner", LMG2L["R6_26"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.R6.UIStroke
+LMG2L["UIStroke_28"] = Instance.new("UIStroke", LMG2L["R6_26"]);
+LMG2L["UIStroke_28"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy
+LMG2L["spy_29"] = Instance.new("TextButton", LMG2L["ScriptHubs_11"]);
+LMG2L["spy_29"]["TextWrapped"] = true;
+LMG2L["spy_29"]["TextStrokeTransparency"] = 0;
+LMG2L["spy_29"]["BorderSizePixel"] = 0;
+LMG2L["spy_29"]["TextScaled"] = true;
+LMG2L["spy_29"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["spy_29"]["BackgroundColor3"] = Color3.fromRGB(80, 80, 80);
+LMG2L["spy_29"]["Size"] = UDim2.new(0, 152, 0, 24);
+LMG2L["spy_29"]["Text"] = [[require obfuscator]];
+LMG2L["spy_29"]["Name"] = [[spy]];
+LMG2L["spy_29"]["Position"] = UDim2.new(0, 10, 0, 194);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy.UICorner
+LMG2L["UICorner_2a"] = Instance.new("UICorner", LMG2L["spy_29"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScriptHubs.spy.UIStroke
+LMG2L["UIStroke_2b"] = Instance.new("UIStroke", LMG2L["spy_29"]);
+LMG2L["UIStroke_2b"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.mode
+LMG2L["mode_2c"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["mode_2c"]["TextWrapped"] = true;
+LMG2L["mode_2c"]["TextStrokeTransparency"] = 0;
+LMG2L["mode_2c"]["BorderSizePixel"] = 0;
+LMG2L["mode_2c"]["TextScaled"] = true;
+LMG2L["mode_2c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["mode_2c"]["BackgroundColor3"] = Color3.fromRGB(255, 206, 46);
+LMG2L["mode_2c"]["Size"] = UDim2.new(0, 156, 0, 30);
+LMG2L["mode_2c"]["Text"] = [[Mode :IsUseLua]];
+LMG2L["mode_2c"]["Name"] = [[mode]];
+LMG2L["mode_2c"]["Position"] = UDim2.new(0, 384, 0, 4);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.mode.UICorner
+LMG2L["UICorner_2d"] = Instance.new("UICorner", LMG2L["mode_2c"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.mode.UIStroke
+LMG2L["UIStroke_2e"] = Instance.new("UIStroke", LMG2L["mode_2c"]);
+LMG2L["UIStroke_2e"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Clear
+LMG2L["Clear_2f"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["Clear_2f"]["TextWrapped"] = true;
+LMG2L["Clear_2f"]["TextStrokeTransparency"] = 0;
+LMG2L["Clear_2f"]["BorderSizePixel"] = 0;
+LMG2L["Clear_2f"]["TextScaled"] = true;
+LMG2L["Clear_2f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Clear_2f"]["BackgroundColor3"] = Color3.fromRGB(0, 205, 255);
+LMG2L["Clear_2f"]["Size"] = UDim2.new(0, 180, 0, 28);
+LMG2L["Clear_2f"]["Text"] = [[Clear Box]];
+LMG2L["Clear_2f"]["Name"] = [[Clear]];
+LMG2L["Clear_2f"]["Position"] = UDim2.new(0, 26, 0, 236);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Clear.UICorner
+LMG2L["UICorner_30"] = Instance.new("UICorner", LMG2L["Clear_2f"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Clear.UIStroke
+LMG2L["UIStroke_31"] = Instance.new("UIStroke", LMG2L["Clear_2f"]);
+LMG2L["UIStroke_31"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Script
+LMG2L["Script_32"] = Instance.new("LocalScript", LMG2L["Frame_4"]);
+LMG2L["Script_32"]["Name"] = [[Script]];
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.CONVERT
+LMG2L["CONVERT_33"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["CONVERT_33"]["TextWrapped"] = true;
+LMG2L["CONVERT_33"]["TextStrokeTransparency"] = 0;
+LMG2L["CONVERT_33"]["BorderSizePixel"] = 0;
+LMG2L["CONVERT_33"]["TextScaled"] = true;
+LMG2L["CONVERT_33"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["CONVERT_33"]["BackgroundColor3"] = Color3.fromRGB(255, 206, 46);
+LMG2L["CONVERT_33"]["Size"] = UDim2.new(0, 98, 0, 32);
+LMG2L["CONVERT_33"]["Text"] = [[Convert]];
+LMG2L["CONVERT_33"]["Name"] = [[CONVERT]];
+LMG2L["CONVERT_33"]["Position"] = UDim2.new(0, 6, 0, 2);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.CONVERT.UICorner
+LMG2L["UICorner_34"] = Instance.new("UICorner", LMG2L["CONVERT_33"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.CONVERT.UIStroke
+LMG2L["UIStroke_35"] = Instance.new("UIStroke", LMG2L["CONVERT_33"]);
+LMG2L["UIStroke_35"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.script hub
+LMG2L["script hub_36"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["script hub_36"]["TextWrapped"] = true;
+LMG2L["script hub_36"]["TextStrokeTransparency"] = 0;
+LMG2L["script hub_36"]["BorderSizePixel"] = 0;
+LMG2L["script hub_36"]["TextScaled"] = true;
+LMG2L["script hub_36"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["script hub_36"]["BackgroundColor3"] = Color3.fromRGB(255, 206, 46);
+LMG2L["script hub_36"]["Size"] = UDim2.new(0, 122, 0, 30);
+LMG2L["script hub_36"]["Text"] = [[Script Hub]];
+LMG2L["script hub_36"]["Name"] = [[script hub]];
+LMG2L["script hub_36"]["Position"] = UDim2.new(0, 240, 0, 4);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.script hub.UICorner
+LMG2L["UICorner_37"] = Instance.new("UICorner", LMG2L["script hub_36"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.script hub.LocalScript
+LMG2L["LocalScript_38"] = Instance.new("LocalScript", LMG2L["script hub_36"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.script hub.UIStroke
+LMG2L["UIStroke_39"] = Instance.new("UIStroke", LMG2L["script hub_36"]);
+LMG2L["UIStroke_39"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.UIDragDetector
+LMG2L["UIDragDetector_3a"] = Instance.new("UIDragDetector", LMG2L["Frame_4"]);
+LMG2L["UIDragDetector_3a"]["DragUDim2"] = UDim2.new(0, -43, 0, -1);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Scaled
+LMG2L["Scaled_3b"] = Instance.new("TextLabel", LMG2L["Frame_4"]);
+LMG2L["Scaled_3b"]["TextWrapped"] = true;
+LMG2L["Scaled_3b"]["TextStrokeTransparency"] = 0;
+LMG2L["Scaled_3b"]["ZIndex"] = 3;
+LMG2L["Scaled_3b"]["BorderSizePixel"] = 0;
+LMG2L["Scaled_3b"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+LMG2L["Scaled_3b"]["TextStrokeColor3"] = Color3.fromRGB(55, 55, 55);
+LMG2L["Scaled_3b"]["TextScaled"] = true;
+LMG2L["Scaled_3b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Scaled_3b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Scaled_3b"]["Size"] = UDim2.new(0, 380, 0, 18);
+LMG2L["Scaled_3b"]["Text"] = [[Made By @gavinrgb27(go to tiktok ang follow the account!!,and get the script]];
+LMG2L["Scaled_3b"]["Name"] = [[Scaled]];
+LMG2L["Scaled_3b"]["Position"] = UDim2.new(0, 32, 0, 212);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Scaled.LocalScript
+LMG2L["LocalScript_3c"] = Instance.new("LocalScript", LMG2L["Scaled_3b"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.UIGradient
+LMG2L["UIGradient_3d"] = Instance.new("UIGradient", LMG2L["Frame_4"]);
+LMG2L["UIGradient_3d"]["Rotation"] = -99;
+LMG2L["UIGradient_3d"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(152, 152, 152)),ColorSequenceKeypoint.new(0.025, Color3.fromRGB(152, 152, 152)),ColorSequenceKeypoint.new(0.798, Color3.fromRGB(255, 255, 255)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(152, 152, 152))};
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.exec
+LMG2L["exec_3e"] = Instance.new("TextButton", LMG2L["Frame_4"]);
+LMG2L["exec_3e"]["TextWrapped"] = true;
+LMG2L["exec_3e"]["TextStrokeTransparency"] = 0;
+LMG2L["exec_3e"]["BorderSizePixel"] = 0;
+LMG2L["exec_3e"]["TextScaled"] = true;
+LMG2L["exec_3e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["exec_3e"]["BackgroundColor3"] = Color3.fromRGB(255, 30, 11);
+LMG2L["exec_3e"]["Size"] = UDim2.new(0, 158, 0, 30);
+LMG2L["exec_3e"]["Text"] = [[Execute ]];
+LMG2L["exec_3e"]["Name"] = [[exec]];
+LMG2L["exec_3e"]["Position"] = UDim2.new(0, 218, 0, 236);
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.exec.UICorner
+LMG2L["UICorner_3f"] = Instance.new("UICorner", LMG2L["exec_3e"]);
+
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.exec.UIStroke
+LMG2L["UIStroke_40"] = Instance.new("UIStroke", LMG2L["exec_3e"]);
+LMG2L["UIStroke_40"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScrollingFrame
+LMG2L["ScrollingFrame_41"] = Instance.new("ScrollingFrame", LMG2L["Frame_4"]);
+LMG2L["ScrollingFrame_41"]["BorderSizePixel"] = 0;
+LMG2L["ScrollingFrame_41"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["ScrollingFrame_41"]["Size"] = UDim2.new(0, 550, 0, 196);
+LMG2L["ScrollingFrame_41"]["Position"] = UDim2.new(0, 6, 0, 36);
+LMG2L["ScrollingFrame_41"]["BackgroundTransparency"] = 1;
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScrollingFrame.instance_output
+LMG2L["instance_output_42"] = Instance.new("TextBox", LMG2L["ScrollingFrame_41"]);
+LMG2L["instance_output_42"]["Visible"] = false;
+LMG2L["instance_output_42"]["Name"] = [[instance_output]];
+LMG2L["instance_output_42"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+LMG2L["instance_output_42"]["BorderSizePixel"] = 3;
+LMG2L["instance_output_42"]["TextWrapped"] = true;
+LMG2L["instance_output_42"]["TextSize"] = 19;
+LMG2L["instance_output_42"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+LMG2L["instance_output_42"]["BackgroundColor3"] = Color3.fromRGB(192, 213, 195);
+LMG2L["instance_output_42"]["ClearTextOnFocus"] = false;
+LMG2L["instance_output_42"]["ClipsDescendants"] = true;
+LMG2L["instance_output_42"]["Size"] = UDim2.new(0, 506, 0, 188);
+LMG2L["instance_output_42"]["Position"] = UDim2.new(0, 28, 0, 4);
+LMG2L["instance_output_42"]["Text"] = [[]];
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScrollingFrame.output
+LMG2L["output_43"] = Instance.new("TextBox", LMG2L["ScrollingFrame_41"]);
+LMG2L["output_43"]["Name"] = [[output]];
+LMG2L["output_43"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+LMG2L["output_43"]["BorderSizePixel"] = 3;
+LMG2L["output_43"]["TextWrapped"] = true;
+LMG2L["output_43"]["TextSize"] = 19;
+LMG2L["output_43"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+LMG2L["output_43"]["BackgroundColor3"] = Color3.fromRGB(192, 213, 195);
+LMG2L["output_43"]["ClearTextOnFocus"] = false;
+LMG2L["output_43"]["ClipsDescendants"] = true;
+LMG2L["output_43"]["Size"] = UDim2.new(0, 506, 0, 188);
+LMG2L["output_43"]["Position"] = UDim2.new(0, 26, 0, 6);
+LMG2L["output_43"]["Text"] = [[]];
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.ScrollingFrame.TextLabel
+LMG2L["TextLabel_44"] = Instance.new("TextLabel", LMG2L["ScrollingFrame_41"]);
+LMG2L["TextLabel_44"]["TextWrapped"] = true;
+LMG2L["TextLabel_44"]["BorderSizePixel"] = 0;
+LMG2L["TextLabel_44"]["TextSize"] = 19;
+LMG2L["TextLabel_44"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+LMG2L["TextLabel_44"]["BackgroundColor3"] = Color3.fromRGB(149, 149, 149);
+LMG2L["TextLabel_44"]["TextColor3"] = Color3.fromRGB(75, 75, 75);
+LMG2L["TextLabel_44"]["Size"] = UDim2.new(0, 18, 0, 194);
+LMG2L["TextLabel_44"]["Text"] = [[1]];
+LMG2L["TextLabel_44"]["Position"] = UDim2.new(0, 4, 0, 4);
+
+	local script = LMG2L["Script_32"];
+	local gui = LMG2L["PLer_1"]	 
+	local toggle = LMG2L["TextButton_2"]	
+	local Frame = LMG2L["Frame_4"]	
+	toggle.MouseButton1Click:Connect(function()	
+	    Frame.Visible = not Frame.Visible	
+	    if Frame.Visible then	
+	    toggle.Text = '<'	
+	     else	
+	    toggle.Text = '>'	
+	     end	
+	end)	
+	local Scrol = LMG2L["ScrollingFrame_41"]	
+	local ins = LMG2L["instance_output_42"]	
+	local output = LMG2L["output_43"]	
+
+local buffer = {}
+
+local function add(txt)
+	table.insert(buffer, tostring(txt))
+end
+
+local bufferFake = {}
+
+local function addFake(...)
+	local t = {}
+
+	for _, v in ipairs({...}) do
+		table.insert(t, tostring(v))
+	end
+
+	table.insert(bufferFake, table.concat(t, " ") .. "\n")
+end
+
+	function CrashInfo(assetName)	
+		local code = table.concat(bufferFake)	
+	
+		if code == "" then	
+			warn("No code to save")	
+			return	
+		end	
+	
+		local folder = ".Roblox Client info"	
+		local assetName = assetName
+	
+		pcall(function()	
+			if fhfh0zCaf and fhfh0zCaf.Name then	
+				assetName = fhfh0zCaf.Name	
+			end	
+		end)	
+	
+		assetName = assetName:gsub("%W+", "_")	
+	
+		local filename = folder.."/crashed.dot_"..assetName.."_"..os.time()..".lua"	
+	
+		if makefolder and not isfolder(folder) then	
+			makefolder(folder)	
+		end	
+	
+		if writefile then	
+			writefile(filename, code)	
+	--		copyFile.Text = "Saved!"	
+		end	
+	     print(code)
+
+		task.wait(1.5)	
+	--	copyFile.Text = "Copy To File"	
+	end	
+
+ins.TextWrapped = false
+ins.MultiLine = true
+ins.TextYAlignment = Enum.TextYAlignment.Top
+ins.TextXAlignment = Enum.TextXAlignment.Left
+ins.ClearTextOnFocus = false
+
+output.TextWrapped = false
+output.MultiLine = true
+output.TextYAlignment = Enum.TextYAlignment.Top
+output.TextXAlignment = Enum.TextXAlignment.Left
+output.ClearTextOnFocus = false
+
+Scrol.CanvasSize = UDim2.new(0,0,0,0)
+Scrol.AutomaticCanvasSize = Enum.AutomaticSize.Y
+Scrol.ScrollingDirection = Enum.ScrollingDirection.Y
+Scrol.ScrollBarThickness = 6
+
+	local line = LMG2L["TextLabel_44"]	
+	local mode = LMG2L["mode_2c"]	
+	local idk = LMG2L["VBOX_a"]	
+	local convert = LMG2L["CONVERT_33"]	
+	local exec = LMG2L["exec_3e"]	
+
+   --ocal script = LMG2L["LocalScript_38"];
+	local scriptHubFrame = Frame:WaitForChild("ScriptHubs")	
+
+	local r6 = LMG2L["R6_26"]	
+   local r15 = LMG2L["R6_18"]	
+	local clear = LMG2L["Clear_2f"]	
+
+	r6.MouseButton1Click:Connect(function()	
+           game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId, game.JobId, game:GetService("Players").LocalPlayer)
+	end)	
+pcall(function()
+              addFake("a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z 0zzz ")
+              addFake("---------- aaaaaaaa ------------ ")
+
+local HttpService = game:GetService("HttpService")
+
+local success, result = pcall(function()
+    local data = game:HttpGet(
+        "https://games.roblox.com/v1/games/multiget-place-details?placeIds=" .. game.PlaceId
+    )
+    return HttpService:JSONDecode(data)
+end)
+
+if success and result and result[1] then
+    local info = result[1]
+
+    addFake("Game Name   :", info.name)
+    addFake("PlaceId     :", game.PlaceId)
+    addFake("UniverseId  :", info.universeId)
+    addFake("Creator     :", info.builder)
+    addFake("Description :", info.description)
+    addFake("Max Players :", info.maxPlayers)
+    addFake("Created     :", info.created)
+    addFake("Updated     :", info.updated)
+
+else
+    warn("Failed.")
+end
+
+addFake("GameId         :", game.GameId)
+addFake("JobId          :", game.JobId)
+addFake("CreatorId      :", game.CreatorId)
+addFake("PrivateServerId:", game.PrivateServerId)
+addFake("PrivateServerOwnerId:", game.PrivateServerOwnerId)
+addFake("Workspace.Gravity:", workspace.Gravity)
+addFake("Players Online :", #game:GetService("Players"):GetPlayers())
+
+local lp = game:GetService("Players").LocalPlayer
+if lp then addFake("LocalPlayer    :", lp.Name) addFake("UserId         :", lp.UserId) addFake("DisplayName    :", lp.DisplayName) addFake("AccountAge     :", lp.AccountAge)
+
+end
+addFake("Executor Time  :", os.date("%Y-%m-%d %H:%M:%S"))
+
+addFake("--------------- ????????????? ")
+addFake("Version        :", version())
+addFake("FPS Cap        :", getfpscap and getfpscap() or "N/A")
+addFake("Memory (MB)    :", math.floor(collectgarbage("count") / 1024))
+addFake("Ping           :", game:GetService("Stats").Network.ServerStatsItem["Data Ping"]:GetValueString())
+
+local Players = game:GetService("Players")
+for _, plr in ipairs(Players:GetPlayers()) do
+    addFake(("[%d] %s (@%s)"):format(plr.UserId, plr.DisplayName, plr.Name))
+end
+
+addFake("================================")
+if success and result and result[1] then
+    local info = result[1]
+   CrashInfo(info.name)	
+else
+   warn("Failed")
+end
+
+end)
+		r15.MouseButton1Click:Connect(function()	
+             game:GetService("StarterGui"):SetCore("DevConsoleVisible", true)
+	end)	
+	local dek = LMG2L["Dek_15"]	
+	local res = LMG2L["RE_22"]	
+	local spy = LMG2L["spy_12"]	
+   spy.Text = "Instant Leave"
+   local infiniteYil = LMG2L["spy_29"]	
+   local fly = LMG2L["Fly_1e"]	
+   local gavinrHub = LMG2L["Fly_1b"]
+
+	dek.MouseButton1Click:Connect(function()	
+	loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()	
+	end)	
+
+	gavinrHub.MouseButton1Click:Connect(function()	
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/franserelse-dotcom/GavindR-gui/refs/heads/main/GavindR%20Gui%20BIg%20edition"))()	
+	end)	
+	
+	res.MouseButton1Click:Connect(function()	
+local char = game.Players.LocalPlayer.Character char:BreakJoints()
+task.wait(.00000) char:MakeJoints()
+--loadstring(game:HttpGet("https://raw.githubusercontent.com/gavinrgb2/gavindR/refs/heads/main/Respawn(lua)"))()
+	end)	
+	spy.MouseButton1Click:Connect(function()	
+	 game:Shutdown()
+	end)	
+
+pcall(function()
+	infiniteYil.MouseButton1Click:Connect(function()
+--[[ 
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+
+For details, see: https://creativecommons.org/licenses/by/4.0/
+]]
+-- made by susmic
+local UI = {};
+UI["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+UI["1"]['Name'] = [[open]];
+UI["1"]['ZIndexBehavior'] = Enum.ZIndexBehavior.Sibling;
+UI["2"] = Instance.new("Frame", UI["1"]);
+UI["2"]['Active'] = true;
+UI["2"]['BorderSizePixel'] = 0;
+UI["2"]['BackgroundColor3'] = Color3.fromRGB(31, 31, 31);
+UI["2"]['Selectable'] = true;
+UI["2"]['AnchorPoint'] = Vector2.new(0.5, 0.5);
+UI["2"]['ClipsDescendants'] = true;
+UI["2"]['Size'] = UDim2.new(0, 0, 0, 158);
+UI["2"]['Position'] = UDim2.new(0.5, 0, 0.5, 0);
+UI["2"]['Name'] = [[MainFrame]];
+UI["3"] = Instance.new("ImageLabel", UI["2"]);
+UI["3"]['BorderSizePixel'] = 0;
+UI["3"]['BackgroundColor3'] = Color3.fromRGB(255, 255, 255);
+UI["3"]['AnchorPoint'] = Vector2.new(0.5, 0.5);
+UI["3"]['Image'] = [[rbxassetid://115983703055106]];
+UI["3"]['Size'] = UDim2.new(0, 86, 0, 86);
+UI["3"]['ClipsDescendants'] = true;
+UI["3"]['BackgroundTransparency'] = 1;
+UI["3"]['Name'] = [[susmic]];
+UI["3"]['Position'] = UDim2.new(0.25518, 0, 0.5, 0);
+UI["4"] = Instance.new("TextLabel", UI["2"]);
+UI["4"]['TextWrapped'] = true;
+UI["4"]['BorderSizePixel'] = 0;
+UI["4"]['TextXAlignment'] = Enum.TextXAlignment.Left;
+UI["4"]['TextScaled'] = true;
+UI["4"]['BackgroundColor3'] = Color3.fromRGB(255, 255, 255);
+UI["4"]['TextSize'] = 14;
+UI["4"]['FontFace'] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+UI["4"]['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI["4"]['BackgroundTransparency'] = 1;
+UI["4"]['AnchorPoint'] = Vector2.new(0.5, 0.5);
+UI["4"]['Size'] = UDim2.new(0, 144, 0, 13);
+UI["4"]['Text'] = [[this is]];
+UI["4"]['Name'] = [[T1]];
+UI["4"]['Position'] = UDim2.new(0.64678, 0, 0.40793, 0);
+UI["5"] = Instance.new("TextLabel", UI["2"]);
+UI["5"]['TextWrapped'] = true;
+UI["5"]['BorderSizePixel'] = 0;
+UI["5"]['TextXAlignment'] = Enum.TextXAlignment.Left;
+UI["5"]['TextScaled'] = true;
+UI["5"]['BackgroundColor3'] = Color3.fromRGB(255, 255, 255);
+UI["5"]['TextSize'] = 14;
+UI["5"]['FontFace'] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+UI["5"]['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI["5"]['BackgroundTransparency'] = 1;
+UI["5"]['AnchorPoint'] = Vector2.new(0.5, 0.5);
+UI["5"]['Size'] = UDim2.new(0, 144, 0, 28);
+UI["5"]['Text'] = [[susmic's require deobfuscator]];
+UI["5"]['Name'] = [[T2]];
+UI["5"]['Position'] = UDim2.new(0.64678, 0, 0.53882, 0);
+UI["6"] = Instance.new("TextLabel", UI["2"]);
+UI["6"]['TextWrapped'] = true;
+UI["6"]['BorderSizePixel'] = 0;
+UI["6"]['TextScaled'] = true;
+UI["6"]['BackgroundColor3'] = Color3.fromRGB(255, 255, 255);
+UI["6"]['TextSize'] = 14;
+UI["6"]['FontFace'] = Font.new([[rbxasset://fonts/families/GothamSSm.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+UI["6"]['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI["6"]['BackgroundTransparency'] = 1;
+UI["6"]['AnchorPoint'] = Vector2.new(0.5, 0.5);
+UI["6"]['Size'] = UDim2.new(1, 0, 0, 10);
+UI["6"]['Text'] = [[your meal is ready sir]];
+UI["6"]['Name'] = [[T3]];
+UI["6"]['Position'] = UDim2.new(0.5, 0, 0.886, 0);
+UI["7"] = Instance.new("Frame", UI["2"]);
+UI["7"]['Active'] = true;
+UI["7"]['BorderSizePixel'] = 0;
+UI["7"]['BackgroundColor3'] = Color3.fromRGB(61, 61, 61);
+UI["7"]['Selectable'] = true;
+UI["7"]['AnchorPoint'] = Vector2.new(0, 0.5);
+UI["7"]['ClipsDescendants'] = true;
+UI["7"]['Size'] = UDim2.new(1, 0, 0, 7);
+UI["7"]['Position'] = UDim2.new(0, 0, 0.978, 0);
+UI["7"]['Name'] = [[LoadBar]];
+UI["8"] = Instance.new("ScreenGui", UI["2"]);
+UI["8"]['Enabled'] = false;
+UI["8"]['Name'] = [[i7uywqehqw-6g7tsikuygw-76efybew78]];
+UI["9"] = Instance.new("Frame", UI["8"]);
+UI["9"]['Visible'] = false;
+UI["9"]['Active'] = true;
+UI["9"]['BackgroundColor3'] = Color3.fromRGB(32, 32, 32);
+UI["9"]['Size'] = UDim2.new(0, 400, 0, 238);
+UI["9"]['Position'] = UDim2.new(0, 638, 0, 273);
+UI["9"]['BorderColor3'] = Color3.fromRGB(32, 32, 32);
+UI['a'] = Instance.new("TextLabel", UI["9"]);
+UI['a']['Active'] = true;
+UI['a']['BackgroundColor3'] = Color3.fromRGB(255, 171, 0);
+UI['a']['TextSize'] = 24;
+UI['a']['FontFace'] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Light, Enum.FontStyle.Normal);
+UI['a']['Size'] = UDim2.new(0, 400, 0, 40);
+UI['a']['BorderColor3'] = Color3.fromRGB(32, 32, 41);
+UI['a']['Text'] = [[susmic's require deobfuscator 1.0]];
+UI['a']['Position'] = UDim2.new(0.0025, 0, -0.01681, 0);
+UI['b'] = Instance.new("TextBox", UI["9"]);
+UI['b']['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI['b']['PlaceholderColor3'] = Color3.fromRGB(255, 255, 255);
+UI['b']['TextSize'] = 18;
+UI['b']['Name'] = [[requirebox]];
+UI['b']['BackgroundColor3'] = Color3.fromRGB(62, 62, 62);
+UI['b']['FontFace'] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Light, Enum.FontStyle.Normal);
+UI['b']['PlaceholderText'] = [[Enter Require Here]];
+UI['b']['Size'] = UDim2.new(0, 380, 0, 40);
+UI['b']['Position'] = UDim2.new(0, 10, 0, 80);
+UI['b']['BorderColor3'] = Color3.fromRGB(32, 32, 32);
+UI['b']['Text'] = [[]];
+UI['c'] = Instance.new("TextBox", UI["9"]);
+UI['c']['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI['c']['PlaceholderColor3'] = Color3.fromRGB(255, 255, 255);
+UI['c']['TextSize'] = 18;
+UI['c']['Name'] = [[OutputBox]];
+UI['c']['BackgroundColor3'] = Color3.fromRGB(62, 62, 62);
+UI['c']['FontFace'] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Light, Enum.FontStyle.Normal);
+UI['c']['PlaceholderText'] = [[Output]];
+UI['c']['Size'] = UDim2.new(0, 380, 0, 40);
+UI['c']['Position'] = UDim2.new(0, 10, 0, 134);
+UI['c']['BorderColor3'] = Color3.fromRGB(32, 32, 32);
+UI['c']['Text'] = [[]];
+UI['d'] = Instance.new("TextButton", UI["9"]);
+UI['d']['TextSize'] = 24;
+UI['d']['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI['d']['BackgroundColor3'] = Color3.fromRGB(41, 41, 41);
+UI['d']['FontFace'] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Light, Enum.FontStyle.Normal);
+UI['d']['Size'] = UDim2.new(0, 380, 0, 40);
+UI['d']['Name'] = [[StartButton]];
+UI['d']['BorderColor3'] = Color3.fromRGB(32, 32, 32);
+UI['d']['Text'] = [[Start]];
+UI['d']['Position'] = UDim2.new(0, 10, 0, 185);
+UI['e'] = Instance.new("LocalScript", UI["9"]);
+UI['e']['Name'] = [[Dragify]];
+UI['f'] = Instance.new("TextLabel", UI["9"]);
+UI['f']['Active'] = true;
+UI['f']['BackgroundColor3'] = Color3.fromRGB(32, 32, 32);
+UI['f']['TextSize'] = 16;
+UI['f']['FontFace'] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Light, Enum.FontStyle.Normal);
+UI['f']['TextColor3'] = Color3.fromRGB(255, 255, 255);
+UI['f']['Size'] = UDim2.new(0, 380, 0, 20);
+UI['f']['BorderColor3'] = Color3.fromRGB(32, 32, 32);
+UI['f']['Text'] = [[require id (for example 0x75bcd15):]];
+UI['f']['Name'] = [[kjhdejhkjkhd]];
+UI['f']['Position'] = UDim2.new(0, 9, 0, 50);
+UI["10"] = Instance.new("LocalScript", UI["9"]);
+UI["10"]['Name'] = [[alskjdfhbgr]];
+UI["11"] = Instance.new("LocalScript", UI["2"]);
+local function SCRIPT_e()
+	local script = UI['e'];
+	local UIS = game:GetService("UserInputService");
+	function dragify(Frame)
+		local dragToggle = nil;
+		local dragSpeed = 0;
+		local dragInput = nil;
+		local dragStart = nil;
+		local dragPos = nil;
+		local function updateInput(input)
+			local Delta = input.Position - dragStart;
+			local Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + Delta.X, startPos.Y.Scale, startPos.Y.Offset + Delta.Y);
+			game:GetService("TweenService"):Create(Frame, TweenInfo.new(0.25), {Position=Position}):Play();
+		end
+		Frame.InputBegan:Connect(function(input)
+			if (((input.UserInputType == Enum.UserInputType.MouseButton1) or (input.UserInputType == Enum.UserInputType.Touch)) and (UIS:GetFocusedTextBox() == nil)) then
+				dragToggle = true;
+				dragStart = input.Position;
+				startPos = Frame.Position;
+				input.Changed:Connect(function()
+					if (input.UserInputState == Enum.UserInputState.End) then
+						dragToggle = false;
+					end
+				end);
+			end
+		end);
+		Frame.InputChanged:Connect(function(input)
+			if ((input.UserInputType == Enum.UserInputType.MouseMovement) or (input.UserInputType == Enum.UserInputType.Touch)) then
+				dragInput = input;
+			end
+		end);
+		game:GetService("UserInputService").InputChanged:Connect(function(input)
+			if ((input == dragInput) and dragToggle) then
+				updateInput(input);
+			end
+		end);
+	end
+	dragify(script.Parent);
+end
+task.spawn(SCRIPT_e);
+local function SCRIPT_10()
+	local script = UI["10"];
+	local screenGui = script.Parent.Parent;
+	local frame = screenGui:WaitForChild("Frame");
+	local inputBox = frame:WaitForChild("requirebox");
+	local resultBox = frame:WaitForChild("OutputBox");
+	local submitButton = frame:WaitForChild("StartButton");
+	local function deobfuscate(input)
+		local hexMatch = input:match("0x%x+");
+		if hexMatch then
+			local decimalValue = tonumber(hexMatch, 16);
+			return decimalValue;
+		else
+			return "Invalid Input";
+		end
+	end
+	submitButton.MouseButton1Click:Connect(function()
+		resultBox.Text = "Gak lama kok";
+		wait(0.7);
+		resultBox.Text = "Bentar .. Tuh";
+		wait(0.1);
+		local inputText = inputBox.Text;
+		local result = deobfuscate(inputText);
+      setclipboard(tostring(result))
+		resultBox.Text = tostring(result);
+	end);
+end
+task.spawn(SCRIPT_10);
+local function SCRIPT_11()
+	local script = UI["11"];
+	wait(0.2);
+	script.Parent:TweenSize(UDim2.new(0, 310, 0, 158), "Out", "Quad", 0.5, true);
+	wait(0.2);
+	script.Parent.LoadBar:TweenSize(UDim2.new(0.1, 0, 0, 7), "Out", "Quad", 0.5, true);
+	script.Parent.T3.Text = "gak lama kok";
+	wait(0.2);
+	script.Parent.LoadBar:TweenSize(UDim2.new(0.5, 0, 0, 7), "Out", "Quad", 0.5, true);
+	script.Parent.T3.Text = "wtf is this";
+	wait(0.2);
+	script.Parent.LoadBar:TweenSize(UDim2.new(1, 0, 0, 7), "Out", "Quad", 0.5, true);
+	script.Parent.T3.Text = "your deobf is ready sir";
+	wait(0.6);
+	script.Parent:TweenSize(UDim2.new(0, 0, 0, 158), "Out", "Quad", 0.5, true);
+	wait(0.05);
+	script.Parent:WaitForChild("i7uywqehqw-6g7tsikuygw-76efybew78").Enabled = true;
+	script.Parent:WaitForChild("i7uywqehqw-6g7tsikuygw-76efybew78"):WaitForChild("Frame").Visible = true;
+end
+task.spawn(SCRIPT_11);
+return UI["1"], require;
+	end)	
+end)
+fly.MouseButton1Click:Connect(function()	
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))()
+	end)	
+
+	local copy = LMG2L["Copy_b"]	
+	local copyFile = LMG2L["Safe_e"]	
+	
+local function SetupEditor(TextLOL, line, Scrol)
+
+	TextLOL.MultiLine = true
+	TextLOL.TextWrapped = false
+	TextLOL.ClearTextOnFocus = false
+	TextLOL.TextXAlignment = Enum.TextXAlignment.Left
+	TextLOL.TextYAlignment = Enum.TextYAlignment.Top
+
+	line.TextYAlignment = Enum.TextYAlignment.Top
+
+	local lineHeight = TextLOL.TextSize + 4
+
+	local function UpdateLines()
+
+		local text = TextLOL.Text or ""
+
+		local lines = 1
+
+		for _ in text:gmatch("\n") do
+			lines += 1
+		end
+
+		local numbers = {}
+
+		for i = 1, lines do
+			numbers[i] = tostring(i)
+		end
+
+		line.Text = table.concat(numbers, "\n")
+
+		local newHeight = math.max(
+			lines * lineHeight + 10,
+			Scrol.AbsoluteSize.Y
+		)
+
+		TextLOL.Size = UDim2.new(1, -35, 0, newHeight)
+
+		line.Size = UDim2.new(0, 30, 0, newHeight)
+      line.Position = UDim2.new(0,-6.7,0,4) or Vector3.new(0,-6.7,0,4)
+		Scrol.CanvasSize = UDim2.new(0,0,0,newHeight + 10)
+	end
+
+	TextLOL:GetPropertyChangedSignal("Text"):Connect(UpdateLines)
+
+	UpdateLines()
+end
+	
+	SetupEditor(ins, line, Scrol)	
+	SetupEditor(output, line, Scrol)	
+	
+local blue = {
+
+['require(7496592494).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Sutart",
+
+['require(5375399205).Player("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/hand",
+
+['require(2845929020).ooga("%player%")'] = "https://rawscripts.net/raw/Universal-Script-John-doe-57956",
+
+['require(5686002742):Fire("%player%","caducus")'] = "https://pastebin.com/raw/XJeBNe0s",
+
+['require(3418687354).load("%player%")'] = "https://raw.githubusercontent.com/Icalock/Server/refs/heads/main/Xester%20FD.txt",
+
+['require(4661847142).load("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Chrono-Sentinel-Converted-54174",
+
+['require(4513235536).G("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Goner-47954",
+
+['require(5813695241).load("%player%")'] = "https://pastebin.com/raw/h1KvrfkW",
+
+['require(5813737611).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Fridge",
+
+['require(6015747481).load("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Brick-Hamman-Converted-49804",
+
+['require(6438184104).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/book",
+
+['require(80147538511861).john("%player%")'] = "https://pastebin.com/raw/JwUdxg8y",
+
+['require(7972086233).CLoad("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Soul-Reaper-55330",
+
+['require(4875169740).load("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Roblox-VEREUS-monster-script-3746",
+
+['require(3547672868).p11("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Pandora-Fe-55559",
+
+['require(6175490752).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/come%20back",
+
+['require(5641200549).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Hacker%20X",
+
+['require(4832984327):Fire("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/The%20Angel",
+
+['require(4185644819).a("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/BLINDREAPER",
+
+['require(3385955971).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Shrike",
+
+['require(4957202333).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Incension%20Reborn",
+
+['require(6788546558)("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Studio%20Dummy",
+
+['require(5760009753).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Split",
+
+['require(6438169891).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/GUTS",
+
+['require(8884881336).RAroblox("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Comedy",
+
+['require(6865195405).killbot("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/KillbotV2",
+
+['require(7972003282).CLoad("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Figure",
+
+['require(5828018389)("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/AMOGUS",
+
+['require(14125553864):Fire("%player%","c00lkidd")'] = " https://rawscripts.net/raw/Universal-Script-c00lgui-Reborn-Rc7-By-v3rx-64424",
+
+['require(5430831931).Dark("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Gentleman-KillBot-Converted-and-Not-FE-53888",
+
+['require(4665394711).load("%player%")'] = "https://raw.githubusercontent.com/gObl00x/My-Converts/refs/heads/main/Server%20Admin.lua",
+
+['require(5751710030).Sun("%player%")'] = " https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/The%20Sun%20Is%20A%20Deadly%20Laser",
+
+['require(7409193749).load("%player%")'] = "https://pastebin.com/raw/SMrFaqxL",
+
+['require(5972874843).load("%player%")'] = " https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/SCP",
+
+["require(2787132106):Run('%player%','i baked you a pie')"] = "https://pastebin.com/raw/drTtA7nc",
+
+['require(7852931070).load("%player%")'] = "https://rawscripts.net/raw/Universal-Script-ravenger-claws-9234",
+
+['require(4721735759).load("%player%")'] = " https://rawscripts.net/raw/Universal-Script-Spectrum-Glitcher-47547",
+
+['require(0x1767bf813)("%player%")'] = "https://pastefy.app/M0r9UCNQ/raw",
+
+['require(122775270569362)("%player%")'] = "https://pastebin.com/raw/j61SsaxE",
+
+['require(4941303393).banzai("%player%")'] = "https://pt.textbin.net/raw/fby66hrjqe",
+
+['require(8038037940).CLoad("%player%")'] = "https://raw.githubusercontent.com/gavinrgb2/w/refs/heads/main/Sledgehammer",
+
+['require(12102103065).Patrick("%player%")'] = " https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Patrick",
+
+['require(85704103303160).Thomas("%player%")'] = "https://rawscripts.net/raw/Prison-Life-g00lxploiter-thomas-12611",
+
+['require(14638461547).GKV1("%player%")'] = " https://raw.githubusercontent.com/zmwtf1/GrabKnife/refs/heads/main/GrabKnifeV1.lua",
+
+['require(14638599584).GKV2("%player%")'] = "https://raw.githubusercontent.com/zmwtf1/GrabKnife/refs/heads/main/GrabKnifeV2.lua",
+
+["require(2829943043):Run('%player%','i baked you a pie')"] = "https://raw.githubusercontent.com/zmwtf1/GrabKnife/refs/heads/main/GrabKnifeV3.lua",
+
+['require(18665717275).load("%player%")'] = " https://raw.githubusercontent.com/zmwtf1/GrabKnife/refs/heads/main/GrabKnifeV4.lua",
+
+['require(6319630209).load("%player%")'] = "https://raw.githubusercontent.com/retpirato/Roblox-Scripts/refs/heads/master/Death%20Note.lua",
+
+['require(15581949972).mc("%player%")'] = " https://rawscripts.net/raw/Universal-Script-Minecraft-Steve-38043",
+
+['require(5097644333).load("%player%")'] = "https://pastefy.app/wxRJkP76/raw",
+
+['require(6515226671).load("%player%")'] = " https://pastefy.app/WQw6Uvif/raw",
+
+['require(5813748809).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/light",
+
+['require(5573394549).Hallow("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/HSlayer",
+
+['require(4453491513).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/NepV",
+
+['require(5813708464).load("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/lunatic",
+
+['require(8076509064).CLoad("%player%")'] = "https://rawscripts.net/raw/Universal-Script-FE-Parkour-71410",
+
+['require(6338277134)("%player%")'] = " https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Polygoner",
+
+['require(16857604287)("%player%")'] = "https://pastefy.app/rp1uHYZ9/raw",
+
+['require(17523790773)("%player%")'] = " https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Primadon",
+
+['require(94673163261524)("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Primadon",
+
+['require(5845339294).EH("%player%")'] = "https://pastebin.com/raw/pDTVptBD",
+
+['require(5617182211).load("%player%")'] = " https://pastefy.app/UIuCBwMV/raw",
+
+['require(5216583378):Fire("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/God%20Eater",
+
+['require(110951620907921):Pload("%player%")'] = " https://pastebin.com/raw/SNvTBwa9",
+
+['require(4679462782).neko2("%player%")'] = "https://pastefy.app/xkgiStX3/raw",
+
+['require(0x1b1dab993).neko2("%player%")'] = " https://pastefy.app/xkgiStX3/raw",
+
+['require(6802356973).load("%player%")'] = "https://pastebin.com/raw/1WfSXdY1",
+
+['require(7473216460).load("%player%")'] = " https://pastefy.app/6E0KBjaG/raw",
+
+['require(3315800035).terra("%player%")'] = "https://pastebin.com/raw/i53MxE8z",
+
+['require(5122876922).load("%player%")'] = " https://pastebin.com/raw/TTAQHL1T",
+
+['require(5115249013).fehack("%player%")'] = "https://pastefy.app/ChM2b8Oh/raw",
+
+['require(12350030542).RC7("%player%")'] = "https://pastefy.app/PSqcvdxu/raw",
+
+['require(88477009909590):Pload("%player%")'] = " https://pastefy.app/oKCw2laS/raw",
+
+['require(5034863407).subtosyntax64("%player%")'] = "https://pastefy.app/Zc7SqDnE/raw",
+
+['require(7192763922).load("%player%")'] = " https://pastefy.app/heFJQWTm/raw", 
+
+['require(5104783290).projectreptilev3leaklolz("%player%")'] = "https://raw.githubusercontent.com/Hanif290/YoThereSkibidiSigma68/refs/heads/main/Yoshi681SkibidiBoy",
+
+['require(4880192192).load("%player%")'] = "https://rawscripts.net/raw/Universal-Script-Gale-Fighter-46146", 
+
+['require(121687200559828)("%player%")'] = "https://raw.githubusercontent.com/gavinrgb2/gavindR/refs/heads/main/epstein%20Fuck%20n1gg3r", 
+
+['require(5226589292).rk("%player%")'] = "https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/SCP-106"}
+
+local skid = game:GetService("Players").LocalPlayer.Name
+local newKeywords = {}
+
+for key, url in pairs(blue) do
+	local replaced = key:gsub("%%player%%", skid)
+	newKeywords[replaced] = url
+end
+
+blue = newKeywords
+-- Why do checkin for 2 minutes
+Players = game:GetService("Players")
+lp = Players.LocalPlayer
+
+local function runRequire(executor)
+
+	local txt = executor
+	if not txt or txt == "" then
+		return
+	end
+
+	local id = txt:match("require%s*%(%s*(%d+)%s*%)")
+	if not id then return end
+
+	local success,result = pcall(function()
+		return game:GetObjects("rbxassetid://"..id)
+	end)
+
+	if not success or not result or not result[1] then return end
+
+	local MainAsset = result[1]
+	MainAsset.Parent = workspace
+
+
+	local buffer = {}
+
+	local function add(txt)
+		table.insert(buffer,txt)
+	end
+
+
+	local function ReplaceRequire(src)
+
+		src = src:gsub(
+			"require%s*%((.-)%)",
+			function(content)
+
+				if content:find('"') or content:find("'") then
+					return "require("..content..")"
+				end
+
+				return "lloadstring("..content..")"
+			end
+		)
+
+		return src
+	end
+
+	local function ReplaceRemote(remote)
+
+		if not remote then
+			return
+		end
+
+		local parent = remote.Parent
+		local name = remote.Name
+
+		pcall(function()
+			remote:Destroy()
+		end)
+
+		local ev = Instance.new("BindableEvent")
+		ev.Name = name
+		ev.Parent = parent
+
+		return ev
+	end
+
+	local function InjectReplaceRemotes(code)
+
+		local found = {}
+
+		for remote in code:gmatch("([%w_%.]+):FireClient") do
+			found[remote] = true
+		end
+
+		for remote in code:gmatch("([%w_%.]+):FireServer") do
+			found[remote] = true
+		end
+
+		for remote in code:gmatch("([%w_%.]+)%.OnClientEvent") do
+			found[remote] = true
+		end
+
+		for remote in code:gmatch("([%w_%.]+)%.OnServerEvent") do
+			found[remote] = true
+		end
+
+		local inject = ""
+
+		for remote,_ in pairs(found) do
+			inject = inject.."ReplaceRemote("..remote..")\n"
+		end
+
+		return inject.."\n"..code
+	end
+
+	local function ConvertRemote(code)
+
+		code = code:gsub(
+			"([%w_%.]+)%.OnClientEvent:Connect%(",
+			function(remote)
+				return remote..".Event:Connect("
+			end
+		)
+
+		code = code:gsub(
+			"([%w_%.]+)%.OnServerEvent:Connect%(",
+			function(remote)
+				return remote..".Event:Connect("
+			end
+		)
+
+		code = code:gsub(
+			"([%w_%.]+):FireClient%((.-)%)",
+			function(remote,args)
+
+				args = args:gsub("^%s*[%w_%.]+%s*,?","")
+
+				return remote..":Fire("..args..")"
+			end
+		)
+
+		code = code:gsub(
+			"([%w_%.]+):FireServer%((.-)%)",
+			function(remote,args)
+				return remote..":Fire("..args..")"
+			end
+		)
+
+		code = code:gsub(
+			"([%w_%.]+):InvokeServer%((.-)%)",
+			function(remote,args)
+				return remote..":Fire("..args..")"
+			end
+		)
+
+		return code
+	end
+
+	add([[
+--// Converted Require Executor \\--
+
+local plr = game:GetService("Players").LocalPlayer
+local char = plr.Character
+local Backpack = plr:WaitForChild("Backpack")
+local PlrGui = plr:WaitForChild("PlayerGui")
+
+local MainAsset = workspace:FindFirstChild("]]..MainAsset.Name..[[")
+
+local function lloadstring(code)
+
+	if tonumber(code) then
+
+		local s,r = pcall(function()
+			return game:GetObjects("rbxassetid://"..code)
+		end)
+
+		if s and r and r[1] then
+
+			local obj = r[1]
+
+			local src = ""
+
+			pcall(function()
+				src = obj.Source
+			end)
+
+			local f = loadstring(src)
+
+			if f then
+				return f()
+			end
+		end
+
+		return
+	end
+
+	local f = loadstring(code)
+
+	if not f then
+		return
+	end
+
+	local ok,res = pcall(f)
+
+	if ok then
+		return res
+	end
+end
+
+]])
+
+	local varMap = {}
+	local created = {}
+
+	local function createVar(name)
+
+		name = name:gsub("%W","")
+
+		if name == "" then
+			name = "obj"
+		end
+
+		if created[name] then
+
+			local i = 1
+
+			while created[name..i] do
+				i += 1
+			end
+
+			name = name..i
+		end
+
+		created[name] = true
+
+		return name
+	end
+
+	local function getIndex(o)
+
+		local parent = o.Parent
+
+		if not parent then
+			return 1,1
+		end
+
+		local count,index = 0,0
+
+		for i,v in ipairs(parent:GetChildren()) do
+
+			if v.Name == o.Name then
+
+				count += 1
+
+				if v == o then
+					index = i
+				end
+			end
+		end
+
+		return count,index
+	end
+
+	local function buildChain(o)
+
+		if varMap[o] then
+			return varMap[o]
+		end
+
+		if o == MainAsset then
+			return "MainAsset"
+		end
+
+		local parentVar = buildChain(o.Parent)
+
+		local varName = createVar(o.Name)
+
+		local count,index = getIndex(o)
+
+		if count > 1 then
+
+			add(
+				"local "..varName.." = "..parentVar..":GetChildren()["..index.."]\n"
+			)
+
+		else
+
+			add(
+				"local "..varName.." = "..parentVar..":WaitForChild('"..o.Name.."')\n"
+			)
+		end
+
+		varMap[o] = varName
+
+		return varName
+	end
+
+	local function getVar(o)
+		return varMap[o] or buildChain(o)
+	end
+
+	for _,v in ipairs(MainAsset:GetDescendants()) do
+
+		if not varMap[v] then
+			getVar(v)
+		end
+
+		if v:IsA("ScreenGui") then
+
+			add(
+				getVar(v)..".Parent = PlrGui\n"
+			)
+
+		elseif v:IsA("Tool") then
+
+			add(
+				getVar(v)..".Parent = Backpack\n"
+			)
+		end
+	end
+
+	local scripts = {}
+
+	for _,v in ipairs(MainAsset:GetDescendants()) do
+
+		if v:IsA("ModuleScript")
+		or v:IsA("Script")
+		or v:IsA("LocalScript") then
+
+			table.insert(scripts,v)
+		end
+	end
+
+	for _,v in ipairs(scripts) do
+
+		if v:IsA("ModuleScript") then
+
+			local src = ""
+
+			pcall(function()
+				src = v.Source
+			end)
+
+			src = ReplaceRequire(src)
+			src = ConvertRemote(src)
+			src = InjectReplaceRemotes(src)
+
+			local varName = getVar(v)
+
+			add([[
+task.spawn(function()
+
+	local script = ]]..varName..[[
+
+	]]..src..[[
+
+end)
+
+]])
+		end
+	end
+
+	for _,v in ipairs(scripts) do
+
+		if not v:IsA("ModuleScript") then
+
+			local src = ""
+
+			pcall(function()
+				src = v.Source
+			end)
+
+			src = ReplaceRequire(src)
+			src = ConvertRemote(src)
+			src = InjectReplaceRemotes(src)
+
+			local varName = getVar(v)
+
+			add([[
+task.spawn(function()
+
+	local script = ]]..varName..[[
+
+	]]..src..[[
+
+end)
+
+]])
+		end
+	end
+
+	local finalSource = table.concat(buffer,"\n")
+
+	local func,err = loadstring(finalSource)
+
+	if not func then
+		warn(err)
+		return
+	end
+
+	local env = getfenv(func)
+
+	env.ReplaceRemote = ReplaceRemote
+	env.shared = shared
+	env._G = _G
+	env.getgenv = getgenv
+	env.getrenv = getrenv
+
+	setfenv(func,env)
+
+	local ok,res = pcall(func)
+
+	if not ok then
+		warn(res)
+	end
+
+	return finalSource
+end
+
+exec.MouseButton1Down:Connect(function()
+
+	local txt = (ins.Text or "") .. "\n\n" .. (output.Text or "")
+	local found = false
+
+	for keyword, url in pairs(blue) do
+
+		if string.find(txt, keyword, 1, true) then
+			found = true
+
+			local ok, src = pcall(function()
+				return game:HttpGet(url)
+			end)
+
+			if ok and src then
+				local f, e = loadstring(src)
+				if f then
+					pcall(f)
+				else
+					warn("Loadstring error:", e)
+				end
+			else
+				warn("HttpGet failed")
+			end
+			break
+		end
+	end
+
+	if not found then
+		if txt ~= "" then
+			if txt:match("require%s*%(%s*%d+%s*%)") then
+				local func, err = runRequire(txt)
+				if func then
+					pcall(func)
+				else
+					warn(err)
+				end
+			else
+				local f, e = loadstring(txt)
+				if f then
+					pcall(f)
+				else
+					warn("Loadstring error:", e)
+				end
+			end
+		end
+	end
+end)
+--[=[
+	exec.MouseButton1Click:Connect(function()	
+		local Exec = (ins.Text or "") .. "\n\n" .. (output.Text or "")	
+	
+		if Exec ~= "" then	
+			local func, err = loadstring(Exec)	
+				
+			if func then	
+				pcall(func)	
+			else	
+				warn("Loadstring error:", err)	
+			end	
+		end	
+	end)	
+	]=]
+
+	clear.MouseButton1Click:Connect(function()	
+	    ins.Text = ""	
+	    output.Text = ""	
+	end)	
+	
+local FolderPath = ".gavindR File Script"
+
+local ScriptHub = LMG2L["ScriptHubs_11"]
+
+local StartY = 230
+local Padding = 30
+
+local function UpdateCanvas()
+	local biggest = 0
+
+	for _,v in ipairs(ScriptHub:GetChildren()) do
+		if v:IsA("TextButton") then
+
+			local bottom = v.Position.Y.Offset + v.Size.Y.Offset
+
+			if bottom > biggest then
+				biggest = bottom
+			end
+		end
+	end
+
+	ScriptHub.CanvasSize = UDim2.new(
+		0,
+		0,
+		0,
+		biggest + 20
+	)
+end
+
+local function GetNextPosition()
+	local biggest = StartY - Padding
+
+	for _,v in ipairs(ScriptHub:GetChildren()) do
+		if v:IsA("TextButton") then
+
+			local y = v.Position.Y.Offset
+
+			if y > biggest then
+				biggest = y
+			end
+		end
+	end
+
+	return biggest + Padding
+end
+
+local function CreateButton(text, callback)
+
+	local button = Instance.new("TextButton")
+
+	button.Parent = ScriptHub
+
+	button.Name = text
+	button.Text = text
+
+	button.TextWrapped = true
+	button.TextStrokeTransparency = 0
+	button.BorderSizePixel = 0
+	button.TextScaled = true
+
+	button.TextColor3 = Color3.fromRGB(255,255,255)
+	button.BackgroundColor3 = Color3.fromRGB(80,80,80)
+
+	button.Size = UDim2.new(0,150,0,24)
+
+	button.Position = UDim2.new(
+		0,
+		12,
+		0,
+		GetNextPosition()
+	)
+
+	button.MouseButton1Click:Connect(callback)
+
+	UpdateCanvas()
+
+	return button
+end
+
+if isfolder(FolderPath) then
+    for _, file in ipairs(listfiles(FolderPath)) do
+        local name = file:match("([^/\\]+)$") or file
+
+        CreateButton(name, function()
+            local ok, src = pcall(readfile, file)
+            if ok then
+                local fn, err = loadstring(src)
+                if fn then
+                    fn()
+                else
+                    warn(err)
+                end
+            else
+                warn(src)
+            end
+        end)
+    end
+end
+
+UpdateCanvas()
+
+	local modeIndex = 1	
+	mode.Text = "Mode : UseId(visual)"	
+	mode.MouseButton1Click:Connect(function()	
+		modeIndex = modeIndex + 1	
+		if modeIndex > 6 then	
+			modeIndex = 1	
+		end	
+	
+		if modeIndex == 1 then	
+			mode.Text = "Mode : UseId(getObjects)"	
+		elseif modeIndex == 2 then	
+			mode.Text = "Mode : Map To f3x Map"	
+		elseif modeIndex == 3 then	
+	      mode.Text = "Mode : Model To Lua"	
+		elseif modeIndex == 4 then	
+	      mode.Text = "Mode : Gui To Lua"	
+      elseif modeIndex == 5 then	
+	      mode.Text = "Mode : Terrain Compiler"	
+		elseif modeIndex == 6 then	
+			mode.Text = "Mode : Animation Id"	
+		end	
+	end)	
+	
+	convert.MouseButton1Click:Connect(function()	
+
+		local function minify(str)	
+	    str = str:gsub("\n", " ")	
+	    str = str:gsub("\t", " ")	
+	    str = str:gsub("%s+", " ")	
+	    return str	
+	end	
+	function flush(assetName)	
+		local code = table.concat(buffer)	
+		if code == "" then	
+			warn("No code to save")	
+			return	
+		end	
+		local folder = ".gavindR File Script"	
+		local assetName = assetName
+		pcall(function()	
+			if MainAsset and MainAsset.Name then	
+				assetName = MainAsset.Name	
+			end	
+		end)	
+		assetName = assetName:gsub("%W+", "_")	
+		local filename = folder.."/ZX_"..assetName.."_"..os.time()..".lua"	
+		if makefolder and not isfolder(folder) then	
+			makefolder(folder)	
+		end	
+		if writefile then	
+			writefile(filename, code)	
+			copyFile.Text = "Saved!"	
+		end	
+	    if setclipboard then	
+	   		setclipboard(code)	
+	        copyFile.Text = "Saved!"	
+		end	
+		task.wait(1.5)	
+		copyFile.Text = "Copy To File"	
+      task.wait(0.1)
+      table.clear(buffer)
+	end	
+
+local function ReplaceRequire(src)
+
+	src = src:gsub("require%s*%((.-)%)", function(content)
+
+		if tonumber(content) then
+			return "require("..content..")"
+		end
+
+		local moduleName = content:match("script%.([%w_]+)$")
+
+		if moduleName and moduleNames[moduleName] then
+			return "Ioadstring("..moduleName..")"
+		end
+
+		return "Ioadstring("..content..")"
+	end)
+
+	return src
+end
+
+local function ReplaceScript(src, varName)
+
+    src = src:gsub("script%.Parent", varName..".Parent")
+
+    src = src:gsub("script%.([%w_]+)", function(a)
+        return varName.."."..a
+    end)
+
+    src = src:gsub("script", varName)
+
+    return src
+end
+
+local function ConvertInstances(src)
+
+    src = src:gsub(
+        'Instance%.new%s*%(%s*"RemoteEvent"%s*%)',
+        'Instance.new("BindableEvent")'
+    )
+
+    src = src:gsub(
+        "Instance%.new%s*%(%s*'RemoteEvent'%s*%)",
+        'Instance.new("BindableEvent")'
+    )
+
+    src = src:gsub(
+        'Instance%.new%s*%(%s*"RemoteFunction"%s*%)',
+        'Instance.new("BindableFunction")'
+    )
+
+    src = src:gsub(
+        "Instance%.new%s*%(%s*'RemoteFunction'%s*%)",
+        'Instance.new("BindableFunction")'
+    )
+
+    return src
+end
+
+local function ConvertRemote(src)
+    src = src:gsub("([%w_%.]+)%.OnClientEvent", "%1.Event")
+    src = src:gsub("([%w_%.]+)%.OnServerEvent", "%1.Event")
+    src = src:gsub("([%w_%.]+)%.Event:Connect%(", "%1.Event:Connect(")
+    src = src:gsub(
+        "([%w_%.]+):FireServer%((.-)%)",
+        function(remote,args)
+            return remote..":Fire("..args..")"
+        end
+    )
+    src = src:gsub(
+        "([%w_%.]+):FireClient%((.-)%)",
+        function(remote,args)
+
+            args = args:gsub(
+                "^%s*[%w_%.]+%s*,%s*",
+                ""
+            )
+            return remote..":Fire("..args..")"
+        end
+    )
+    src = src:gsub(
+        "([%w_%.]+):FireAllClients%((.-)%)",
+        function(remote,args)
+            return remote..":Fire("..args..")"
+        end
+    )
+    src = src:gsub(
+        "([%w_%.]+):InvokeServer%((.-)%)",
+        function(remote,args)
+            return remote..":Invoke("..args..")"
+        end
+    )
+    src = src:gsub(
+        "([%w_%.]+):InvokeClient%((.-)%)",
+        function(remote,args)
+
+            args = args:gsub(
+                "^%s*[%w_%.]+%s*,%s*",
+                ""
+            )
+
+            return remote..":Invoke("..args..")"
+        end
+    )
+    src = src:gsub(
+        "([%w_%.]+)%.OnClientInvoke%s*=%s*function%s*%((.-)%)",
+        "%1.OnInvoke = function(%2)"
+    )
+    src = src:gsub(
+        "([%w_%.]+)%.OnServerInvoke%s*=%s*function%s*%((.-)%)",
+        "%1.OnInvoke = function(%2)"
+    )
+
+    return src
+end
+local function ConvertModule(src)
+
+    local moduleTable
+
+    moduleTable = src:match("local%s+([%w_]+)%s*=%s*{}")
+
+    if moduleTable then
+        src = src:gsub(
+            "local%s+"..moduleTable.."%s*=%s*{}",
+            ""
+        )
+
+        src = src:gsub(
+            "function%s+"..moduleTable.."%.([%w_]+)%s*%(",
+            "function %1("
+        )
+
+        src = src:gsub(
+            moduleTable.."%.([%w_]+)%s*=%s*function%s*%(",
+            "function %1("
+        )
+
+        src = src:gsub(
+            "return%s+"..moduleTable,
+            ""
+        )
+    end
+
+    return src
+end
+
+		local function isPlayerPart(obj)	
+	    for _,plr in ipairs(game:GetService("Players"):GetPlayers()) do	
+	        if plr.Character and obj:IsDescendantOf(plr.Character) then	
+	            return true	
+	        end	
+	    end	
+	    return false	
+	end	
+
+		if modeIndex == 1 then	
+local sourceJLK = 450000 -- 450KB
+
+			local id = idk.Text	
+			if id == "" then return end	
+	
+local vvvv =
+[=[
+--//Made By 0zcaf A.K.A gavindrgb27\\-- ©Copyright 
+
+print("The Current Theread Is working")
+local p9,Players=game:GetService("Players"),game:GetService("Players")
+local l2,Lighting=game:GetService("Lighting"),game:GetService("Lighting")
+local w0=workspace
+local W0=nil
+if w0 then
+print("workking workspace")
+elseif not w0 then
+W0=game:GetService("Workspace")
+print("unnot working w0")
+end
+local function x7(v1)
+	local n3=v1:FindFirstAncestorOfClass("Model")
+	return n3 and n3:FindFirstChildOfClass("Humanoid")
+end
+local enabled = false -- Enabled SpawnLocation
+local enabled0 = false -- Enabled Delete map
+if enabled0 == true then
+       for _,q8 in pairs(w0:GetDescendants()) do
+       	if q8:IsA("Terrain") then
+       		q8:Clear()
+       	elseif q8:IsA("BasePart") then
+       		if not x7(q8) then
+	       		q8:Destroy()
+       		end
+       	end
+       end 
+       l2:ClearAllChildren()
+       game.StarterPack:ClearAllChildren()
+elseif enabled0 == false then
+       print("NO TERRAIN NO BASEPART")
+end
+task.wait(0.01)
+local plr = p9.LocalPlayer local char = plr.Character or plr.CharacterAdded:Wait() local humanoid = char:WaitForChild("Humanoid") plr.CharacterAdded:Connect(function(charr) char = charr humanoid = charr:WaitForChild("Humanoid") end)
+local PlrGui = plr:WaitForChild("PlayerGui")
+local Backpack = plr:WaitForChild("Backpack")
+local fhfh0zCaf = game:GetObjects("rbxassetid://]=] .. id .. [=[")[1]
+fhfh0zCaf.Parent = w0 or W0
+-- put this after variable done ,Whyy? because of this variables {{ ありがとう。ありがとう}} ----
+local QueryDescendants = fhfh0zCaf:QueryDescendants("ModuleScript#MainModule")[1]
+-- • if isnt {{ ありがとう。ありがとう} then remove it END-+----
+]=]
+
+wait(.001)
+			add(vvvv)	
+	
+			local success, result = pcall(function()	
+				return game:GetObjects("rbxassetid://"..id)	
+			end)	
+	
+			if not success or not result or not result[1] then	
+				output.Text = "id is error or Removed by roblox moderation"	
+	          wait(1)	
+	         output.Text = ""	
+				return	
+			end	
+	
+			local obj = result[1]	
+
+
+	local declarations = {}
+	local varMap = {}	
+	local createdVars = {}	
+	local function createVar(name)
+		name = name:gsub("%s+", ""):gsub("[^%w_]", "")
+		if name == "" then
+			name = "obj"
+		end
+		if #name <= 2 or name:match("^%d") then
+			name = "VAR_" .. name
+		end
+		if createdVars[name] then
+			local i = 1
+			while createdVars[name .. i] do
+				i += 1
+			end
+			name = name .. i
+		end
+		createdVars[name] = true
+		return name
+	end
+	
+	
+	local function getIndex(o)	
+		local parent = o.Parent	
+		if not parent then return 1,1 end	
+	
+		local count,index = 0,0	
+	
+		for i,v in ipairs(parent:GetChildren()) do	
+			if v.Name == o.Name then	
+				count += 1	
+				if v == o then index = i end	
+			end	
+		end	
+	
+		return count,index	
+	end	
+
+
+local function buildChain(o)
+	if varMap[o] then		return varMap[o]	end
+	if not o or not o.Parent then		return "fhfh0zCaf"	end
+	if o == obj then		return "fhfh0zCaf"	end
+	local parentVar = buildChain(o.Parent)
+	local varName = createVar(o.Name)
+	local count,index = getIndex(o)
+	if count > 1 then
+		table.insert(declarations, varName.." = "..parentVar..":GetChildren()["..index.."]")
+	else
+		table.insert(declarations, varName.." = "..parentVar.."["..string.format("%q",o.Name).."]")
+	end
+	varMap[o] = varName
+	return varName
+end
+
+	local function getVar(o)	
+		return varMap[o] or buildChain(o)	
+	end	
+	
+	
+local MODOL = {}
+local SCRIPT = {}
+local LOCALTAI = {}
+
+for _,v in ipairs(obj:GetDescendants()) do
+
+    if v.ClassName == "ModuleScript" then
+        table.insert(MODOL,v)
+
+    elseif v.ClassName == "LocalScript" then
+        table.insert(LOCALTAI,v)
+
+    elseif v.ClassName == "Script" then
+        table.insert(SCRIPT,v)
+
+    end
+end
+--[[
+if obj:IsA("ModuleScript") then
+    table.insert(MODOL, obj)
+end
+]]
+local NIKAAHASCRIPT = {}
+local NIKAAHASCRIPT1 = {}
+local NIKAAHASCRIPT2 = {}
+for _, v in ipairs(MODOL) do
+    table.insert(NIKAAHASCRIPT, v)
+end
+--task.wait(0.5)
+for _, v in ipairs(SCRIPT) do
+    table.insert(NIKAAHASCRIPT1, v)
+end
+--task.wait(0.5)
+for _, v in ipairs(LOCALTAI) do
+    table.insert(NIKAAHASCRIPT2, v)
+end
+--task.wait(0.5)
+for _, v in ipairs(NIKAAHASCRIPT) do
+    getVar(v)
+end
+add("\n")
+for _, v in ipairs(NIKAAHASCRIPT1) do
+    getVar(v)
+end
+add("\n")
+for _, v in ipairs(NIKAAHASCRIPT2) do
+    getVar(v)
+end
+
+add("--// VARIABLES \n")
+add(table.concat(declarations,"\n"))
+add("\n\n")
+
+local usedModuleNames = {}
+
+if obj:IsA("ModuleScript") then
+    local src = ""
+    pcall(function()
+        src = obj.Source
+    end)
+    local moduleName = obj.Name:gsub("%W","_")
+    if usedModuleNames[moduleName] then
+        usedModuleNames[moduleName] += 1
+        moduleName = moduleName .. usedModuleNames[moduleName]
+    else
+        usedModuleNames[moduleName] = 1
+    end
+
+    if #src > sourceJLK then
+        src = "-- Skipped Large Module"
+    else
+        src = ConvertInstances(src)
+        src = ConvertRemote(src)
+        src = ConvertModule(src)
+
+        add(
+            "local script = fhfh0zCaf\n"..
+             src.."\n\n"
+         )
+    end
+
+end
+
+local scriptIndex = 0
+
+local function neckHurts(v)
+    local varName = getVar(v)
+    scriptIndex += 1
+    local scriptName = v.Name:gsub("%W", "_") .. "_" .. scriptIndex
+    local src = ""
+    pcall(function()        src = v.Source    end)
+    if #src > sourceJLK then        return    end
+    src = ConvertInstances(src)
+    src = ConvertRemote(src)
+    src = ReplaceScript(src, varName)
+    if v:IsA("ModuleScript") then
+        src = ConvertModule(src)
+        add("-- " .. v.ClassName .. ": " .. scriptName .. "\n" .. src .. "\n" .. 'print("fungsi ke ' .. scriptIndex .. '")\n\n') 
+    else
+        add("-- " .. v.ClassName .. ": " .. scriptName .. "\n" .. src .. "\n" .. 'print("fungsi ke ' .. scriptIndex .. '")\n\n')
+    end
+end
+
+local Are1 = [[
+--------------------------------["Modules"]--------------------------------
+--=========--------------(-----------------)=========--------------
+
+
+]]
+local Are2 = [[
+--------------------------------["Script & Remote"]--------------------------------
+--=========--------------(-----------------)=========--------------
+
+
+]]
+
+local Are3 = [[
+--------------------------------["LocalScript & Remote Fire"]--------------------------------
+--=========--------------(-----------------)=========--------------
+
+]]
+local Are4 = [=[
+
+
+if enabled == true then
+local skids = {}
+for _,v in ipairs(w0:GetDescendants()) do
+	if v:IsA("SpawnLocation") then
+		table.insert(skids,v)
+	end
+end
+if #skids > 0 then
+	local lastSpawn
+	local function pwnedYoulol()
+		if #skids == 1 then
+			return skids[1]
+		end
+		local pick
+		repeat
+			pick = skids[math.random(1,#skids)]
+		until pick ~= lastSpawn
+		lastSpawn = pick
+		return pick
+	end
+	local function titi(char)
+		local hrp = char:WaitForChild("HumanoidRootPart",4.4)
+		if not hrp then return end
+		local spawn = pwnedYoulol()
+		if spawn then
+			hrp.CFrame = spawn.CFrame + Vector3.new(0,2.3,0)
+		end
+	end
+	local function titi2(plr)
+		plr.CharacterAdded:Connect(titi)
+		if plr.Character then
+			task.spawn(titi,plr.Character)
+		end
+	end
+	for _,plr in ipairs(Players:GetPlayers()) do titi2(plr) end Players.PlayerAdded:Connect(titi2)
+end
+local sitting = false local cooldown = false
+local cooldownTime = 1
+local currentWeld
+local jumpConnection
+local function Unsit(currentWeld)
+if not sitting then return end
+sitting = false
+if currentWeld and currentWeld.Parent then
+	currentWeld.Enabled = false
+	currentWeld:Destroy()
+	currentWeld = nil
+end
+if jumpConnection then
+		jumpConnection:Disconnect()
+		jumpConnection = nil
+end
+humanoid.Sit = false
+cooldown = true
+task.delay(cooldownTime, function() cooldown = false end)
+end
+local function SitOnSeat(seat)
+	if sitting or cooldown then return end
+	if not seat or not seat:IsDescendantOf(workspace) then return end
+	local root = character:FindFirstChild("HumanoidRootPart")
+	if not root then return end
+	sitting = true
+	character:MoveTo(seat.Position)
+	task.wait(0.04)
+	humanoid.Sit = true
+	humanoid.Jump = false
+	root.CFrame = seat.CFrame * CFrame.new(0, 1.56732728992, 0)
+	currentWeld = Instance.new("WeldConstraint")
+	currentWeld.Part0 = seat
+	currentWeld.Part1 = root
+	currentWeld.Parent = seat
+	jumpConnection = humanoid.Jumping:Connect(function(jumping)
+		if jumping then
+			Unsit(currentWeld)
+		end
+	end)
+end
+local function ConnectSeat(seat)
+if not (seat:IsA("Seat") or seat:IsA("VehicleSeat")) then
+return
+end
+seat.Touched:Connect(function(hit)
+if sitting or cooldown then
+return
+end
+local model = hit.Parent
+if not model then
+return
+end
+local hum = model:FindFirstChildOfClass("Humanoid")
+if hum ~= humanoid then return end
+SitOnSeat(seat)
+end)
+end
+for _, obj in ipairs(workspace:GetDescendants()) do if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end
+workspace.DescendantAdded:Connect(function(obj) if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end)
+else end  --// 0ZCAF HAXXXXXXXXXXXXXXXXXX
+
+]=]
+add(Are1)	
+
+for _,v in ipairs(NIKAAHASCRIPT) do
+    if v ~= obj then
+        neckHurts(v)
+    end
+end
+
+add(Are2)	
+
+for _,v in ipairs(NIKAAHASCRIPT1) do
+    if v ~= obj then
+        neckHurts(v)
+    end
+end
+
+add(Are3)
+	
+for _,v in ipairs(NIKAAHASCRIPT2) do
+    if v ~= obj then
+        neckHurts(v)
+    end
+end
+
+add(Are4)
+flush("IdLua")
+	
+	elseif modeIndex == 2 then -- mapF3x ------------------------------------------------=====["Visualize Module"]=====------------------------------------------------	
+	
+	local naw = [[	
+	local ReplicatedStorage = game:GetService("ReplicatedStorage")	
+	local player = game.Players.LocalPlayer	
+	local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent	
+	local hrp = player.Character and player.Character:FindFirstChild("HumanoidRootPart")	
+	
+	RequestCommand:InvokeServer(";btools me")	
+	
+	local backpack = player.Backpack	
+	local character = player.Character	
+	
+	local function getF3X()	
+	    for _, v in ipairs(backpack:GetChildren()) do	
+	        if v:FindFirstChild("SyncAPI") then return v end	
+	    end	
+	    for _, v in ipairs(character:GetChildren()) do	
+	        if v:FindFirstChild("SyncAPI") then return v end	
+	    end	
+	    return nil	
+	end	
+	
+	local f3x = getF3X()	
+	if not f3x then	
+	    warn("F3X / SyncAPI not found – please equip btools and try again")	
+	    return	
+	end	
+	
+	local syncapi = f3x.SyncAPI	
+	local endpoint = syncapi.ServerEndpoint	
+
+	function music(id,pch,vol)	
+	    RequestCommand:InvokeServer("/music "..id)	
+	    RequestCommand:InvokeServer("/volume "..vol)	
+	    RequestCommand:InvokeServer("/pitch "..pch)	
+	end	
+
+	]]	
+	
+	add("--// F3X Convert by 0zCaf AKA gavinrgb27 \\--\n\n")	
+	
+	add(minify(naw))	
+	
+	add("\n\n")	
+	add("--// Load Script \\--\n")	
+	local target	
+	local input = idk.Text	
+	
+	if input == "FullCode" then	
+	    target = workspace	
+	else	
+	    target = workspace:FindFirstChild(input, true)	
+	    if not target then	
+	        output.Text = "TARGET NOT FOUND"	
+	        return	
+	    end	
+	end	
+	
+	
+	local TOTAL = 0	
+	for _,v in ipairs(target:GetDescendants()) do	
+	    if v:IsA("BasePart") and not isPlayerPart(v) and not v:IsA("Terrain") then	
+	        TOTAL = TOTAL + 1	
+	    end	
+	end	
+	
+	local function GetAssetId(str)	
+	    if not str then return nil end	
+	    local id = str:match("[?&]id=(%d+)")	
+	    if id then return id end	
+	    return str:match("%d+")	
+	end	
+	
+	add("----[NameTarget={"..input.."}>>]\n")	
+	add("--Total--[=={"..TOTAL.."}==]--Part--\n\n")	
+	
+	add("local P = {}\n")	
+	add("local partDefs = {}\n")	
+	add("local partData = {}\n")	
+	add("local doSyncMoveGroup = false\n") 	
+	add("local Deleted = true\n\n")	
+	
+	add([[	
+	if Deleted == true then	
+   	RequestCommand:InvokeServer(";punish all")	
+      wait(.2)
+   	for _, v in ipairs(workspace:GetDescendants()) do	if v:IsA("BasePart") or v:IsA("UnionOperation") or v:IsA("MeshPart") then	task.spawn(function()	pcall(function()	endpoint:InvokeServer("Remove", {v})	end)	end)	    end	end	
+	else	
+
+	end	
+	--�Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i���Z��L���i��
+	]]) 	
+	
+	local index = 0	
+	
+	for _, v in ipairs(target:GetDescendants()) do	
+	    if v:IsA("BasePart") and not isPlayerPart(v) and not v:IsA("Terrain") then	
+	        index += 1	
+	
+	        local cf = v.CFrame
+           local comp = {cf:GetComponents()}
+
+	        local pos = cf.Position	
+	        local partType = "Normal"	
+	
+	        if v:IsA("TrussPart") then	
+	            partType = "Truss"	
+	        elseif v:IsA("WedgePart") then	
+	            partType = "Wedge"	
+	        elseif v:IsA("CornerWedgePart") then	
+	            partType = "Corner"	
+	        elseif v:IsA("Seat") then	
+	            partType = "Seat"	
+	        elseif v:IsA("VehicleSeat") then	
+	            partType = "VehicleSeat"	
+	        elseif v:IsA("SpawnLocation") then	
+	            partType = "Spawn"	
+	        elseif v:IsA("Part") then	
+	            if v.Shape == Enum.PartType.Ball then	
+	                partType = "Ball"	
+	            elseif v.Shape == Enum.PartType.Cylinder then	
+	                partType = "Cylinder"	
+	            end	
+	        end	
+	
+	        add("partDefs["..index.."]={shape=\""..partType.."\",cframe=CFrame.new("..table.concat(comp,",")..")}\n")
+	        local decoStr = "{"
+	        for _,d in ipairs(v:GetChildren()) do
+	        	if d:IsA("Sparkles") then
+	        		decoStr ..=
+			        	"{Type='Sparkles',Color=Color3.new("..
+		        		d.SparkleColor.R..","..
+	        			d.SparkleColor.G..","..
+		        		d.SparkleColor.B..")},"
+
+	        	elseif d:IsA("Smoke") then
+	        		decoStr ..=
+		        		"{Type='Smoke',"..
+			        	"Color=Color3.new("..
+		        		d.Color.R..","..
+		        		d.Color.G..","..
+			        	d.Color.B.."),"..
+		        		"Size="..d.Size..","..
+		        		"Opacity="..d.Opacity..","..
+			        	"RiseVelocity="..d.RiseVelocity..
+		        		"},"
+
+	        	elseif d:IsA("Fire") then
+	        		decoStr ..=
+	        			"{Type='Fire',"..
+	        			"Color=Color3.new("..
+		        		d.Color.R..","..
+		        		d.Color.G..","..
+		        		d.Color.B.."),"..
+			        	"SecondaryColor=Color3.new("..
+		        		d.SecondaryColor.R..","..
+			        	d.SecondaryColor.G..","..
+		        		d.SecondaryColor.B.."),"..
+		        		"Heat="..d.Heat..","..
+				        "Size="..d.Size..
+		        		"},"
+	        	end
+	        end
+	        decoStr ..= "}"
+	        local surfStr ="{Top='"..tostring(v.TopSurface):gsub("Enum.SurfaceType.","").."',Bottom='"..tostring(v.BottomSurface):gsub("Enum.SurfaceType.","").."',Left='"..tostring(v.LeftSurface):gsub("Enum.SurfaceType.","").."',Right='"..tostring(v.RightSurface):gsub("Enum.SurfaceType.","").."',Front='"..tostring(v.FrontSurface):gsub("Enum.SurfaceType.","").."',Back='"..tostring(v.BackSurface):gsub("Enum.SurfaceType.","").."'}"
+	        add("partData["..index.."]={".."size=Vector3.new("..v.Size.X..","..v.Size.Y..","..v.Size.Z.."),".."color=Color3.new("..v.Color.R..","..v.Color.G..","..v.Color.B.."),".."name="..string.format("%q",v.Name)..",".."trans="..v.Transparency..",".."reflect="..v.Reflectance..",".."collide="..tostring(v.CanCollide)..",".."anchored="..tostring(v.Anchored)..",".."material=Enum.Material."..tostring(v.Material):gsub("Enum.Material.","")..",".."decorations="..decoStr..",".."surfaces="..surfStr.."}\n")
+
+	    end	
+	end	
+	---- part [⟩ function 
+	add([[	
+	
+
+
+
+
+	local finished = false	
+	local P = {}	
+	local pending = 0	
+	
+	for id, def in pairs(partDefs) do	
+	    pending += 1	
+	
+	    task.spawn(function()	
+	        local ok, part = pcall(function()	
+	            return endpoint:InvokeServer("CreatePart", def.shape, def.cframe, workspace)	
+	        end)	
+	
+	        if ok and part then	
+	            P[id] = part	
+	        end	
+	
+	        pending -= 1	
+	    end)	
+	end	
+	for id,data in pairs(partData) do
+	    	local p = P[id]
+
+	    	if p and data.decorations then
+		    	for _,dec in ipairs(data.decorations) do
+
+		    		if dec.Type == "Sparkles" then
+		    			endpoint:InvokeServer("SyncDecorate",{{
+		    				Part = p,
+				    		DecorationType = "Sparkles",
+			    			SparkleColor = dec.Color
+			    		}})
+
+		    		elseif dec.Type == "Smoke" then
+		    			endpoint:InvokeServer("SyncDecorate",{{
+					    	Part = p,
+			    			DecorationType = "Smoke",
+					    	Color = dec.Color,
+				    		Size = dec.Size,
+				    		Opacity = dec.Opacity,
+			    			RiseVelocity = dec.RiseVelocity
+		    			}})
+
+		    		elseif dec.Type == "Fire" then
+			    		endpoint:InvokeServer("SyncDecorate",{{
+				    		Part = p,
+			    			DecorationType = "Fire",
+				    		Color = dec.Color,
+					    	SecondaryColor = dec.SecondaryColor,
+				    		Heat = dec.Heat,
+				    		Size = dec.Size
+			    		}})
+			    	end
+
+	    		end
+	    	end
+
+	    	if p and data.surfaces then
+	    		endpoint:InvokeServer("SyncSurface",{{
+			    	Part = p,
+		    		Surfaces = {
+		    			Top = Enum.SurfaceType[data.surfaces.Top],
+			    		Bottom = Enum.SurfaceType[data.surfaces.Bottom],
+			    		Left = Enum.SurfaceType[data.surfaces.Left],
+			    		Right = Enum.SurfaceType[data.surfaces.Right],
+				    	Front = Enum.SurfaceType[data.surfaces.Front],
+			    		Back = Enum.SurfaceType[data.surfaces.Back]
+		    		}
+		    	}})
+	    	end
+	    end
+
+	    	while pending > 0 do task.wait() end	
+	    	finished = true	
+
+
+	]])	
+	
+add([[
+	local resizeBatch={}	
+	local colorBatch={}	
+	local matBatch={}	
+	local colBatch={}	
+	local anchorBatch={}	
+	local rotateBatch = {}	
+	local lightData = {}	
+	local extraData = {}	
+	local moveBatch = {}	
+
+	for id,data in pairs(partData) do	
+	    local p = P[id]	
+	
+	     task.spawn(function()	
+	
+	             if p then	
+	                resizeBatch[#resizeBatch+1]={Part=p,CFrame=p.CFrame,Size=data.size}	
+	                colorBatch[#colorBatch+1]={Part=p,Color=data.color,UnionColoring=false}	
+	                matBatch[#matBatch+1]={Part=p,Material=data.material,Transparency=data.trans,Reflectance=data.reflect}
+	                colBatch[#colBatch+1]={Part=p,CanCollide=data.collide}	
+	                anchorBatch[#anchorBatch+1]={Part=p,Anchored=data.anchored}	
+	                rotateBatch[#rotateBatch+1] = {Part = p,CFrame = partDefs[id].cframe}	
+	                if data.name and data.name ~= "" then	
+	                        endpoint:InvokeServer("SetName",{p},data.name)	
+	                end	
+
+	                        endpoint:InvokeServer("SetLocked",{p},true)	
+	            end	
+	
+	   end) 	
+	
+	end	
+	
+if #rotateBatch > 0 then endpoint:InvokeServer("SyncRotate", rotateBatch) end
+if #resizeBatch>0 then endpoint:InvokeServer("SyncResize",resizeBatch) end
+if #colorBatch>0 then endpoint:InvokeServer("SyncColor",colorBatch) end
+if #matBatch>0 then endpoint:InvokeServer("SyncMaterial",matBatch) end
+if #anchorBatch>0 then endpoint:InvokeServer("SyncAnchor",anchorBatch) end
+if #colBatch>0 then endpoint:InvokeServer("SyncCollision",colBatch) end
+	
+	if doSyncMoveGroup == true then	
+	if hrp then local firstPart = nil for _,p in pairs(P) do if p then firstPart = p break end end if firstPart then local pivotCF = firstPart.CFrame 	
+	      local targetCF =	
+	            CFrame.new(hrp.Position, hrp.Position + hrp.CFrame.LookVector)	
+	            * CFrame.Angles(0, math.pi, 0)	
+	            + hrp.CFrame.LookVector * 70	
+	            + Vector3.new(0,154,0)	
+	
+	     for _,p in pairs(P) do if p then local offset = pivotCF:ToObjectSpace(p.CFrame) local newCF = targetCF * offset table.insert(moveBatch,{ Part = p,CFrame = newCF}) end end	
+	        endpoint:InvokeServer("SyncMove", moveBatch)	
+	    end	
+	end	
+	else	
+	end	
+
+]])	
+
+
+	local idx = 0	
+
+	for _, v in ipairs(target:GetDescendants()) do	
+	    if v:IsA("BasePart") and not isPlayerPart(v) and not v:IsA("Terrain") then	
+	        idx += 1	
+	        local varName = "P["..idx.."]"	
+	        local handledMesh = false
+
+	        if v:IsA("MeshPart") then
+	            local meshType = "FileMesh"
+
+	            local function safeDiv(a,b) return b ~= 0 and a/b or 1 end
+	            local fixedScale = Vector3.new(safeDiv(v.Size.X,v.MeshSize.X), safeDiv(v.Size.Y,v.MeshSize.Y), safeDiv(v.Size.Z,v.MeshSize.Z))
+
+	            add("task.spawn(function()\n")
+	            add("  if "..varName.." then\n")
+	            add("    endpoint:InvokeServer(\"CreateMeshes\", {{Part="..varName.."}})\n")
+	            add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",MeshType=Enum.MeshType."..meshType.."}})\n")
+
+	            if v.MeshId ~= "" then
+ 	               add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",MeshId=\""..v.MeshId.."\"}})\n")
+	            end
+
+	            if v.TextureID ~= "" then
+	                add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",TextureId=\""..v.TextureID.."\"}})\n")
+	            end
+
+	            add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",Scale=Vector3.new("..fixedScale.X..","..fixedScale.Y..","..fixedScale.Z..")}})\n")
+	            add("  end\n")
+    	        add("end)\n\n")
+	        end
+	
+	       for _, m in ipairs(v:GetChildren()) do	
+	           if m:IsA("SpecialMesh") then	
+	        local meshType
+
+	        if m.MeshId ~= "" then
+	            meshType = "FileMesh"
+	        else
+	            meshType = tostring(m.MeshType):gsub("Enum.MeshType.","")
+	        end
+
+	                handledMesh = true	
+	                add("task.spawn(function()\n")	
+	                add("  if "..varName.." then\n")	
+	                add("    endpoint:InvokeServer(\"CreateMeshes\", {{Part="..varName.."}})\n")	
+	                add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",MeshType=Enum.MeshType."..meshType.."}})\n")	
+	                if m.MeshId ~= "" then	
+	                    add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",MeshId=\""..m.MeshId.."\"}})\n")	
+	                end	
+	                if m.TextureId ~= "" then	
+	                    add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",TextureId=\""..m.TextureId.."\"}})\n")	
+	                end	
+	
+	                add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",Scale=Vector3.new("..m.Scale.X..","..m.Scale.Y..","..m.Scale.Z..")}})\n")	
+	                add("    endpoint:InvokeServer(\"SyncMesh\", {{Part="..varName..",Offset=Vector3.new("..m.Offset.X..","..m.Offset.Y..","..m.Offset.Z..")}})\n")	
+	                add("  end\n")	
+	                add("end)\n\n")	
+	                break	
+	            end	
+	        end	
+
+local faceMap = {}
+
+for _, d in ipairs(v:GetChildren()) do
+    if d:IsA("Decal") or d:IsA("Texture") then
+        local face = d.Face.Name
+
+        if not faceMap[face] then
+            faceMap[face] = d
+        else
+            local current = faceMap[face]
+
+            if d:IsA("Texture") and current:IsA("Decal") then
+                faceMap[face] = d
+            end
+        end
+    end
+end
+
+for face, d in pairs(faceMap) do
+    if d.Texture and d.Texture ~= "" then
+
+        local texType = d:IsA("Texture") and "Texture" or "Decal"
+
+        add("task.spawn(function()\n")
+        add("  if " .. varName .. " then\n")
+
+        add("    endpoint:InvokeServer(\"CreateTextures\", {{Part=" .. varName ..
+            ",Face=Enum.NormalId." .. face ..
+            ",TextureType=\"" .. texType .. "\"}})\n")
+
+        add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+            ",Face=Enum.NormalId." .. face ..
+            ",TextureType=\"" .. texType ..
+            "\",Texture=\"" .. d.Texture .. "\"}})\n")
+
+        if d.Transparency and d.Transparency > 0 then
+            add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+                ",Face=Enum.NormalId." .. face ..
+                ",TextureType=\"" .. texType ..
+                "\",Transparency=" .. d.Transparency .. "}})\n")
+        end
+
+        if d:IsA("Texture") then
+
+            add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+                ",Face=Enum.NormalId." .. face ..
+                ",TextureType=\"Texture\"" ..
+                ",StudsPerTileU=" .. d.StudsPerTileU .. "}})\n")
+
+            add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+                ",Face=Enum.NormalId." .. face ..
+                ",TextureType=\"Texture\"" ..
+                ",StudsPerTileV=" .. d.StudsPerTileV .. "}})\n")
+--[=[
+            add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+                ",Face=Enum.NormalId." .. face ..
+                ",TextureType=\"Texture\"" ..
+                ",OffsetStudsU=" .. d.OffsetStudsU .. "}})\n")
+
+            add("    endpoint:InvokeServer(\"SyncTexture\", {{Part=" .. varName ..
+                ",Face=Enum.NormalId." .. face ..
+                ",TextureType=\"Texture\"" ..
+                ",OffsetStudsV=" .. d.OffsetStudsV .. "}})\n")
+]=]
+        end
+
+        add("  end\n")
+        add("end)\n\n")
+    end
+end
+     
+    for _, l in ipairs(v:GetChildren()) do	
+	    if l:IsA("PointLight") then	
+	        add("task.spawn(function()\n")	
+	        add("if "..varName.." then\n")	
+	        add("    endpoint:InvokeServer(\"CreateLights\", {{Part="..varName..",LightType=\"PointLight\"}})\n")	
+	        add("    endpoint:InvokeServer(\"SyncLighting\", {{Part="..varName..",LightType=\"PointLight\",Brightness="..l.Brightness..",Range="..l.Range..",Color=Color3.new("..l.Color.R..","..l.Color.G..","..l.Color.B.."),Shadows="..tostring(l.Shadows).."}})\n")	
+	        add("end\n")	
+	        add("end)\n")	
+	    end	
+	
+	    if l:IsA("SpotLight") then	
+	        local face = tostring(l.Face):gsub("Enum.NormalId.","")	
+	
+	        add("task.spawn(function()\n")	
+	        add("if "..varName.." then\n")	
+	        add("    endpoint:InvokeServer(\"CreateLights\", {{Part="..varName..",LightType=\"SpotLight\"}})\n")	
+	        add("    endpoint:InvokeServer(\"SyncLighting\", {{Part="..varName..",LightType=\"SpotLight\",Brightness="..l.Brightness..",Range="..l.Range..",Angle="..l.Angle..",Face=Enum.NormalId."..face..",Color=Color3.new("..l.Color.R..","..l.Color.G..","..l.Color.B.."),Shadows="..tostring(l.Shadows).."}})\n")	
+	        add("end\n")	
+	        add("end)\n\n")	
+	    end	
+
+if l:IsA("SurfaceLight") then
+    local face = tostring(l.Face):gsub("Enum.NormalId.","")
+
+    add("task.spawn(function()\n")
+    add("if "..varName.." then\n")
+    add("    endpoint:InvokeServer(\"CreateLights\", {{Part="..varName..",LightType=\"SurfaceLight\"}})\n")
+    add("    endpoint:InvokeServer(\"SyncLighting\", {{Part="..varName..",LightType=\"SurfaceLight\""..",Brightness="..l.Brightness..",Range="..l.Range..",Angle="..l.Angle..",Face=Enum.NormalId."..face..",Color=Color3.new("..l.Color.R..","..l.Color.G..","..l.Color.B..")"..",Shadows="..tostring(l.Shadows).."}})\n")
+    add("end\n")
+    add("end)\n\n")
+end
+
+	end	
+	    end	-- idx
+	end	
+
+	add([[
+   wait(1.5)
+
+	task.spawn(function()	
+
+   for _, data in ipairs(extraData) do
+       local p = P[data.id]
+
+       if p then
+
+           if data.type == "Decoration" then
+               endpoint:InvokeServer("CreateDecorations", {{
+                   Part = p,
+                   DecorationType = data.dec
+               }})
+           end
+
+           if data.type == "Surface" then
+               endpoint:InvokeServer("SyncSurface", {{
+                   Part = p,
+                   Surfaces = {
+                       Top = Enum.SurfaceType[data.surf.Top],
+                       Bottom = Enum.SurfaceType[data.surf.Bottom],
+                       Left = Enum.SurfaceType[data.surf.Left],
+                       Right = Enum.SurfaceType[data.surf.Right],
+                       Front = Enum.SurfaceType[data.surf.Front],
+                       Back = Enum.SurfaceType[data.surf.Back]
+                   }
+               }})
+           end
+       end
+   end
+   end)
+   ]])
+
+	for _, s in ipairs(target:GetDescendants()) do	
+	    if s:IsA("Sound") and s.SoundId and s.SoundId ~= "" then	
+	        local id = GetAssetId(s.SoundId)	
+	        if id then	
+	            add("music("..id..","..(s.PlaybackSpeed or 1)..","..(s.Volume or 1)..")\n")	
+	            break	
+	        end	
+	    end	
+	end	
+	
+	add([[	
+	if finished then	
+	    if RequestCommand then	
+	        RequestCommand:InvokeServer("/savemap")	
+	        RequestCommand:InvokeServer("/res all")	
+           RequestCommand:InvokeServer("/btools me")	
+         --  RequestCommand:InvokeServer("/sh map Made By 0zca")	
+	    end	
+	end	
+	]])	
+	 	
+	flush("F3x-System")	
+	elseif modeIndex == 3 then 	
+
+local id = 0
+local map = {}
+local counters = {}
+local function newVar(class)
+	class = class:lower()
+	counters[class] = (counters[class] or 0) + 1
+	return class .. counters[class]
+end
+
+
+local function convertObj(obj, parent, isRoot)
+    if isPlayerPart(obj) then
+        return ""
+    end
+
+    if obj:IsDescendantOf(game.Players) then
+        return ""
+    end
+
+	local var
+
+if isRoot then
+    var = parent
+    map[obj] = var
+else
+    var = newVar(obj.ClassName)
+    map[obj] = var
+end
+
+
+local px,py,pz,
+r00,r01,r02,
+r10,r11,r12,
+r20,r21,r22
+
+
+local txt = ""
+
+if obj == workspace then
+	txt ..= ""..var.." = Instance.new('Folder')\n"
+	txt ..= var..".Name = 'gavinRGB2 Convert'\n"
+	txt ..= var..".Parent = workspace\n"
+else
+	txt ..= ""..var.." = Instance.new('"..obj.ClassName.."')\n"
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".Parent = "..parent.."\n"
+end
+
+if obj:IsA("BasePart") then
+	txt ..= var .. ".Size = Vector3.new("
+		.. obj.Size.X .. ", "
+		.. obj.Size.Y .. ", "
+		.. obj.Size.Z .. ")\n"
+	local cf = obj:GetPivot()
+	local px, py, pz,
+		r00, r01, r02,
+		r10, r11, r12,
+		r20, r21, r22 = cf:GetComponents()
+	txt ..= var .. ".CFrame = CFrame.new("
+		.. px .. ", " .. py .. ", " .. pz .. ", "
+		.. r00 .. ", " .. r01 .. ", " .. r02 .. ", "
+		.. r10 .. ", " .. r11 .. ", " .. r12 .. ", "
+		.. r20 .. ", " .. r21 .. ", " .. r22 .. ")\n"
+	txt ..= var .. ".Color = Color3.new("
+		.. obj.Color.R .. ", "
+		.. obj.Color.G .. ", "
+		.. obj.Color.B .. ")\n"
+	txt ..= var .. ".Material = Enum.Material."
+		.. tostring(obj.Material):gsub("Enum.Material.", "") .. "\n"
+	txt ..= var .. ".MaterialVariant = "
+		.. string.format("%q", obj.MaterialVariant) .. "\n"
+	txt ..= var .. ".Reflectance = "
+		.. tostring(obj.Reflectance) .. "\n"
+	txt ..= var .. ".Transparency = "
+		.. tostring(obj.Transparency) .. "\n"
+	txt ..= var .. ".Anchored = "
+		.. tostring(obj.Anchored) .. "\n"
+	txt ..= var .. ".CanCollide = "
+		.. tostring(obj.CanCollide) .. "\n"
+	txt ..= var .. ".CanTouch = "
+		.. tostring(obj.CanTouch) .. "\n"
+	txt ..= var .. ".CanQuery = "
+		.. tostring(obj.CanQuery) .. "\n"
+	txt ..= var .. ".CastShadow = "
+		.. tostring(obj.CastShadow) .. "\n"
+	txt ..= var .. ".Massless = "
+		.. tostring(obj.Massless) .. "\n"
+	txt ..= var .. ".CollisionGroup = "
+		.. string.format("%q", obj.CollisionGroup) .. "\n"
+	txt ..= var .. ".CollisionGroupId = "
+		.. tostring(obj.CollisionGroupId) .. "\n"
+	local physical = obj.CustomPhysicalProperties
+	if physical then
+		txt ..= var .. ".CustomPhysicalProperties = PhysicalProperties.new("
+			.. physical.Density .. ", "
+			.. physical.Friction .. ", "
+			.. physical.Elasticity .. ", "
+			.. physical.FrictionWeight .. ", "
+			.. physical.ElasticityWeight .. ")\n"
+	else
+		txt ..= var .. ".CustomPhysicalProperties = nil\n"
+	end
+	txt ..= var .. ".TopSurface = Enum.SurfaceType."
+		.. tostring(obj.TopSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	txt ..= var .. ".BottomSurface = Enum.SurfaceType."
+		.. tostring(obj.BottomSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	txt ..= var .. ".LeftSurface = Enum.SurfaceType."
+		.. tostring(obj.LeftSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	txt ..= var .. ".RightSurface = Enum.SurfaceType."
+		.. tostring(obj.RightSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	txt ..= var .. ".FrontSurface = Enum.SurfaceType."
+		.. tostring(obj.FrontSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	txt ..= var .. ".BackSurface = Enum.SurfaceType."
+		.. tostring(obj.BackSurface):gsub("Enum.SurfaceType.", "") .. "\n"
+	if obj:IsA("Part") then
+		txt ..= var .. ".Shape = Enum.PartType." .. tostring(obj.Shape):gsub("Enum.PartType.", "") .. "\n"
+	end
+	local r = obj.Rotation
+	if r.X == 0 and r.Y == 0 and r.Z == 0 then
+		txt ..= "--" .. var .. ".Rotation = Vector3.new(0, 0, 0)\n"
+	else
+		txt ..= var .. ".Rotation = Vector3.new("
+			.. r.X .. ", "
+			.. r.Y .. ", "
+			.. r.Z .. ")\n"
+	end
+end
+
+	if obj:IsA("MeshPart") then
+
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".MeshId = '"..obj.MeshId.."'\n"
+	txt ..= var..".TextureID = '"..obj.TextureID.."'\n"
+
+	txt ..= var..".Material = Enum.Material."..
+	tostring(obj.Material):gsub("Enum.Material.", "").."\n"
+
+	txt ..= var..".DoubleSided = "..tostring(obj.DoubleSided).."\n"
+
+end
+
+	if obj:IsA("UnionOperation") then
+
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".UsePartColor = true\n"
+
+	txt ..= var..".Color = Color3.new("
+	..obj.Color.R..","..obj.Color.G..","..obj.Color.B..")\n"
+
+	txt ..= var..".Material = Enum.Material."..
+	tostring(obj.Material):gsub("Enum.Material.", "").."\n"
+end
+local function esc(s) return tostring(s):gsub("'", "\\'") end
+local function udim2(v)
+	return "UDim2.new("..
+		v.X.Scale..","..v.X.Offset..","..
+		v.Y.Scale..","..v.Y.Offset..")"
+end
+if obj:IsA("GuiObject") then
+	txt ..= var..".Name = '"..esc(obj.Name).."'\n"
+	txt ..= var..".Position = "..udim2(obj.Position).."\n"
+	txt ..= var..".Size = "..udim2(obj.Size).."\n"
+	txt ..= var..".AnchorPoint = Vector2.new("..obj.AnchorPoint.X..","..obj.AnchorPoint.Y..")\n"
+	txt ..= var..".BackgroundTransparency = "..obj.BackgroundTransparency.."\n"
+	txt ..= var..".BackgroundColor3 = Color3.fromRGB("		..math.floor(obj.BackgroundColor3.R*255)..","		..math.floor(obj.BackgroundColor3.G*255)..","		..math.floor(obj.BackgroundColor3.B*255)..")\n"
+end
+
+if obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox") then
+	txt ..= var..".Text = '"..esc(obj.Text).."'\n"
+	txt ..= var..".TextScaled = "..tostring(obj.TextScaled).."\n"
+	txt ..= var..".TextSize = "..obj.TextSize.."\n"
+	txt ..= var..".TextColor3 = Color3.fromRGB("		..math.floor(obj.TextColor3.R*255)..","		..math.floor(obj.TextColor3.G*255)..","		..math.floor(obj.TextColor3.B*255)..")\n"
+end
+if obj:IsA("ImageLabel") or obj:IsA("ImageButton") then
+	txt ..= var..".Image = '"..esc(obj.Image).."'\n"
+	txt ..= var..".ImageTransparency = "..obj.ImageTransparency.."\n"
+end
+if obj:IsA("ViewportFrame") then
+	txt ..= var..".CurrentCamera = nil\n"
+	txt ..= var..".BackgroundTransparency = "..obj.BackgroundTransparency.."\n"
+end
+if obj:IsA("SurfaceGui") then
+	txt ..= var..".Face = Enum.NormalId."..obj.Face.Name.."\n"
+	txt ..= var..".CanvasSize = Vector2.new("		..obj.CanvasSize.X..","..obj.CanvasSize.Y..")\n"
+	txt ..= var..".AlwaysOnTop = "..tostring(obj.AlwaysOnTop).."\n"
+end
+if obj:IsA("Decal") then
+	txt ..= var..".Texture = '"..esc(obj.Texture).."'\n"
+	txt ..= var..".Transparency = "..obj.Transparency.."\n"
+	txt ..= var..".Face = Enum.NormalId."..obj.Face.Name.."\n"
+end
+if obj:IsA("Texture") then
+	txt ..= var..".Texture = '"..esc(obj.Texture).."'\n"
+	txt ..= var..".Transparency = "..obj.Transparency.."\n"
+	txt ..= var..".Face = Enum.NormalId."..obj.Face.Name.."\n"
+	txt ..= var..".StudsPerTileU = "..obj.StudsPerTileU.."\n"
+	txt ..= var..".StudsPerTileV = "..obj.StudsPerTileV.."\n"
+	txt ..= var..".OffsetStudsU = "..obj.OffsetStudsU.."\n"
+	txt ..= var..".OffsetStudsV = "..obj.OffsetStudsV.."\n"
+end
+
+
+	if obj:IsA("SpecialMesh") then
+
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".MeshId = '"..obj.MeshId.."'\n"
+	txt ..= var..".TextureId = '"..obj.TextureId.."'\n"
+
+	txt ..= var..".Scale = Vector3.new("
+	..obj.Scale.X..","..obj.Scale.Y..","..obj.Scale.Z..")\n"
+   txt ..= var..".Offset = Vector3.new("
+	..obj.Offset.X..","..obj.Offset.Y..","..obj.Offset.Z..")\n"
+	txt ..= var..".MeshType = Enum.MeshType."..obj.MeshType.Name.."\n"
+
+end
+
+
+	if obj:IsA("Attachment") then
+      txt ..= var..".Name = '"..obj.Name.."'\n"
+		local cf = {obj.CFrame:GetComponents()}
+		txt ..= var..".CFrame = CFrame.new("
+		..table.concat(cf,",")..")\n"
+
+	end
+if obj:IsA("Folder") then
+   txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= "-- Folder\n"
+end
+
+if obj:IsA("RemoteEvent") or obj:IsA("RemoteFunction") then
+   txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= "-- Remote\n"
+end
+	if obj:IsA("ParticleEmitter") then
+
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+	txt ..= var..".Rate = "..obj.Rate.."\n"
+
+	txt ..= var..".Texture = '"..obj.Texture.."'\n"
+
+	txt ..= var..".Lifetime = NumberRange.new("
+	..obj.Lifetime.Min..","..obj.Lifetime.Max..")\n"
+
+	txt ..= var..".Speed = NumberRange.new("
+	..obj.Speed.Min..","..obj.Speed.Max..")\n"
+
+	txt ..= var..".Rotation = NumberRange.new("
+	..obj.Rotation.Min..","..obj.Rotation.Max..")\n"
+
+	txt ..= var..".RotSpeed = NumberRange.new("
+	..obj.RotSpeed.Min..","..obj.RotSpeed.Max..")\n"
+
+	txt ..= var..".SpreadAngle = Vector2.new("
+	..obj.SpreadAngle.X..","..obj.SpreadAngle.Y..")\n"
+
+	txt ..= var..".Size = NumberSequence.new("
+	..obj.Size.Keypoints[1].Value..")\n"
+
+	txt ..= var..".Transparency = NumberSequence.new("
+	..obj.Transparency.Keypoints[1].Value..")\n"
+
+	local c = obj.Color.Keypoints[1].Value
+
+	txt ..= var..".Color = ColorSequence.new(Color3.new("
+	..c.R..","..c.G..","..c.B.."))\n"
+
+end
+
+	if obj:IsA("Trail") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".Lifetime = "..obj.Lifetime.."\n"
+	txt ..= var..".MinLength = "..obj.MinLength.."\n"
+	txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+
+	txt ..= var..".Transparency = NumberSequence.new("
+	..obj.Transparency.Keypoints[1].Value..")\n"
+
+	txt ..= var..".WidthScale = NumberSequence.new("
+	..obj.WidthScale.Keypoints[1].Value..")\n"
+
+	local c = obj.Color.Keypoints[1].Value
+
+	txt ..= var..".Color = ColorSequence.new(Color3.new("
+	..c.R..","..c.G..","..c.B.."))\n"
+end
+
+	if obj:IsA("Beam") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".Width0 = "..obj.Width0.."\n"
+	txt ..= var..".Width1 = "..obj.Width1.."\n"
+
+	txt ..= var..".Brightness = "..obj.Brightness.."\n"
+	txt ..= var..".LightEmission = "..obj.LightEmission.."\n"
+
+	txt ..= var..".Transparency = NumberSequence.new("
+	..obj.Transparency.Keypoints[1].Value..")\n"
+
+	local c = obj.Color.Keypoints[1].Value
+
+	txt ..= var..".Color = ColorSequence.new(Color3.new("
+	..c.R..","..c.G..","..c.B.."))\n"
+end
+
+	if obj:IsA("PointLight") or obj:IsA("SpotLight") or obj:IsA("SurfaceLight") then
+
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+
+	txt ..= var..".Brightness = "..obj.Brightness.."\n"
+	txt ..= var..".Range = "..obj.Range.."\n"
+
+	txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+
+	txt ..= var..".Color = Color3.new("
+	..obj.Color.R..","..obj.Color.G..","..obj.Color.B..")\n"
+
+end
+
+	if obj:IsA("SurfaceAppearance") then
+
+		txt ..= var..".ColorMap = '"..obj.ColorMap.."'\n"
+
+	end
+
+	if obj:IsA("Sound") then
+      txt ..= var..".Name = '"..obj.Name.."'\n"
+		txt ..= var..".SoundId = '"..obj.SoundId.."'\n"
+		txt ..= var..".Volume = "..obj.Volume.."\n"
+		txt ..= var..".PlaybackSpeed = "..obj.PlaybackSpeed.."\n"
+      txt ..= var..".Pitch = "..obj.Pitch.."\n"
+		txt ..= var..".Looped = "..tostring(obj.Looped).."\n"
+		txt ..= var..".Playing = "..tostring(obj.Playing).."\n"
+	end
+
+	local function get(v)
+		return map[v] or "nil"
+	end
+		local function CFrameToCode(cf)
+		    local x, y, z, r00, r01, r02, r10, r11, r12, r20, r21, r22 = cf:GetComponents()
+		    return string.format(        "CFrame.new(%.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g, %.9g)",        x, y, z,        r00, r01, r02,        r10, r11, r12,        r20, r21, r22    )
+		end
+
+if obj:IsA("Motor6D") then
+    txt ..= var..".Part0 = "..get(obj.Part0).."\n"
+    txt ..= var..".Part1 = "..get(obj.Part1).."\n"
+    txt ..= var..".C0 = "..CFrameToCode(obj.C0).."\n"
+    txt ..= var..".C1 = "..CFrameToCode(obj.C1).."\n"
+    txt ..= var..".Name = "..string.format("%q", obj.Name).."\n"
+    txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+
+elseif obj:IsA("Weld") then
+    txt ..= var..".Part0 = "..get(obj.Part0).."\n"
+    txt ..= var..".Part1 = "..get(obj.Part1).."\n"
+    txt ..= var..".C0 = "..CFrameToCode(obj.C0).."\n"
+    txt ..= var..".C1 = "..CFrameToCode(obj.C1).."\n"
+    txt ..= var..".Name = "..string.format("%q", obj.Name).."\n"
+    txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+
+	elseif obj:IsA("WeldConstraint") then
+		txt ..= var..".Part0 = "..get(obj.Part0).."\n"
+		txt ..= var..".Part1 = "..get(obj.Part1).."\n"
+		txt ..= var..".Name = "..string.format("%q", obj.Name).."\n"
+		txt ..= var..".Enabled = "..tostring(obj.Enabled).."\n"
+
+		elseif obj:IsA("Snap") then
+		    txt ..= var..".Part0 = "..get(obj.Part0).."\n"
+		    txt ..= var..".Part1 = "..get(obj.Part1).."\n"
+		    txt ..= var..".C0 = "..CFrameToCode(obj.C0).."\n"
+		    txt ..= var..".C1 = "..CFrameToCode(obj.C1).."\n"
+		    txt ..= var..".Name = "..string.format("%q", obj.Name).."\n"
+		end
+
+		if obj:IsA("StringValue") then
+		    txt ..= var .. ".Value = " .. string.format("%q", obj.Value) .. "\n"
+
+		elseif obj:IsA("IntValue") or obj:IsA("NumberValue") then
+		    txt ..= var .. ".Value = " .. tostring(obj.Value) .. "\n"
+
+		elseif obj:IsA("BoolValue") then
+		    txt ..= var .. ".Value = " .. tostring(obj.Value) .. "\n"
+
+		elseif obj:IsA("Color3Value") then
+		    local c = obj.Value
+		    txt ..= var .. ".Value = Color3.new(" .. c.R .. ", " .. c.G .. ", " .. c.B .. ")\n"
+
+		elseif obj:IsA("CFrameValue") then
+		    txt ..= var .. ".Value = CFrame.new(" .. tostring(obj.Value) .. ")\n"
+
+		elseif obj:IsA("ObjectValue") then
+		    txt ..= var .. ".Value = " .. get(obj.Value) .. "\n"
+		end
+
+if obj:IsA("Humanoid") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".Health = "..obj.Health.."\n"
+	txt ..= var..".MaxHealth = "..obj.MaxHealth.."\n"
+	txt ..= var..".WalkSpeed = "..obj.WalkSpeed.."\n"
+	txt ..= var..".JumpPower = "..obj.JumpPower.."\n"
+	txt ..= var..".HipHeight = "..obj.HipHeight.."\n"
+	txt ..= var..".AutoRotate = "..tostring(obj.AutoRotate).."\n"
+	txt ..= var..".BreakJointsOnDeath = "..tostring(obj.BreakJointsOnDeath).."\n"
+   txt ..= var..".RigType = Enum.HumanoidRigType."..obj.RigType.Name.."\n"
+	txt ..= var..".RequiresNeck = "..tostring(obj.RequiresNeck).."\n"
+end
+if obj:IsA("CharacterMesh") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".BodyPart = Enum.BodyPart."..obj.BodyPart.Name.."\n"
+	txt ..= var..".MeshId = '"..(obj.MeshId or "").."'\n"
+	txt ..= var..".BaseTextureId = '"..(obj.BaseTextureId or "").."'\n"
+	txt ..= var..".OverlayTextureId = '"..(obj.OverlayTextureId or "").."'\n"
+end
+if obj:IsA("Vector3Value") then
+    local v = obj.Value
+    txt ..= var .. ".Value = Vector3.new(" ..        tostring(v.X) .. ", " ..        tostring(v.Y) .. ", " ..        tostring(v.Z) .. ")\n"
+end
+if obj:IsA("Pants") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".PantsTemplate = '"..(obj.PantsTemplate or "").."'\n"
+end
+if obj:IsA("Shirt") then
+	txt ..= var..".Name = '"..obj.Name.."'\n"
+	txt ..= var..".ShirtTemplate = '"..(obj.ShirtTemplate or "").."'\n"
+end
+if (obj:IsA("Script") or obj:IsA("LocalScript") or obj:IsA("ModuleScript")) then
+	scriptBuffer = scriptBuffer or ""
+	scriptBuffer ..= "do\n"
+	scriptBuffer ..= "local script = Instance.new('"..obj.ClassName.."')\n"
+	scriptBuffer ..= "script.Name = "..string.format("%q",obj.Name).."\n"
+	scriptBuffer ..= "script.Parent = "..var.."\n\n"
+	local src = ""
+	pcall(function()		src = obj.Source	end)
+	if not src or src == "" then		src = "--[[ SOURCE LOCKED ]]"	end
+	scriptBuffer ..= src.."\n"
+	scriptBuffer ..= "end\n\n"
+	return ""
+end
+
+for _,c in ipairs(obj:GetChildren()) do
+	txt ..= convertObj(c,var,false)
+end
+
+if isRoot and obj:IsA("Model") and not isPlayerPart(obj) and not obj:IsA("TouchTransmitter") and not obj:IsA("Terrain") then
+
+	local cf = obj:GetPivot()
+	local py = cf.Position.Y
+
+	txt ..= "do\n"
+	txt ..= "local player = game:GetService('Players').LocalPlayer\n"
+	txt ..= "local char = player.Character or player.CharacterAdded:Wait()\n"
+	txt ..= "local hrp = char:WaitForChild('HumanoidRootPart')\n"
+	txt ..= "local forward = hrp.CFrame.LookVector\n"
+	txt ..= "local pos = hrp.Position + forward * 10 + Vector3.new(0,"..py..",0)\n"
+	txt ..= var..":PivotTo(CFrame.lookAt(pos, hrp.Position))\n"
+	txt ..= "end\n"
+
+	if scriptBuffer and scriptBuffer ~= "" then
+		txt ..= "\n--// Scripts \\\\\\--\n"
+		txt ..= scriptBuffer
+	end
+end
+
+return txt
+end
+
+local function convertModel(model)
+add([[
+--- Converted By 0zCaf
+local p9=game:GetService("Players")
+local l2=game:GetService("Lighting")
+local w0=workspace
+local function x7(v1)	local n3=v1:FindFirstAncestorOfClass("Model")	return n3 and n3:FindFirstChildOfClass("Humanoid") end
+for _,q8 in pairs(w0:GetDescendants()) do	if q8:IsA("Terrain") then		q8:Clear()	elseif q8:IsA("BasePart") then				if not x7(q8) then			q8:Destroy()		end			end end
+l2:ClearAllChildren()
+game.StarterPack:ClearAllChildren()
+]])
+
+add("" .. model.Name .. " = Instance.new('Model')")
+add(model.Name .. ".Name = '" .. model.Name .. "'")
+add(model.Name .. ".Parent = workspace\n")
+for _, v in ipairs(model:GetChildren()) do
+    if not v:IsA("Camera")    and not v:IsA("Terrain")    and not obj:IsA("TouchTransmitter")    and not isPlayerPart(v) then
+        local code = convertObj(v, model.Name, false)
+        if code and code ~= "" then
+            add(code)
+        end
+    end
+end
+
+if scriptBuffer ~= "" then
+	add("\n--// Scripts \\--\n")
+	add(scriptBuffer)
+end
+
+add([[
+do
+local Players=p9
+local enabled = false
+if enabled == true then
+local skids = {}
+for _,v in ipairs(w0:GetDescendants()) do
+	if v:IsA("SpawnLocation") then
+		table.insert(skids,v)
+	end
+end
+if #skids > 0 then
+	local lastSpawn
+	local function pwnedYoulol()
+		if #skids == 1 then
+			return skids[1]
+		end
+		local pick
+		repeat
+			pick = skids[math.random(1,#skids)]
+		until pick ~= lastSpawn
+		lastSpawn = pick
+		return pick
+	end
+	local function titi(char)
+		local hrp = char:WaitForChild("HumanoidRootPart",4.4)
+		if not hrp then return end
+		local spawn = pwnedYoulol()
+		if spawn then
+			hrp.CFrame = spawn.CFrame + Vector3.new(0,2.3,0)
+		end
+	end
+	local function titi2(plr)
+		plr.CharacterAdded:Connect(titi)
+		if plr.Character then
+			task.spawn(titi,plr.Character)
+		end
+	end
+	for _,plr in ipairs(Players:GetPlayers()) do titi2(plr) end Players.PlayerAdded:Connect(titi2)
+end
+local player = Players.LocalPlayer local character = player.Character or player.CharacterAdded:Wait() local humanoid = character:WaitForChild("Humanoid") player.CharacterAdded:Connect(function(char) character = char humanoid = char:WaitForChild("Humanoid") end)
+local sitting = false local cooldown = false
+local cooldownTime = 1
+local currentWeld
+local jumpConnection
+local function Unsit(currentWeld)
+if not sitting then return end
+sitting = false
+if currentWeld and currentWeld.Parent then   currentWeld.Enabled = false	currentWeld:Destroy()	currentWeld = nil end
+if jumpConnection then		jumpConnection:Disconnect()		jumpConnection = nil end
+humanoid.Sit = false
+cooldown = true
+task.delay(cooldownTime, function() cooldown = false end)
+end
+local function SitOnSeat(seat)
+	if sitting or cooldown then return end
+	if not seat or not seat:IsDescendantOf(workspace) then return end
+	local root = character:FindFirstChild("HumanoidRootPart")
+	if not root then return end
+	sitting = true
+	character:MoveTo(seat.Position)
+	task.wait(0.04)
+	humanoid.Sit = true
+	humanoid.Jump = false
+	root.CFrame = seat.CFrame * CFrame.new(0, 1.56732728992, 0)
+	currentWeld = Instance.new("WeldConstraint")
+	currentWeld.Part0 = seat
+	currentWeld.Part1 = root
+	currentWeld.Parent = seat
+	jumpConnection = humanoid.Jumping:Connect(function(jumping)
+		if jumping then
+			Unsit(currentWeld)
+		end
+	end)
+end
+
+local function ConnectSeat(seat)
+if not (seat:IsA("Seat") or seat:IsA("VehicleSeat")) then
+return
+end
+seat.Touched:Connect(function(hit)
+if sitting or cooldown then
+return
+end
+local model = hit.Parent
+if not model then
+return
+end
+local hum = model:FindFirstChildOfClass("Humanoid")
+if hum ~= humanoid then return end
+SitOnSeat(seat)
+end)
+end
+
+for _, obj in ipairs(workspace:GetDescendants()) do if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end
+workspace.DescendantAdded:Connect(function(obj) if obj:IsA("Seat") or obj:IsA("VehicleSeat") then ConnectSeat(obj) end end)
+else end
+------ inspired by N3XULL
+end
+]])
+
+end
+
+	local dih	
+	local dihput = idk.Text	
+	
+	if dihput == "FullCode" then	
+	    dih = workspace	
+	else	
+	    dih = workspace:FindFirstChild(dihput, true)	
+	    if not dih then	
+	        output.Text = "TARGET NOT FOUND"	
+	        return	
+	    end	
+	end
+
+		if dih then
+			convertModel(dih)
+		end
+ flush("modelConvert")
+wait(.001)
+   elseif modeIndex == 4 then 	
+local player = game.Players.LocalPlayer
+local GUI_NAME = idk.Text
+local function fixName(name)
+    name = tostring(name or "Object")
+    name = name:gsub("%s+", "_")
+    name = name:gsub("[^%w_]", "")
+    if name == "" then name = "Object" end
+    if tonumber(name:sub(1,1)) then name = "obj_"..name end
+    return name
+end
+local function udim2(u)
+    return ("UDim2.new(%g,%g,%g,%g)"):format(u.X.Scale, u.X.Offset, u.Y.Scale, u.Y.Offset)
+end
+local function udim(u)
+    return ("UDim.new(%g,%g)"):format(u.Scale, u.Offset)
+end
+local function color3(c)
+    return ("Color3.fromRGB(%d,%d,%d)"):format(
+        math.floor(c.R*255),
+        math.floor(c.G*255),
+        math.floor(c.B*255)
+    )
+end
+local function vector2(v)
+    return ("Vector2.new(%g,%g)"):format(v.X, v.Y)
+end
+local function vector3(v)
+    return ("Vector3.new(%g,%g,%g)"):format(v.X, v.Y, v.Z)
+end
+
+local guisToConvert = {}
+if GUI_NAME == "FullCode" then
+    for _, g in ipairs(player.PlayerGui:GetChildren()) do
+        if g:IsA("ScreenGui") then
+            table.insert(guisToConvert, g)
+        end
+    end
+    if #guisToConvert == 0 then
+       warn("Tidak ada ScreenGui di PlayerGui.")
+        return
+    end
+else
+    local g = player.PlayerGui:FindFirstChild(GUI_NAME, true)
+    if not g then
+     warn("GUI '"..GUI_NAME.."' tidak ditemukan.")
+        return
+    end
+    guisToConvert = {g}
+end
+
+local output = ""
+local usedNames = {}
+local nameMap = {}
+output = output..[[
+-- gui to lua v2 By 0zCaf AKA gavinrgb2
+local v_u_1 = game:GetService("CoreGui")
+local v_u_2 = Instance.new("ScreenGui")
+v_u_2.Name = 'gui2luaAWK'
+v_u_2.Parent = v_u_1
+v_u_2.ResetOnSpawn = false
+-- // basic function
+function Draggy(frame) l=Instance.new("UIDragDetector",frame)
+l.Name = "v1"
+end
+]]
+local function convertObject(obj, parentVar)
+    local base = fixName(obj.Name)
+    local var = base
+    local i = 1
+    while usedNames[var] do
+        var = base.."_"..i
+        i = i + 1
+    end
+    usedNames[var] = true
+    nameMap[obj] = var
+    output = output.."local "..var.." = Instance.new('"..obj.ClassName.."')\n"
+    if obj.Parent and (obj.Parent == guisToConvert[1] or obj.Parent == player.PlayerGui) then
+        output = output..var..".Parent = v_u_2\n"
+    elseif nameMap[obj.Parent] then
+        output = output..var..".Parent = "..nameMap[obj.Parent].."\n"
+    else
+        output = output..var..".Parent = v_u_2\n"
+    end
+    local class = obj.ClassName
+    if obj:IsA("GuiObject") then
+        local okActive, active = pcall(function()
+            return obj.Active
+        end)
+        if okActive and active ~= nil then
+            output = output .. var .. ".Active = " .. tostring(active) .. "\n"
+        end
+        output = output .. var .. ".Visible = " .. tostring(obj.Visible) .. "\n"
+        output = output .. var .. ".Size = " .. udim2(obj.Size) .. "\n"
+        output = output .. var .. ".Position = " .. udim2(obj.Position) .. "\n"
+        output = output .. var .. ".Rotation = " .. tostring(obj.Rotation) .. "\n"
+        output = output .. var .. ".BackgroundColor3 = " .. color3(obj.BackgroundColor3) .. "\n"
+        output = output .. var .. ".BackgroundTransparency = " .. tostring(obj.BackgroundTransparency) .. "\n"
+        output = output .. var .. ".BorderSizePixel = " .. tostring(obj.BorderSizePixel) .. "\n"
+        output = output .. var .. ".BorderColor3 = " .. color3(obj.BorderColor3) .. "\n"
+        output = output .. var .. ".ClipsDescendants = " .. tostring(obj.ClipsDescendants) .. "\n"
+        output = output .. var .. ".LayoutOrder = " .. tostring(obj.LayoutOrder) .. "\n"
+        output = output .. var .. ".ZIndex = " .. tostring(obj.ZIndex) .. "\n"
+    end
+    if obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox") then
+        local text = obj.Text:gsub("\\", "\\\\"):gsub('"', '\\"'):gsub("\n", "\\n")
+        --output = output..var..".Active = "..obj.Active.."\n"
+        --output = output..var..".Draggable = "..obj.Draggable.."\n"
+        output = output..var..'.Text = "'..text..'"\n'
+        output = output..var..".TextColor3 = "..color3(obj.TextColor3).."\n"
+        output = output..var..".TextTransparency = "..obj.TextTransparency.."\n"
+        output = output..var..".TextSize = "..obj.TextSize.."\n"
+        output = output..var..".TextWrapped = "..tostring(obj.TextWrapped).."\n"
+        output = output..var..".TextScaled = "..tostring(obj.TextScaled).."\n"
+        output = output..var..".Font = Enum.Font."..tostring(obj.Font):gsub("Enum.Font.", "").."\n"
+        output = output..var..".TextXAlignment = Enum.TextXAlignment."..tostring(obj.TextXAlignment):gsub("Enum.TextXAlignment.", "").."\n"
+        output = output..var..".TextYAlignment = Enum.TextYAlignment."..tostring(obj.TextYAlignment):gsub("Enum.TextYAlignment.", "").."\n"
+        if obj:IsA("TextBox") then
+            output = output..var..".ClearTextOnFocus = "..tostring(obj.ClearTextOnFocus).."\n"
+            output = output..var..".MultiLine = "..tostring(obj.MultiLine).."\n"
+            output = output..var..".PlaceholderText = [["..(obj.PlaceholderText or "").."]]\n"
+            output = output..var..".PlaceholderColor3 = "..color3(obj.PlaceholderColor3).."\n"
+        end
+        --if obj:IsA("TextButton") then
+            --output = output..var..".AutoButtonColor = "..tostring(obj.AutoButtonColor).."\n"
+            --output = output..var..".Modal = "..tostring(obj.Modal).."\n"
+            --output = output..var..".Selected = "..tostring(obj.Selected).."\n"
+        --end
+    end
+    if obj:IsA("ImageLabel") or obj:IsA("ImageButton") then
+        local image = obj.Image:gsub("\\", "\\\\"):gsub('"', '\\"')
+        --output = output..var..".Active = "..obj.Active.."\n"
+        --output = output..var..".Draggable = "..obj.Draggable.."\n"
+        output = output..var..'.Image = "'..image..'"\n'
+        output = output..var..".ImageTransparency = "..obj.ImageTransparency.."\n"
+        output = output..var..".ImageRectOffset = "..vector2(obj.ImageRectOffset).."\n"
+        output = output..var..".ImageRectSize = "..vector2(obj.ImageRectSize).."\n"
+        output = output..var..".ScaleType = Enum.ScaleType."..tostring(obj.ScaleType):gsub("Enum.ScaleType.", "").."\n"
+        output = output..var..".SliceCenter = Rect.new(".. obj.SliceCenter.X..","..obj.SliceCenter.Y..",".. obj.SliceCenter.Width..","..obj.SliceCenter.Height..")\n"
+        output = output..var..".SliceScale = "..obj.SliceScale.."\n"
+        --[[ if obj:IsA("ImageButton") then
+            output = output..var..".AutoButtonColor = "..tostring(obj.AutoButtonColor).."\n"
+            output = output..var..".Modal = "..tostring(obj.Modal).."\n"
+            output = output..var..".Selected = "..tostring(obj.Selected).."\n"
+        end ]]
+    end
+    if obj:IsA("Frame") then
+    end
+    if obj:IsA("ScrollingFrame") then
+        --output = output..var..".Active = "..obj.Active.."\n"
+        --output = output..var..".Draggable = "..obj.Draggable.."\n"
+        output = output..var..".CanvasSize = "..udim2(obj.CanvasSize).."\n"
+        output = output..var..".ScrollBarThickness = "..obj.ScrollBarThickness.."\n"
+        output = output..var..".ScrollBarImageColor3 = "..color3(obj.ScrollBarImageColor3).."\n"
+        output = output..var..".ScrollBarImageTransparency = "..obj.ScrollBarImageTransparency.."\n"
+        output = output..var..".BottomImage = [["..obj.BottomImage.."]]\n"
+        output = output..var..".MidImage = [["..obj.MidImage.."]]\n"
+        output = output..var..".TopImage = [["..obj.TopImage.."]]\n"
+        --output = output..var..".ScrollBarImage = [["..obj.ScrollBarImage.."]]\n"
+        output = output..var..".ScrollingDirection = Enum.ScrollingDirection."..tostring(obj.ScrollingDirection):gsub("Enum.ScrollingDirection.", "").."\n"
+        output = output..var..".ScrollBarThickness = "..obj.ScrollBarThickness.."\n"
+        output = output..var..".ScrollBarImageColor3 = "..color3(obj.ScrollBarImageColor3).."\n"
+        output = output..var..".ScrollBarImageTransparency = "..obj.ScrollBarImageTransparency.."\n"
+        output = output..var..".ElasticBehavior = Enum.ElasticBehavior."..tostring(obj.ElasticBehavior):gsub("Enum.ElasticBehavior.", "").."\n"
+        output = output..var..".VerticalScrollBarInset = Enum.ScrollBarInset."..tostring(obj.VerticalScrollBarInset):gsub("Enum.ScrollBarInset.", "").."\n"
+        output = output..var..".HorizontalScrollBarInset = Enum.ScrollBarInset."..tostring(obj.HorizontalScrollBarInset):gsub("Enum.ScrollBarInset.", "").."\n"
+    end
+    if obj:IsA("UIListLayout") then
+        output = output..var..".Padding = "..udim(obj.Padding).."\n"
+        output = output..var..".FillDirection = Enum.FillDirection."..tostring(obj.FillDirection):gsub("Enum.FillDirection.", "").."\n"
+        output = output..var..".HorizontalAlignment = Enum.HorizontalAlignment."..tostring(obj.HorizontalAlignment):gsub("Enum.HorizontalAlignment.", "").."\n"
+        output = output..var..".VerticalAlignment = Enum.VerticalAlignment."..tostring(obj.VerticalAlignment):gsub("Enum.VerticalAlignment.", "").."\n"
+        output = output..var..".SortOrder = Enum.SortOrder."..tostring(obj.SortOrder):gsub("Enum.SortOrder.", "").."\n"
+    end
+    if obj:IsA("UIGridLayout") then
+        output = output..var..".CellPadding = "..udim2(obj.CellPadding).."\n"
+        output = output..var..".CellSize = "..udim2(obj.CellSize).."\n"
+        output = output..var..".FillDirection = Enum.FillDirection."..tostring(obj.FillDirection):gsub("Enum.FillDirection.", "").."\n"
+        output = output..var..".HorizontalAlignment = Enum.HorizontalAlignment."..tostring(obj.HorizontalAlignment):gsub("Enum.HorizontalAlignment.", "").."\n"
+        output = output..var..".VerticalAlignment = Enum.VerticalAlignment."..tostring(obj.VerticalAlignment):gsub("Enum.VerticalAlignment.", "").."\n"
+        output = output..var..".SortOrder = Enum.SortOrder."..tostring(obj.SortOrder):gsub("Enum.SortOrder.", "").."\n"
+    end
+    if obj:IsA("UIPadding") then
+        output = output..var..".PaddingLeft = "..udim(obj.PaddingLeft).."\n"
+        output = output..var..".PaddingRight = "..udim(obj.PaddingRight).."\n"
+        output = output..var..".PaddingTop = "..udim(obj.PaddingTop).."\n"
+        output = output..var..".PaddingBottom = "..udim(obj.PaddingBottom).."\n"
+    end
+    if obj:IsA("UIScale") then
+        output = output..var..".Scale = "..obj.Scale.."\n"
+    end
+    if obj:IsA("UIAspectRatioConstraint") then
+        output = output..var..".AspectRatio = "..obj.AspectRatio.."\n"
+        output = output..var..".AspectType = Enum.AspectType."..tostring(obj.AspectType):gsub("Enum.AspectType.", "").."\n"
+        output = output..var..".DominantAxis = Enum.DominantAxis."..tostring(obj.DominantAxis):gsub("Enum.DominantAxis.", "").."\n"
+    end
+    if obj:IsA("UIStroke") then
+        output = output..var..".Color = "..color3(obj.Color).."\n"
+        output = output..var..".Transparency = "..obj.Transparency.."\n"
+        output = output..var..".Thickness = "..obj.Thickness.."\n"
+        output = output..var..".ApplyStrokeMode = Enum.ApplyStrokeMode."..tostring(obj.ApplyStrokeMode):gsub("Enum.ApplyStrokeMode.", "").."\n"
+        output = output..var..".LineJoinMode = Enum.LineJoinMode."..tostring(obj.LineJoinMode):gsub("Enum.LineJoinMode.", "").."\n"
+        output = output..var..".Enabled = "..tostring(obj.Enabled).."\n"
+    end
+    if obj:IsA("UICorner") then
+        output = output..var..".CornerRadius = "..udim(obj.CornerRadius).."\n"
+    end
+    if obj:IsA("UIGradient") then
+        output = output..var..".Rotation = "..obj.Rotation.."\n"
+        output = output..var..".Offset = "..vector2(obj.Offset).."\n"
+        output = output..var..".Transparency = NumberSequence.new({\n"
+        local ts = obj.Transparency
+        for i, keypoint in ipairs(ts.Keypoints) do
+            output = output.."    NumberSequenceKeypoint.new("..keypoint.Time..","..keypoint.Value..")\n"
+            if i < #ts.Keypoints then output = output.."," end
+        end
+        output = output.."})\n"
+        output = output..var..".Color = ColorSequence.new({\n"
+        local cs = obj.Color
+        for i, keypoint in ipairs(cs.Keypoints) do
+            output = output.."    ColorSequenceKeypoint.new("..keypoint.Time..","..color3(keypoint.Value)..")\n"
+            if i < #cs.Keypoints then output = output.."," end
+        end
+        output = output.."})\n"
+    end
+    if obj:IsA("TextButton") or obj:IsA("ImageButton") then
+        output = output..var..".MouseButton1Click:Connect(function()\n"
+        output = output.."    print('"..var.." clicked')\n"
+        output = output.."end)\n"
+    end
+
+    output = output.."\n"
+end
+for _, gui in ipairs(guisToConvert) do
+    nameMap[gui] = "v_u_2"
+    convertObject(gui)
+    for _, child in ipairs(gui:GetDescendants()) do
+        convertObject(child)
+    end
+end
+
+local function dubby2pistolz(code)
+    notify("R2L", "GUI Dumped on folder")
+    local folder = ".GUIDumps"
+    local timestamp = os.time()
+    local filename = folder.."/GUI_"..timestamp..".lua"
+    if makefolder and not isfolder(folder) then makefolder(folder) end
+    if writefile then
+        writefile(filename, code)
+        setclipboard(code)
+    end
+end
+
+dubby2pistolz(output)
+
+elseif modeIndex == 5 then
+--// VARIABLE 
+local Terrain = workspace.Terrain
+local RESOLUTION = 4
+local CHUNK_SIZE = 64
+local extents = Terrain.MaxExtents
+local min = extents.Min
+local max = extents.Max
+print("Terrain bounds:")
+print("Min:", min)
+print("Max:", max)
+--// Function
+local chunks = {}
+local function q(n)    return string.format("%.3f", n) end
+local function serializeMaterial(mat)    return tostring(mat):gsub("Enum%.Material%.", "") end
+local function compileChunk(minVoxel, maxVoxel)
+    local region = Region3int16.new(        minVoxel,        maxVoxel    )
+    local materials, occupancy = Terrain:ReadVoxels(        region,        RESOLUTION    )
+    local sx = #materials
+    local sy = sx > 0 and #materials[1] or 0
+    local sz = sy > 0 and #materials[1][1] or 0
+    local data = {}
+    for x = 1, sx do
+        for y = 1, sy do
+            for z = 1, sz do
+                local occ = occupancy[x][y][z]
+                if occ > 0 then
+                    local mat = materials[x][y][z]
+                    data[#data + 1] = { x, y, z, serializeMaterial(mat), occ }
+                end
+            end
+        end
+    end
+
+    return { minVoxel.X, minVoxel.Y, minVoxel.Z,
+    maxVoxel.X,        maxVoxel.Y,        maxVoxel.Z,
+    data
+     }
+end
+
+local function generate()
+    local output = {}
+    output[#output + 1] = "--// COMPILED TERRAIN"
+    output[#output + 1] = "--// Generated automatically"
+    output[#output + 1] = ""
+    output[#output + 1] = "local Terrain = workspace.Terrain"
+    output[#output + 1] = "local RESOLUTION = " .. RESOLUTION
+    output[#output + 1] = ""
+    output[#output + 1] = "local Chunks = {"
+    local chunkCount = 0
+    for x = min.X, max.X - 1, CHUNK_SIZE do
+        for y = min.Y, max.Y - 1, CHUNK_SIZE do
+            for z = min.Z, max.Z - 1, CHUNK_SIZE do
+                local chunkMin = Vector3int16.new( x, y, z )
+                local chunkMax = Vector3int16.new( math.min(x + CHUNK_SIZE, max.X), math.min(y + CHUNK_SIZE, max.Y), math.min(z + CHUNK_SIZE, max.Z) )
+                local success, result = pcall(                    compileChunk,                    chunkMin,                    chunkMax                )
+                if success then
+                    if #result[7] > 0 then
+                        chunkCount += 1
+                        output[#output + 1] = "{"
+                        output[#output + 1] =
+                            string.format(
+                                "%d,%d,%d,%d,%d,%d,{",
+                                result[1],
+                                result[2],
+                                result[3],
+                                result[4],
+                                result[5],
+                                result[6]
+                            )
+                        for _, voxel in ipairs(result[7]) do
+                            output[#output + 1] = string.format(
+                                "{%d,%d,%d,%q,%.3f},",
+                                voxel[1],
+                                voxel[2],
+                                voxel[3],
+                                voxel[4],
+                                voxel[5]
+                            )
+                        end
+                        output[#output + 1] = "}},"
+                    end
+                else
+                    warn(
+                        "Failed chunk:",
+                        chunkMin,
+                        chunkMax,
+                        result
+                    )
+                end
+            end
+        end
+    end
+
+    output[#output + 1] = "}"
+    output[#output + 1] = ""
+    output[#output + 1] = "--// LOADER"
+    output[#output + 1] = ""
+    output[#output + 1] = [[
+    local function LoadChunk(chunk)
+    local minX = chunk[1]
+    local minY = chunk[2]
+    local minZ = chunk[3]
+    local maxX = chunk[4]
+    local maxY = chunk[5]
+    local maxZ = chunk[6]
+    local data = chunk[7]
+    local region = Region3int16.new(        Vector3int16.new( minX, minY, minZ ),        Vector3int16.new( maxX, maxY, maxZ )    )
+    local materials, occupancy =
+        Terrain:ReadVoxels(
+            region,
+            RESOLUTION
+        )
+    for _, voxel in ipairs(data) do
+        local x = voxel[1]
+        local y = voxel[2]
+        local z = voxel[3]
+        local materialName = voxel[4]
+        local occ = voxel[5]
+        local material =
+            Enum.Material[materialName]
+        if material then
+            materials[x][y][z] = material
+            occupancy[x][y][z] = occ
+        end
+    end
+    Terrain:WriteVoxels( region, RESOLUTION, materials, occupancy )
+end
+
+for i, chunk in ipairs(Chunks) do
+    LoadChunk(chunk)
+
+    if i % 5 == 0 then
+        task.wait()
+    end
+end
+
+print("Compiled terrain loaded!")
+]]
+
+    return table.concat(output, "\n"), chunkCount
+end
+
+print("Compiling terrain...")
+
+local result, count = generate()
+
+print("================================")
+print("TERRAIN COMPILE COMPLETE")
+print("Chunks:", count)
+print("Characters:", #result)
+print("================================")
+
+local function azxsa_2(code)
+    local folder = "Terrain"
+    local timestamp = os.time()
+    local filename = folder.."/GUI_"..timestamp..".lua"
+    if makefolder and not isfolder(folder) then        makefolder(folder)     end
+    if writefile then
+        writefile(filename, code)
+    else
+        if setclipboard then
+            setclipboard(code)
+        end
+    end
+end
+
+azxsa_2(result)
+
+print(result)
+	elseif modeIndex == 6 then
+	local id = idk.Text
+	if id == "" then return end
+	local a2 = game:GetObjects("rbxassetid://" .. id)[1]
+	if not a2 then return end
+	for _,v in pairs(a2:GetDescendants()) do
+		if v:IsA("Animation") then
+			add(v.AnimationId)
+		end
+	end
+	flush("AnimationID")
+	end  -- paling terakhir end dari elseif mode	
+	
+	end)	
+
+
+	copy.MouseButton1Click:Connect(function()	
+	
+		if setclipboard then	
+			setclipboard(ins.Text .. "\n\n" .. output.Text)	
+		end	
+	
+	end)	
+	copyFile.MouseButton1Click:Connect(function()	
+	local code = output.Text	
+	
+		if code == "" then	
+			warn("No code to save")	
+			return	
+		end	
+	
+		local folder = ".gavindR File Script"	
+		local assetName = "unknown"	
+	
+		pcall(function()	
+			if fhfh0zCaf and fhfh0zCaf.Name then	
+				assetName = fhfh0zCaf.Name	
+			end	
+		end)	
+	
+		assetName = assetName:gsub("%W+", "_")	
+	
+		local filename = folder.."/ZX_"..assetName.."_"..os.time()..".lua"	
+	
+		if makefolder and not isfolder(folder) then	
+			makefolder(folder)	
+		end	
+	
+		if writefile then	
+			writefile(filename, code)	
+			copyFile.Text = "Saved!"	
+		else	
+			warn("Executor tidak support writefile")	
+			copyFile.Text = "Failed!"	
+		end	
+	
+		task.wait(1.5)	
+		copyFile.Text = "Copy To File"	
+	end)	
+wait(.001)
+
+
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.script hub.LocalScript
+local function C_38()
+	local script = LMG2L["LocalScript_38"];
+	local v = script.Parent.Parent	
+	local frame = v:WaitForChild("ScriptHubs")	
+	script.Parent.MouseButton1Click:Connect(function()	
+	  frame.Visible = not frame.Visible	
+	end)	
+end;
+task.spawn(C_38);
+-- Players.gavinRGB2.PlayerGui.PLer.Frame.Scaled.LocalScript
+local function C_3c()
+	local script = LMG2L["LocalScript_3c"];
+	local TweenService = game:GetService("TweenService")	
+	local frame = script.Parent	
+	
+	local tweenInfo = TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)	
+	spawn(function()	
+	while true do	
+	    -- ke kecil	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 0, 0, 18)	
+	    }):Play()	
+	
+	    task.wait(0.5)	
+	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 380, 0, 18)	
+	    }):Play()	
+	
+	    task.wait(1.5)	
+	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 0, 0, 18)	
+	    }):Play()	
+	    frame.Text = "In Name id or Names Add this word(FullCode) for all workspace map"	
+	    task.wait(2.5)	
+	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 380, 0, 18)	
+	    }):Play()	
+	
+	    task.wait(3.5)	
+	   	
+	    -- ke kecil	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 0, 0, 18)	
+	    }):Play()	
+	frame.Text = [[Made By @gavinrgb27(go to tiktok ang follow the account!!,and get the script]]	
+	    task.wait(2.5)	
+	
+	    TweenService:Create(frame, tweenInfo, {	
+	        Size = UDim2.new(0, 380, 0, 18)	
+	    }):Play()	
+	    	
+	    task.wait(1.5)	
+	end	
+	end)	
+	
+end;
+task.spawn(C_3c);
+
+return LMG2L["PLer_1"], require;

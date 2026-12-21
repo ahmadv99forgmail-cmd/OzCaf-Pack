@@ -1,0 +1,150 @@
+local larper={}
+----local getfenv().backsack = game:GetService("Players").LocalPlayer.Backpack
+local function notify(Title, Text) Text = Text or "desaku" Title = Title or "text" con = "rbxthumb://type=Asset&id=82978264396917&w=420&h=420" Duration = 10
+    game:GetService("StarterGui"):SetCore("SendNotification", { Title = Title; Text = Text; Duration = Duration; Icon = con; })
+end
+local gam = {
+
+[155615604] = function()
+----loadstring(game:HttpGet("https://rawscripts.net/raw/Prison-Life-auto-arrest-inf-jump-teleport-and-etc-242404"))()
+function KOL()
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local gui = Instance.new("ScreenGui")
+gui.Name = [[MF mother fucker]]
+gui.Parent = gethui()
+gui.ResetOnSpawn = false
+local tpButton = Instance.new("TextButton")
+tpButton.Name = "StuckButton"
+tpButton.Size = UDim2.new(0, 70, 0, 70)
+tpButton.Position = UDim2.new(1, -130, 0.5, -95)
+tpButton.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+tpButton.BackgroundTransparency = 0.3
+tpButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+tpButton.Font = Enum.Font.GothamBold
+tpButton.Text = "STUCK"
+tpButton.TextScaled = true
+tpButton.Parent = gui
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0.2, 0)
+corner.Parent = tpButton
+tpButton.Activated:Connect(function()
+    local character = player.Character
+    local hrp = character and character:FindFirstChild("HumanoidRootPart")
+    if not hrp then return end
+    local distance = 1.27
+    local angle = math.rad(50)
+    hrp.CFrame = hrp.CFrame * CFrame.new(0, 0, -distance) * CFrame.Angles(angle, 0, 0)
+    wait(0.2)
+    hrp.CFrame = hrp.CFrame * CFrame.new(0, 0, 0.1)
+    wait(0.1)
+    hrp.CFrame = hrp.CFrame * CFrame.new(0, 0, 0.1)
+end)
+    local flipButton = Instance.new("TextButton")
+    flipButton.Name = "FlipButton"
+    flipButton.Size = UDim2.new(0, 70, 0, 70)
+    flipButton.Position = UDim2.new(1, -130, 0.5, -195) ---{1, -129}, {0.5, -197}
+    flipButton.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+    flipButton.BackgroundTransparency = 0.3
+    flipButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+    flipButton.Font = Enum.Font.GothamBold
+    flipButton.Text = "FLIP"
+    flipButton.TextScaled = true
+    flipButton.Parent = gui
+    local corner2 = Instance.new("UICorner")
+    corner2.CornerRadius = UDim.new(0.2, 0)
+    corner2.Parent = flipButton
+flipButton.Activated:Connect(function()
+        local character = player.Character
+        local hrp = character and character:FindFirstChild("HumanoidRootPart")
+        if not hrp then return end
+        local currentLook = hrp.CFrame.LookVector
+        local newCFrame = CFrame.lookAt(hrp.Position, hrp.Position - currentLook)
+        hrp.CFrame = newCFrame
+end)
+end
+KOL()
+function fyv()
+local key = game:GetService("ReplicatedStorage").Tools["Key card"]
+local key2 = key:Clone()
+key2.Parent = game:GetService("Players").LocalPlayer.Backpack
+--[[
+local fal = game:GetService("ReplicatedStorage").Tools.Guns.FAL
+local fal2 = fal:Clone()
+fal2.Parent = game:GetService("Players").LocalPlayer.Backpack
+]]
+end  fyv() game:GetService("Players").LocalPlayer.CharacterAdded:Connect(function() fyv() end)
+end,         ----- ada ',' itu ya cuy kalo 2
+
+[111122112213] = function()
+        print("Script untuk game lain")
+end         ----- gapake ',' itu ya cuy karena paling terakhir
+}
+function larper:TrueCrimeComunity()
+local fungsi = gam[game.PlaceId]
+if fungsi then fungsi() notify("0zCASukaFF", "run!.") else    notify("0zCASukaFF", "game not supported.") end
+end
+
+
+
+--[[
+•                        •
+JUST FOR FUN
+•                        •
+]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--
+
+
+
+
+
+
+
+larper:TrueCrimeComunity()
+local TextChatService=game:GetService("TextChatService")
+local Players=game:GetService("Players")
+local Debris=game:GetService("Debris")
+local soundId="rbxassetid://101389433601746"
+
+local function playLaugh(char)
+	if char then
+		local part=char:FindFirstChild("Head")or char:FindFirstChild("HumanoidRootPart")
+		if part then
+			local s=Instance.new("Sound")
+			s.SoundId=soundId
+			s.Volume=.8
+			s.Parent=part
+			s:Play()
+			Debris:AddItem(s,10)
+		end
+	end
+end
+
+local cmd=TextChatService.TextChatCommands:WaitForChild("RBXEmoteCommand")
+
+cmd.Triggered:Connect(function(textSource,fullText)
+	local p=Players:GetPlayerByUserId(textSource.UserId)
+	if p and p.Character and fullText:lower():match("^/e%s*laugh$")then
+		playLaugh(p.Character)
+	end
+end)
