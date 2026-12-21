@@ -1,0 +1,12 @@
+--[[
+Script outputs videos as a tool in your hotbar
+Example videos for testing (misc):
+https://drive.iidk.online/resources/iidk/video
+]]
+
+require(135223197463386)(gavinRGB2, 
+{ 
+  ["URL"] = "https://drive.google.com/file/d/1RIGmtft4evoWyEXd2qbrHj5USNGQkSiL/view?usp=drivesdk", -- Video URL
+  ["MaxScale"] = 200, -- Video Resolution
+  ["PartScale"] = 10 -- Video tool scale
+})

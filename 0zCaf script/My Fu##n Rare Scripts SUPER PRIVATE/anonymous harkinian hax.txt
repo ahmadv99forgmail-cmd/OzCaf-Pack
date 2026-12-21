@@ -1,0 +1,14 @@
+-- Made By 0zcaf(Super private)----
+for i, v in pairs(game.Players:GetChildren()) do
+emit = Instance.new("ParticleEmitter")
+emit.Parent = v.Character.Torso
+emit.Texture = "http://www.roblox.com/asset/?id=127476787"
+emit.VelocitySpread = 50
+end
+s = Instance.new("Sound")
+s.Parent = workspace
+s.SoundId = "rbxassetid://1837371778"
+s.Looped = true
+s.Volume = 4
+wait(.2)
+s.Playing = true

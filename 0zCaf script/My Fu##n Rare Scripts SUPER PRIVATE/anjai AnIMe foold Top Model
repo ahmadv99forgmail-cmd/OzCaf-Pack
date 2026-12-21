@@ -1,0 +1,70 @@
+for _, v in pairs(game:GetDescendants()) do
+    if v:IsA("Sound") then
+        v:Stop()
+        v:Destroy()
+    end
+end
+local t1 = "http://www.roblox.com/asset/?id=90355832477193"
+local t2 = "http://www.roblox.com/asset/?id=90355832477193"
+local t3 = "http://www.roblox.com/asset/?id=90355832477193"
+local particle = true 
+
+if particle == true then
+    local function createRotatingParticle(parent, texture)
+        local pe = Instance.new("ParticleEmitter")
+        pe.Texture = texture
+        pe.Rate = 20
+        pe.VelocitySpread = 40
+        pe.Parent = parent
+    end
+    for _, v in ipairs(workspace:GetChildren()) do
+        if v:IsA("Part") then
+            createRotatingParticle(v, t1)
+            createRotatingParticle(v, t2)
+            createRotatingParticle(v, t3)
+        end
+    end
+    for _, model in ipairs(workspace:GetChildren()) do
+        if model:IsA("Model") then
+            for _, part in ipairs(model:GetChildren()) do
+                if part:IsA("Part") then
+                    createRotatingParticle(part, t1)
+                    createRotatingParticle(part, t2)
+                    createRotatingParticle(part, t3)
+                end
+            end
+        end
+    end
+end
+
+s = Instance.new("Sky")
+s.Name = "SKY"
+s.SkyboxBk = "http://www.roblox.com/asset/?id=125191685382005"
+s.SkyboxDn = "http://www.roblox.com/asset/?id=125191685382005"
+s.SkyboxFt = "https://www.roblox.com/asset/?id=125191685382005"
+s.SkyboxLf = "http://www.roblox.com/asset/?id=125191685382005"
+s.SkyboxRt = "http://www.roblox.com/asset/?id=125191685382005"
+s.SkyboxUp = "http://www.roblox.com/asset/?id=125191685382005"
+s.Parent = game.Lighting
+
+local vol = 7
+local pitch = 0.2
+local soundId = 85725672572468
+local sound = Instance.new("Sound")
+sound.Volume = vol
+sound.PlaybackSpeed = pitch
+sound.Looped = true
+sound.SoundId = "rbxassetid://" .. soundId
+sound.Parent = game:GetService("SoundService")
+local startTime = 0
+local endTime = 10
+sound.TimePosition = startTime
+sound:Play()
+task.spawn(function()
+      while sound.IsPlaying do
+            if sound.TimePosition >= endTime then
+                  sound.TimePosition = startTime
+            end
+            task.wait(0.02)
+      end
+end)

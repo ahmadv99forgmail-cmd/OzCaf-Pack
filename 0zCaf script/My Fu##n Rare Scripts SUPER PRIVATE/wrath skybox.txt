@@ -1,0 +1,10 @@
+local voc = "rbxthumb://type=Asset&id=77473950489082&w=420&h=420"
+local sky = Instance.new("Sky")
+sky.CelestialBodiesShown = false
+sky.SkyboxUp = voc
+sky.SkyboxBk = voc
+sky.SkyboxDn = voc ----"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxRt = voc ---"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxLf = voc -------"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxFt = voc --------"http://www.roblox.com/asset/?id=138793192659505"
+sky.Parent = game:GetService("Lighting")
