@@ -1,0 +1,82 @@
+local Players = game:GetService("Players")
+local HttpService = game:GetService("HttpService")
+
+local function getContentFetcher()
+    return (syn and syn.request) or (http and http.request) or http_request or (fluxus and fluxus.request) or request
+end
+
+local function runBadApple(targetPlayer)
+    if not targetPlayer:FindFirstChild("PlayerGui") then return end
+    if targetPlayer.PlayerGui:FindFirstChild("Screamer") then return end
+    local sg = Instance.new("ScreenGui", targetPlayer.PlayerGui)
+    sg.Name = "Screamer"
+    sg.IgnoreGuiInset = true
+    local main = Instance.new("Frame", sg)
+    main.Size = UDim2.new(1, 0, 1, 0)
+    main.BackgroundColor3 = Color3.new(0,0,0)
+    local display = Instance.new("TextLabel", main)
+    display.Size = UDim2.new(1, 0, 1, 0)
+    display.BackgroundTransparency = 1
+    display.TextColor3 = Color3.new(1,1,1)
+    display.Font = Enum.Font.Code
+    display.TextScaled = true
+    display.TextXAlignment = Enum.TextXAlignment.Center
+    display.TextYAlignment = Enum.TextYAlignment.Center
+    display.Text = ""
+    local status = Instance.new("TextLabel", main)
+    status.Size = UDim2.new(1, 0, 0.1, 0)
+    status.Position = UDim2.new(0, 0, 0.9, 0)
+    status.BackgroundTransparency = 1
+    status.TextColor3 = Color3.new(1, 0, 1)
+    status.Text = "Initializing..."
+    local grabContent = getContentFetcher()
+    if not grabContent then status.Text = "Error: Unsupported Executor" return  end
+    task.spawn(function()
+        local CHUNK_SOURCE = "https://raw.githubusercontent.com/MINEOGO/bad-apple-ascii/main/chunks/chunk_%d.txt"
+        local FRAME_COUNT = 6571
+        local CHUNK_SIZE = 100
+        local currentChunkData = {}
+        local chunkIndex = 0
+        local function loadChunk(idx)
+            status.Text = "Downloading Chunk " .. idx
+            local success, res = pcall(grabContent, {Url = string.format(CHUNK_SOURCE, idx), Method = "GET"})
+            if success and res.StatusCode == 200 then
+                return string.split(res.Body, "[FRAME_BREAK]")
+            end
+            return nil
+        end
+        for i = 1, FRAME_COUNT do
+            local neededChunk = math.ceil(i / CHUNK_SIZE)
+            if neededChunk ~= chunkIndex then
+                currentChunkData = loadChunk(neededChunk)
+                chunkIndex = neededChunk
+            end
+            local localIdx = i - ((neededChunk - 1) * CHUNK_SIZE)
+            if currentChunkData and currentChunkData[localIdx] then
+                display.Text = currentChunkData[localIdx]
+            end
+            status.Text = "Playing: " .. i .. "/" .. FRAME_COUNT
+            task.wait(1/30)
+        end
+        status.Text = "Finished."
+        task.wait(2)
+        sg:Destroy()
+    end)
+end
+
+for _, player in pairs(Players:GetPlayers()) do
+    print(player.Name .. " loadded screen")
+    runBadApple(player)
+end
+
+--[[
+ d888b   .d8b.  db    db d888888b d8b   db d8888b. d8888b. 
+88' Y8b d8' `8b 88    88   `88'   888o  88 88  `8D 88  `8D 
+88      88ooo88 Y8    8P    88    88V8o 88 88   88 88oobY' 
+88  ooo 88~~~88 `8b  d8'    88    88 V8o88 88   88 88`8b   
+88. ~8~ 88   88  `8bd8'    .88.   88  V888 88  .8D 88 `88. 
+ Y888P  YP   YP    YP    Y888888P VP   V8P Y8888D' 88   YD 
+                                                           
+                                                           
+                                        
+]]

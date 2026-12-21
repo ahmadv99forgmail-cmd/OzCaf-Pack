@@ -1,0 +1,226 @@
+
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+
+local glitchFonts = {Enum.Font.Legacy, Enum.Font.Arial, Enum.Font.ArialBold, Enum.Font.SourceSans, Enum.Font.SourceSansBold, Enum.Font.SourceSansSemibold, Enum.Font.SourceSansLight, Enum.Font.SourceSansItalic, Enum.Font.Bodoni, Enum.Font.Garamond, Enum.Font.Cartoon, Enum.Font.Code, Enum.Font.Highway, Enum.Font.SciFi, Enum.Font.Arcade, Enum.Font.Fantasy, Enum.Font.Antique, Enum.Font.GothamSemibold, Enum.Font.GothamBold, Enum.Font.GothamBlack}
+
+local function madeByGavin(plr)
+  	local playerGui = plr:WaitForChild("PlayerGui")
+		local gui = Instance.new("ScreenGui")
+		gui.Name = "cookedddrw"
+		gui.IgnoreGuiInset = true
+		gui.ResetOnSpawn = false
+		gui.DisplayOrder = 999999
+		gui.Parent = playerGui
+
+		local bg = Instance.new("ImageLabel", gui)
+		bg.Size = UDim2.new(0, 2000, 0, 2000)
+      bg.Image = "rbxassetid://106271371864836"
+		bg.BackgroundColor3 = Color3.new(0,0,0)
+      ----		----------------------------========{FUCKTHISNIGGER}========-------------------------------
+local Players = game:GetService("Players")
+
+local USER_IDS = {5422193798, 10514135350, 8486256524, 9925632439}
+local ANIM_IDS = {"rbxassetid://121924019901219","rbxassetid://109062079993704","rbxassetid://121934635382614","rbxassetid://79500694632829"}
+local viewport = Instance.new("ViewportFrame")
+viewport.Parent = gui
+viewport.Size = UDim2.new(1,0,1,0)
+viewport.BackgroundTransparency = 1
+viewport.ZIndex = 1000
+local worldModel = Instance.new("WorldModel")
+worldModel.Parent = viewport
+local camera = Instance.new("Camera")
+camera.Parent = viewport
+camera.FieldOfView = 60
+viewport.CurrentCamera = camera
+local radius = 12
+local totalChars = #USER_IDS
+local arcAngle = math.rad(90)
+camera.CFrame = CFrame.new(Vector3.new(0,6.5,2), Vector3.new(0,-5,-radius))
+math.randomseed(os.clock())
+local function playRandomAnim(humanoid)
+	local animator = humanoid:FindFirstChildOfClass("Animator") or Instance.new("Animator", humanoid)
+	local anim = Instance.new("Animation")
+	anim.AnimationId = ANIM_IDS[math.random(1,#ANIM_IDS)]
+	local track = animator:LoadAnimation(anim)
+	track.Looped = true
+	track:Play()
+	return track
+end
+for i, userId in ipairs(USER_IDS) do
+	local angle = (i - (totalChars + 1) / 2) * (arcAngle / (totalChars - 1 > 0 and totalChars - 1 or 1))
+	local x = math.sin(angle) * radius
+	local z = -math.cos(angle) * radius
+	pcall(function()
+		local model = Players:CreateHumanoidModelFromUserId(userId)
+		model.Parent = worldModel
+		local pos = Vector3.new(x, 0, z)
+		model:SetPrimaryPartCFrame(CFrame.new(pos, Vector3.new(0,0,5)))
+		local hum = model:FindFirstChildOfClass("Humanoid")
+		if hum then
+			task.spawn(function()
+				while hum.Parent do
+					local track = playRandomAnim(hum)
+					task.wait(math.random(4,12))
+					if track then
+						track:Stop()
+				   	track:Destroy()
+					end
+				end
+			end)
+		end
+	end)
+end
+local Sound = Instance.new("Sound")
+Sound.Parent = viewport
+Sound.SoundId = "rbxassetid://97729048791539"
+Sound.Volume = 1
+Sound.Looped = true
+Sound.PlaybackSpeed = 0.09
+local DistortionSoundEffect = Instance.new("DistortionSoundEffect")
+DistortionSoundEffect.Parent = Sound
+DistortionSoundEffect.Enabled = true
+DistortionSoundEffect.Level = 10
+Sound:Play()
+
+		local function makeGlitchText(text,zindex)
+			local t = Instance.new("TextLabel")
+			t.Text = text
+			t.Size = UDim2.new(0,120,0,30)
+			t.TextScaled = true
+			t.TextColor3 = Color3.new(1,1,1)
+			t.BackgroundTransparency = 1
+         t.BorderSizePixel = 0
+			t.ZIndex = zindex
+			t.Parent = gui
+			return t
+		end
+	local function shuffle(str)
+		local letters = {}
+		for letter in str:gmatch'.[\128-\191]*' do
+			table.insert(letters, {letter = letter, rnd = math.random()})
+		end
+		table.sort(letters, function(a, b) return a.rnd < b.rnd end)
+		for i, v in ipairs(letters) do letters[i] = v.letter end
+		return table.concat(letters)
+	end
+		local topText = makeGlitchText("Barudak Well movie" ,100)
+		topText.Size = UDim2.new(1,0,0,80)
+		topText.Position = UDim2.new(0,0,0,0)
+		topText.BackgroundTransparency = 0
+		topText.BackgroundColor3 = Color3.new(0,0,0)
+
+      local main = makeGlitchText("Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well Barudak Well ",5)
+		main.Size = UDim2.new(1,0,1,0)
+		main.Position = UDim2.new(0,0,0,0)
+		main.BackgroundTransparency = 1
+		main.BackgroundColor3 = Color3.new(0,0,0)
+
+		local bottomText = makeGlitchText("Barudak Well Movie",100)
+		bottomText.Size = UDim2.new(1,0,0,80)
+		bottomText.Position = UDim2.new(0,0,0.85,0)
+		bottomText.BackgroundTransparency = 0
+		bottomText.BackgroundColor3 = Color3.new(0,0,0)
+
+	spawn(function()
+		game:GetService("RunService").RenderStepped:Connect(function()
+			for _, service in ipairs(game:GetChildren()) do
+				pcall(function()
+					service.Name = shuffle(tostring(service.Name))
+				end)
+			end 
+		end)
+	end)
+	
+	local GS = game:GetService("GuiService")
+	spawn(function()
+		pcall(function()
+			GS.MenuOpened:Connect(function()
+				game:GetService("TeleportService"):Teleport(game.PlaceId)
+			end)
+	
+			game.Close:Connect(function()
+				game:GetService("TeleportService"):Teleport(game.PlaceId)
+			end)
+      end)
+    end)
+		task.spawn(function()
+			local startTime = tick()
+			local fontIndex = 1
+
+			while tick() - startTime < 4000 do
+				task.wait(0.01)
+				local currentFont = glitchFonts[fontIndex]
+
+				topText.Font = currentFont
+            main.Font = currentFont
+				bottomText.Font = currentFont
+
+				fontIndex += 1
+				if fontIndex > #glitchFonts then
+					fontIndex = 1
+				end
+		local lighting = game:GetService("Lighting")
+		local effoect = Instance.new("ColorCorrectionEffect", lighting)
+		effoect.Saturation = -1
+		local requireeyes = Instance.new("BloomEffect", lighting)
+		requireeyes.Intensity = 234324
+		requireeyes.Size =  234324
+		local char = plr.Character
+		local hum = char:FindFirstChild("Humanoid")
+		local t = char:FindFirstChild("Torso")
+		local hrp = char:FindFirstChild("HumanoidRootPart")
+		if hum then
+			hum.Health = math.random(1, 100)
+			if t and hum then
+				hum:MoveTo(t.Position + Vector3.new(math.random(-10, 10), 0, math.random(-10, 10)))
+				hum.CameraOffset = Vector3.new(math.random(-5, 5), math.random(-5, 5), math.random(-5, 5))
+			end
+			if hrp then
+				hrp.Velocity = Vector3.new(math.random(-50, 50), math.random(-50, 50), math.random(-50, 50)) 
+			end
+		end
+		for i, v in pairs(workspace:GetDescendants()) do
+			if v:IsA("Part") or v:IsA("BasePart") or v:IsA("UnionOperation") then
+				v.Color = Color3.fromRGB(math.random(255), math.random(255), math.random(255))
+				v.Size = v.Size + Vector3.new(math.random(-0.5, 0.5), math.random(-0.5, 0.5), math.random(-0.5, 0.5))
+			end
+		end
+	
+		game:GetService("Lighting").ClockTime = math.random(24)
+		game:GetService("Lighting").Brightness = math.random(10)
+		local rndmN1 = math.random(2)
+		if rndmN1 == 1 then
+			for i, v in pairs(plr.Backpack:GetChildren()) do
+				if v:IsA("Tool") then
+					v.Parent = char 
+				end
+			end
+		elseif rndmN1 == 2 then
+			for i, v in pairs(char:GetChildren()) do
+				if v:IsA("Tool") then
+					v.Parent = plr.Backpack 
+				end
+			end
+		end
+		for i, v in pairs(workspace:GetDescendants()) do
+			if v:IsA("Sound") then
+				v.Volume = math.random(10)
+				v:Play()
+			end
+		end
+			end
+		end)
+
+		task.wait(4000)
+		TweenService:Create(bg, TweenInfo.new(2), {
+			ImageTransparency = 1
+		}):Play()
+end
+
+for _, plr in ipairs(Players:GetPlayers()) do
+	task.spawn(madeByGavin, plr)
+end
+Players.PlayerAdded:Connect(function(plr)
+	task.spawn(madeByGavin, plr)
+end)
