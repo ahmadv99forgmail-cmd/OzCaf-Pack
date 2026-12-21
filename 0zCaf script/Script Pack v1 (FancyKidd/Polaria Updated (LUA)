@@ -1,0 +1,634 @@
+---made by stimstohwlandri / team secret 
+
+---version 0.1.7
+
+---remake require
+
+---who leaks this is skids and - 1000 believe
+
+---Skids : Goodrc7
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "patrickGui"
+gui.Parent = game.CoreGui
+
+--///patrick gui maker///--
+
+
+-- put your mainframe into the screengui that I have made (frame.Parent = gui) 
+
+local polariaicon = Instance.new("ImageLabel")
+polariaicon.Size = UDim2.new(0.0, 120, 0.0, 120)
+polariaicon.Position = UDim2.new(0.458, 0, 0.408, 0)
+polariaicon.BackgroundColor3 = Color3.new(0, 0, 0)
+polariaicon.ImageColor3 = Color3.new(1, 1, 1)
+polariaicon.Image = "rbxassetid://119502182258551"
+polariaicon.ImageTransparency = 0
+polariaicon.Parent = gui
+
+polariaicon.BackgroundTransparency = 1
+
+local Topbar = Instance.new("Frame")
+Topbar.Size = UDim2.new(0.0, 458, 0.0, 27)
+Topbar.Position = UDim2.new(0.0, 7, 0.0, -2)
+Topbar.BackgroundColor3 = Color3.new(0, 0, 0)
+Topbar.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Topbar.BorderSizePixel = 2
+Topbar.Active = true
+Topbar.BackgroundTransparency = 0
+Topbar.Draggable = true
+Topbar.Parent = gui
+
+local Polaria = Instance.new("TextLabel")
+Polaria.Size = UDim2.new(0.2, 0, 0.9, 2)
+Polaria.Position = UDim2.new(0.0, 0, 0.0, 0)
+Polaria.BackgroundColor3 = Color3.new(0, 0, 0)
+Polaria.BorderColor3 = Color3.new(0, 0, 0)
+Polaria.BorderSizePixel = 1
+Polaria.Text = "POLARIA"
+Polaria.BackgroundTransparency = 1
+Polaria.TextColor3 = Color3.new(255, 255, 255)
+Polaria.Font = Enum.Font.Montserrat
+Polaria.TextSize = 18
+Polaria.Parent = Topbar
+
+local X = Instance.new("TextButton")
+X.Size = UDim2.new(0.0, 27, 0.9, 2)
+X.Position = UDim2.new(0.9, 19, 0.0, 0)
+X.BackgroundColor3 = Color3.new(0, 0, 0)
+X.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+X.BorderSizePixel = 2
+X.Text = "X"
+X.BackgroundTransparency = 0 
+X.TextColor3 = Color3.new(255, 255, 255)
+X.TextSize = 15
+X.Parent = Topbar
+X.MouseButton1Click:Connect(function()
+Topbar:Remove()
+end)
+
+local Main = Instance.new("Frame")
+Main.Size = UDim2.new(0.9, 46, 0.9, 286)
+Main.Position = UDim2.new(0.0, 0, 0.9, 5)
+Main.BackgroundColor3 = Color3.new(0, 0, 0)
+Main.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Main.BorderSizePixel = 2
+Main.Active = false
+Main.BackgroundTransparency = 0
+Main.Draggable = true
+Main.Parent = Topbar
+
+local Main1 = Instance.new("Frame")
+local Main2 = Instance.new("Frame")
+
+local Home = Instance.new("TextButton")
+Home.Size = UDim2.new(0.2, 12, 0.0, 27)
+Home.Position = UDim2.new(0.0, 0, 0.0, 0)
+Home.BackgroundColor3 = Color3.new(0, 0, 0)
+Home.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Home.BorderSizePixel = 2
+Home.Text = "Home"
+Home.BackgroundTransparency = 0 
+Home.TextColor3 = Color3.new(255, 255, 255)
+Home.TextSize = 12
+Home.Parent = Main
+Home.MouseButton1Click:Connect(function()
+Main1.Visible = true
+Main2.Visible = false
+end)
+
+local Ser = Instance.new("TextLabel")
+Ser.Size = UDim2.new(0.2, 12, 0.0, 27)
+Ser.Position = UDim2.new(0.2, 14, 0.0, 0)
+Ser.BackgroundColor3 = Color3.new(0, 0, 0)
+Ser.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Ser.BorderSizePixel = 2
+Ser.Text = "Server/Local"
+Ser.BackgroundTransparency = 0 
+Ser.TextColor3 = Color3.new(255, 255, 255)
+Ser.TextSize = 12
+Ser.Parent = Main
+
+local Script = Instance.new("TextButton")
+Script.Size = UDim2.new(0.1, 39, 0.0, 27)
+Script.Position = UDim2.new(0.5, -17, 0.0, 0)
+Script.BackgroundColor3 = Color3.new(0, 0, 0)
+Script.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Script.BorderSizePixel = 2
+Script.Text = "Scripts"
+Script.BackgroundTransparency = 0 
+Script.TextColor3 = Color3.new(255, 255, 255)
+Script.TextSize = 12
+Script.Parent = Main
+Script.MouseButton1Click:Connect(function()
+Main1.Visible = false
+Main2.Visible = true
+end)
+
+local Execut = Instance.new("TextLabel")
+Execut.Size = UDim2.new(0.1, 30, 0.0, 27)
+Execut.Position = UDim2.new(0.7, -21, 0.0, 0)
+Execut.BackgroundColor3 = Color3.new(0, 0, 0)
+Execut.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Execut.BorderSizePixel = 2
+Execut.Text = "Executor"
+Execut.BackgroundTransparency = 0 
+Execut.TextColor3 = Color3.new(255, 255, 255)
+Execut.TextSize = 12
+Execut.Parent = Main
+
+local Out = Instance.new("TextLabel")
+Out.Size = UDim2.new(0.1, 34, 0.0, 27)
+Out.Position = UDim2.new(0.9, -34, 0.0, 0)
+Out.BackgroundColor3 = Color3.new(0, 0, 0)
+Out.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Out.BorderSizePixel = 2
+Out.Text = "Output"
+Out.BackgroundTransparency = 0 
+Out.TextColor3 = Color3.new(255, 255, 255)
+Out.TextSize = 13
+Out.Parent = Main
+
+Main1.Size = UDim2.new(0.9, 45, 0.9, 2)
+Main1.Position = UDim2.new(0.0, 0, 0.0, 29)
+Main1.BackgroundColor3 = Color3.new(1, 1, 1)
+Main1.BorderColor3 = Color3.new(0, 0, 0)
+Main1.BorderSizePixel = 0
+Main1.Active = false
+Main1.BackgroundTransparency = 1
+Main1.Visible = true
+Main1.Draggable = true
+Main1.Parent = Main
+
+local profil = Instance.new("ImageLabel")
+profil.Size = UDim2.new(0.2, 20, 0.5, -20)
+profil.Position = UDim2.new(0.0, 4, 0.0, 4)
+profil.BackgroundColor3 = Color3.new(0, 0, 0)
+profil.ImageColor3 = Color3.new(1, 1, 1)
+profil.Image = "rbxassetid://0"
+profil.ImageTransparency = 0
+profil.Parent = Main1
+
+profil.BackgroundTransparency = 1
+
+profil.Image = game.Players:GetUserThumbnailAsync(game.Players.LocalPlayer.UserId,Enum.ThumbnailType.HeadShot,Enum.ThumbnailSize.Size420x420)
+
+local Namep = Instance.new("TextLabel")
+Namep.Size = UDim2.new(0.5, 0, 0.0, 19)
+Namep.Position = UDim2.new(0.2, 39, 0.0, 19)
+Namep.BackgroundColor3 = Color3.new(0, 1, 0)
+Namep.BorderColor3 = Color3.new(0, 0, 0)
+Namep.BorderSizePixel = 0
+Namep.Text = "Username :   "..game.Players.LocalPlayer.Name..""
+Namep.BackgroundTransparency = 1
+Namep.TextColor3 = Color3.new(255, 255, 255)
+Namep.TextSize = 13
+Namep.Parent = Main1
+Namep.TextXAlignment = Enum.TextXAlignment.Left
+
+local ageday = Instance.new("TextLabel")
+ageday.Size = UDim2.new(0.5, 0, 0.0, 19)
+ageday.Position = UDim2.new(0.2, 39, 0.0, 50)
+ageday.BackgroundColor3 = Color3.new(0, 0, 0)
+ageday.BorderColor3 = Color3.new(0, 0, 0)
+ageday.BorderSizePixel = 0
+ageday.Text = "Age Day :  1180 Days"
+ageday.BackgroundTransparency = 0 
+ageday.TextColor3 = Color3.new(255, 255, 255)
+ageday.TextSize = 13
+ageday.Parent = Main1
+ageday.TextXAlignment = Enum.TextXAlignment.Left
+
+local fe = Instance.new("TextLabel")
+fe.Size = UDim2.new(0.5, 0, 0.0, 19)
+fe.Position = UDim2.new(0.2, 39, 0.0, 83)
+fe.BackgroundColor3 = Color3.new(0, 0, 0)
+fe.BorderColor3 = Color3.new(0, 0, 0)
+fe.BorderSizePixel = 0
+fe.Text = "Fe :  Enabled!"
+fe.BackgroundTransparency = 0 
+fe.TextColor3 = Color3.new(255, 255, 255)
+fe.TextSize = 13
+fe.Parent = Main1
+fe.TextXAlignment = Enum.TextXAlignment.Left
+
+local info = Instance.new("TextLabel")
+info.Size = UDim2.new(0.5, 0, 0.0, 19)
+info.Position = UDim2.new(0.2, 39, 0.0, 110)
+info.BackgroundColor3 = Color3.new(0, 0, 0)
+info.BorderColor3 = Color3.new(0, 0, 0)
+info.BorderSizePixel = 0
+info.Text = "Success! You are now be able to use."
+info.BackgroundTransparency = 0 
+info.TextColor3 = Color3.new(255, 255, 255)
+info.TextSize = 13
+info.Parent = Main1
+info.TextXAlignment = Enum.TextXAlignment.Left
+
+local Idk = Instance.new("Frame")
+Idk.Size = UDim2.new(0.0, 27, 0.9, 2)
+Idk.Position = UDim2.new(0.8, 35, 0.0, 0)
+Idk.BackgroundColor3 = Color3.new(0, 0, 0)
+Idk.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Idk.BorderSizePixel = 2
+Idk.Active = false
+Idk.BackgroundTransparency = 0 
+Idk.Draggable = true
+Idk.Parent = Topbar
+
+local idk1 = Instance.new("Frame")
+idk1.Size = UDim2.new(0.5, -3, 0.5, 0)
+idk1.Position = UDim2.new(0.0, 8, 0.0, 7)
+idk1.BackgroundColor3 = Color3.new(0, 0, 0)
+idk1.BorderColor3 = Color3.new(1, 1, 1)
+idk1.BorderSizePixel = 0
+idk1.Active = false
+idk1.BackgroundTransparency = 0 
+idk1.Draggable = true
+idk1.Parent = Idk
+
+local Uipp = Instance.new("UIStroke")
+Uipp.Color = Color3.new(1, 1, 1)
+Uipp.Thickness = 0.7
+Uipp.Parent = idk1
+
+local mini = Instance.new("TextButton")
+mini.Size = UDim2.new(0.0, 27, 0.9, 2)
+mini.Position = UDim2.new(0.7, 52, 0.0, 0)
+mini.BackgroundColor3 = Color3.new(0, 0, 0)
+mini.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+mini.BorderSizePixel = 2
+mini.Text = "-"
+mini.BackgroundTransparency = 0 
+mini.TextColor3 = Color3.new(255, 255, 255)
+mini.TextSize = 27
+mini.Parent = Topbar
+mini.MouseButton1Click:Connect(function()
+Main.Visible = false
+end)
+
+local servetime = Instance.new("TextLabel")
+servetime.Size = UDim2.new(0.9, 0, 0.0, 19)
+servetime.Position = UDim2.new(0.0, 9, 0.5, 0)
+servetime.BackgroundColor3 = Color3.new(0, 1, 0)
+servetime.BorderColor3 = Color3.new(0, 0, 0)
+servetime.BorderSizePixel = 0
+servetime.BackgroundTransparency = 1
+servetime.Text = "Server Time: "
+servetime.TextColor3 = Color3.new(255, 255, 255)
+servetime.TextSize = 13
+servetime.Parent = Main1
+servetime.TextXAlignment = Enum.TextXAlignment.Left
+
+local nime1 = Instance.new("TextLabel")
+nime1.Size = UDim2.new(0.1, -26, 0.0, 19)
+nime1.Position = UDim2.new(0.1, 73, 0.5, 0)
+nime1.BackgroundColor3 = Color3.new(0, 0, 1)
+nime1.BorderColor3 = Color3.new(0, 0, 0)
+nime1.BorderSizePixel = 0
+nime1.BackgroundTransparency = 1
+nime1.TextColor3 = Color3.new(255, 255, 255)
+nime1.TextSize = 13
+nime1.Text = ""
+nime1.Parent = Main1
+nime1.TextXAlignment = Enum.TextXAlignment.Left
+
+local time1 = Instance.new("TextLabel")
+time1.Size = UDim2.new(0.5, 0, 0.0, 19)
+time1.Position = UDim2.new(0.0, 9, 0.5, 29)
+time1.BackgroundColor3 = Color3.new(0, 0, 0)
+time1.BorderColor3 = Color3.new(0, 0, 0)
+time1.BorderSizePixel = 0
+time1.Text = "Time: "
+time1.BackgroundTransparency = 0 
+time1.TextColor3 = Color3.new(255, 255, 255)
+time1.TextSize = 13
+time1.Parent = Main1
+time1.TextXAlignment = Enum.TextXAlignment.Left
+
+local nime2 = Instance.new("TextLabel")
+nime2.Size = UDim2.new(0.1, -26, 0.0, 19)
+nime2.Position = UDim2.new(0.1, 19, 0.5, 29)
+nime2.BackgroundColor3 = Color3.new(0, 1, 0)
+nime2.BorderColor3 = Color3.new(0, 0, 0)
+nime2.BorderSizePixel = 1
+nime2.Text = ""
+nime2.BackgroundTransparency = 1
+nime2.TextColor3 = Color3.new(255, 255, 255)
+nime2.TextSize = 13
+nime2.Parent = Main1
+nime2.TextXAlignment = Enum.TextXAlignment.Left
+
+local job = Instance.new("TextLabel")
+job.Size = UDim2.new(0.1, -26, 0.0, 19)
+job.Position = UDim2.new(0.0, 9, 0.5, 59)
+job.BackgroundColor3 = Color3.new(0, 0, 0)
+job.BorderColor3 = Color3.new(0, 0, 0)
+job.BorderSizePixel = 1
+job.Text = "Job ID: bdd966af-57dd-48ad-98b4-209a1ed96387"
+job.BackgroundTransparency = 1
+job.TextColor3 = Color3.new(255, 255, 255)
+job.TextSize = 13
+job.Parent = Main1
+job.TextXAlignment = Enum.TextXAlignment.Left
+
+local placeid = Instance.new("TextLabel")
+placeid.Size = UDim2.new(0.1, -26, 0.0, 19)
+placeid.Position = UDim2.new(0.0, 9, 0.5, 87)
+placeid.BackgroundColor3 = Color3.new(0, 0, 0)
+placeid.BorderColor3 = Color3.new(0, 0, 0)
+placeid.BorderSizePixel = 1
+placeid.Text = "Place ID: " 
+placeid.BackgroundTransparency = 0 
+placeid.TextColor3 = Color3.new(255, 255, 255)
+placeid.TextSize = 13
+placeid.Parent = Main1
+placeid.TextXAlignment = Enum.TextXAlignment.Left
+
+local idwork = Instance.new("TextLabel")
+idwork.Size = UDim2.new(0.1, -26, 0.0, 19)
+idwork.Position = UDim2.new(0.0, 85, 0.5, 87)
+idwork.BackgroundColor3 = Color3.new(0, 1, 0)
+idwork.BorderColor3 = Color3.new(0, 0, 0)
+idwork.BorderSizePixel = 0
+idwork.Text = ""..game.PlaceId.." (".. game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId).Name..")"
+
+idwork.BackgroundTransparency = 1
+idwork.TextColor3 = Color3.new(255, 255, 255)
+idwork.TextSize = 13
+idwork.Parent = Main1
+idwork.TextXAlignment = Enum.TextXAlignment.Left
+
+local coun = Instance.new("TextLabel")
+coun.Size = UDim2.new(0.1, -26, 0.0, 19)
+coun.Position = UDim2.new(0.0, 9, 0.6, 85)
+coun.BackgroundColor3 = Color3.new(0, 0, 0)
+coun.BorderColor3 = Color3.new(0, 0, 0)
+coun.BorderSizePixel = 0
+coun.Text = "Country: us"
+coun.BackgroundTransparency = 0 
+coun.TextColor3 = Color3.new(255, 255, 255)
+coun.TextSize = 13
+coun.TextXAlignment = Enum.TextXAlignment.Left
+coun.Parent = Main1
+
+Main2.Size = UDim2.new(0.9, 45, 0.9, 2)
+Main2.Position = UDim2.new(0.0, 0, 0.0, 29)
+Main2.BackgroundColor3 = Color3.new(1, 1, 1)
+Main2.BorderColor3 = Color3.new(0, 0, 0)
+Main2.BorderSizePixel = 0
+Main2.Active = false
+Main2.BackgroundTransparency = 1
+Main2.Draggable = true
+Main2.Visible = false
+Main2.Parent = Main
+
+local prima = Instance.new("TextLabel")
+prima.Size = UDim2.new(0.1, 58, 0.1, 1)
+prima.Position = UDim2.new(0.0, 13, 0.0, 11)
+prima.BackgroundColor3 = Color3.new(0, 0, 0)
+prima.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+prima.BorderSizePixel = 2
+prima.Text = "Primadon"
+prima.BackgroundTransparency = 0 
+prima.TextColor3 = Color3.new(255, 255, 255)
+prima.TextSize = 12
+prima.Parent = Main2
+
+local SSP = Instance.new("TextLabel")
+SSP.Size = UDim2.new(0.1, 58, 0.1, 1)
+SSP.Position = UDim2.new(0.2, 31, 0.0, 11)
+SSP.BackgroundColor3 = Color3.new(0, 0, 0)
+SSP.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+SSP.BorderSizePixel = 2
+SSP.Text = "SSP"
+SSP.BackgroundTransparency = 0 
+SSP.TextColor3 = Color3.new(255, 255, 255)
+SSP.TextSize = 11
+SSP.Parent = Main2
+
+local Nzi = Instance.new("TextLabel")
+Nzi.Size = UDim2.new(0.1, 58, 0.1, 1)
+Nzi.Position = UDim2.new(0.5, 3, 0.0, 11)
+Nzi.BackgroundColor3 = Color3.new(0, 0, 0)
+Nzi.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Nzi.BorderSizePixel = 2
+Nzi.Text = "N*zi Map"
+Nzi.BackgroundTransparency = 0 
+Nzi.TextColor3 = Color3.new(255, 255, 255)
+Nzi.TextSize = 11
+Nzi.Parent = Main2
+
+local Hax1 = Instance.new("TextLabel")
+Hax1.Size = UDim2.new(0.1, 58, 0.1, 1)
+Hax1.Position = UDim2.new(0.7, 21, 0.0, 11)
+Hax1.BackgroundColor3 = Color3.new(0, 0, 0)
+Hax1.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Hax1.BorderSizePixel = 2
+Hax1.Text = "Hax Gui V1"
+Hax1.BackgroundTransparency = 0 
+Hax1.TextColor3 = Color3.new(255, 255, 255)
+Hax1.TextSize = 11
+Hax1.Parent = Main2
+
+local Shel = Instance.new("TextLabel")
+Shel.Size = UDim2.new(0.1, 58, 0.1, 1)
+Shel.Position = UDim2.new(0.0,13, 0.0, 45)
+Shel.BackgroundColor3 = Color3.new(0, 0, 0)
+Shel.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Shel.BorderSizePixel = 2
+Shel.Text = "Sheldoni"
+Shel.BackgroundTransparency = 0 
+Shel.TextColor3 = Color3.new(255, 255, 255)
+Shel.TextSize = 11
+Shel.Parent = Main2
+
+local Noot = Instance.new("TextLabel")
+Noot.Size = UDim2.new(0.1, 58, 0.1, 1)
+Noot.Position = UDim2.new(0.2, 31, 0.0, 45)
+Noot.BackgroundColor3 = Color3.new(0, 0, 0)
+Noot.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Noot.BorderSizePixel = 2
+Noot.Text = "N00t N00T!"
+Noot.BackgroundTransparency = 0 
+Noot.TextColor3 = Color3.new(255, 255, 255)
+Noot.TextSize = 11
+Noot.Parent = Main2
+
+local worship = Instance.new("TextLabel")
+worship.Size = UDim2.new(0.1, 58, 0.1, 1)
+worship.Position = UDim2.new(0.5, 3, 0.0, 45)
+worship.BackgroundColor3 = Color3.new(0, 0, 0)
+worship.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+worship.BorderSizePixel = 2
+worship.Text = "Worship"
+worship.BackgroundTransparency = 0 
+worship.TextColor3 = Color3.new(255, 255, 255)
+worship.TextSize = 11
+worship.Parent = Main2
+
+local Hax2 = Instance.new("TextLabel")
+Hax2.Size = UDim2.new(0.1, 58, 0.1, 1)
+Hax2.Position = UDim2.new(0.7, 21, 0.0, 45)
+Hax2.BackgroundColor3 = Color3.new(0, 0, 0)
+Hax2.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Hax2.BorderSizePixel = 2
+Hax2.Text = "Hax Gui V2"
+Hax2.BackgroundTransparency = 0 
+Hax2.TextColor3 = Color3.new(255, 255, 255)
+Hax2.TextSize = 11
+Hax2.Parent = Main2
+
+local yong = Instance.new("TextLabel")
+yong.Size = UDim2.new(0.1, 58, 0.1, 1)
+yong.Position = UDim2.new(0.0, 13, 0.0, 79)
+yong.BackgroundColor3 = Color3.new(0, 0, 0)
+yong.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+yong.BorderSizePixel = 2
+yong.Text = "Yong Shelon"
+yong.BackgroundTransparency = 0 
+yong.TextColor3 = Color3.new(255, 255, 255)
+yong.TextSize = 11
+yong.Parent = Main2
+
+local Gra = Instance.new("TextLabel")
+Gra.Size = UDim2.new(0.1, 58, 0.1, 1)
+Gra.Position = UDim2.new(0.2, 31, 0.0, 79)
+Gra.BackgroundColor3 = Color3.new(0, 0, 0)
+Gra.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Gra.BorderSizePixel = 2
+Gra.Text = "Grandosla"
+Gra.BackgroundTransparency = 0 
+Gra.TextColor3 = Color3.new(255, 255, 255)
+Gra.TextSize = 11
+Gra.Parent = Main2
+
+local Exca = Instance.new("TextLabel")
+Exca.Size = UDim2.new(0.1, 58, 0.1, 1)
+Exca.Position = UDim2.new(0.5, 3, 0.0, 79)
+Exca.BackgroundColor3 = Color3.new(0, 0, 0)
+Exca.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Exca.BorderSizePixel = 2
+Exca.Text = "Excavator"
+Exca.BackgroundTransparency = 0 
+Exca.TextColor3 = Color3.new(255, 255, 255)
+Exca.TextSize = 11
+Exca.Parent = Main2
+
+local R6 = Instance.new("TextLabel")
+R6.Size = UDim2.new(0.1, 58, 0.1, 1)
+R6.Position = UDim2.new(0.7, 21, 0.0, 79)
+R6.BackgroundColor3 = Color3.new(0, 0, 0)
+R6.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+R6.BorderSizePixel = 2
+R6.Text = "R6"
+R6.BackgroundTransparency = 0 
+R6.TextColor3 = Color3.new(255, 255, 255)
+R6.TextSize = 11
+R6.Parent = Main2
+
+local Topk3k1 = Instance.new("TextLabel")
+Topk3k1.Size = UDim2.new(0.1, 58, 0.1, 1)
+Topk3k1.Position = UDim2.new(0.0, 13, 0.0, 113)
+Topk3k1.BackgroundColor3 = Color3.new(0, 0, 0)
+Topk3k1.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Topk3k1.BorderSizePixel = 2
+Topk3k1.Text = "Topk3k 3.0"
+Topk3k1.BackgroundTransparency = 0 
+Topk3k1.TextColor3 = Color3.new(255, 255, 255)
+Topk3k1.TextSize = 11
+Topk3k1.Parent = Main2
+
+local ret = Instance.new("TextLabel")
+ret.Size = UDim2.new(0.1, 58, 0.1, 1)
+ret.Position = UDim2.new(0.2, 31, 0.0, 113)
+ret.BackgroundColor3 = Color3.new(0, 0, 0)
+ret.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+ret.BorderSizePixel = 2
+ret.Text = "retster ST"
+ret.BackgroundTransparency = 0 
+ret.TextColor3 = Color3.new(255, 255, 255)
+ret.TextSize = 11
+ret.Parent = Main2
+
+local bomb = Instance.new("TextLabel")
+bomb.Size = UDim2.new(0.1, 58, 0.1, 1)
+bomb.Position = UDim2.new(0.5, 3, 0.0, 113)
+bomb.BackgroundColor3 = Color3.new(0, 0, 0)
+bomb.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+bomb.BorderSizePixel = 2
+bomb.Text = "Bomb Vest V2"
+bomb.BackgroundTransparency = 0 
+bomb.TextColor3 = Color3.new(255, 255, 255)
+bomb.TextSize = 11
+bomb.Parent = Main2
+
+local KYS = Instance.new("TextLabel")
+KYS.Size = UDim2.new(0.1, 58, 0.1, 1)
+KYS.Position = UDim2.new(0.7, 21, 0.0, 113)
+KYS.BackgroundColor3 = Color3.new(0, 0, 0)
+KYS.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+KYS.BorderSizePixel = 2
+KYS.Text = "KYS Pistol"
+KYS.BackgroundTransparency = 0 
+KYS.TextColor3 = Color3.new(255, 255, 255)
+KYS.TextSize = 11
+KYS.Parent = Main2
+
+local Topk3k2 = Instance.new("TextLabel")
+Topk3k2.Size = UDim2.new(0.1, 58, 0.1, 1)
+Topk3k2.Position = UDim2.new(0.0, 13, 0.0, 147)
+Topk3k2.BackgroundColor3 = Color3.new(0, 0, 0)
+Topk3k2.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Topk3k2.BorderSizePixel = 2
+Topk3k2.Text = "TopK3K 5.3"
+Topk3k2.BackgroundTransparency = 0 
+Topk3k2.TextColor3 = Color3.new(255, 255, 255)
+Topk3k2.TextSize = 11
+Topk3k2.Parent = Main2
+
+local Mos = Instance.new("TextLabel")
+Mos.Size = UDim2.new(0.1, 58, 0.1, 1)
+Mos.Position = UDim2.new(0.2, 31, 0.0, 147)
+Mos.BackgroundColor3 = Color3.new(0, 0, 0)
+Mos.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Mos.BorderSizePixel = 2
+Mos.Text = "Mosque"
+Mos.BackgroundTransparency = 0 
+Mos.TextColor3 = Color3.new(255, 255, 255)
+Mos.TextSize = 11
+Mos.Parent = Main2
+
+local MLG = Instance.new("TextLabel")
+MLG.Size = UDim2.new(0.1, 58, 0.1, 1)
+MLG.Position = UDim2.new(0.5, 3, 0.0, 147)
+MLG.BackgroundColor3 = Color3.new(0, 0, 0)
+MLG.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+MLG.BorderSizePixel = 2
+MLG.Text = "MLG Gun"
+MLG.BackgroundTransparency = 0 
+MLG.TextColor3 = Color3.new(255, 255, 255)
+MLG.TextSize = 11
+MLG.Parent = Main2
+
+local Hanger = Instance.new("TextLabel")
+Hanger.Size = UDim2.new(0.1, 58, 0.1, 1)
+Hanger.Position = UDim2.new(0.7, 21, 0.0, 147)
+Hanger.BackgroundColor3 = Color3.new(0, 0, 0)
+Hanger.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+Hanger.BorderSizePixel = 2
+Hanger.Text = "Hanger"
+Hanger.BackgroundTransparency = 0 
+Hanger.TextColor3 = Color3.new(255, 255, 255)
+Hanger.TextSize = 11
+Hanger.Parent = Main2
+
+local tra = Instance.new("TextLabel")
+tra.Size = UDim2.new(0.1, 58, 0.1, 1)
+tra.Position = UDim2.new(0.0, 13, 0.0, 181)
+tra.BackgroundColor3 = Color3.new(0, 0, 0)
+tra.BorderColor3 = Color3.new(0.5, 0, 1.0, 0)
+tra.BorderSizePixel = 2
+tra.Text = "Trash Hub"
+tra.BackgroundTransparency = 0 
+tra.TextColor

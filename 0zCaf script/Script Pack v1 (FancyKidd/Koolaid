@@ -1,0 +1,428 @@
+  plr = game.Players.LocalPlayer
+  repeat
+    wait(0.4)
+  until plr.Character
+  chr = plr.Character
+  human = chr:FindFirstChild("Humanoid")
+  mouse = plr:GetMouse()
+  cam = workspace.CurrentCamera
+  selected = false
+  equipd = false
+  tors = chr.Torso
+  rarm = chr["Right Arm"]
+  larm = chr["Left Arm"]
+  rleg = chr["Right Leg"]
+  lleg = chr["Left Leg"]
+  hrp = chr.HumanoidRootPart
+  hed = chr.Head
+  anim = human.Animator
+  activu = false
+  ragged = false
+  batting = false
+  Heartbeat = Instance.new("BindableEvent")
+  Heartbeat.Name = "Heartbeat"
+  Heartbeat.Parent = script
+  frame = 0.03333333333333333
+  tf = 0
+  game:GetService("RunService").Heartbeat:connect(function(s, p)
+    tf = tf + s
+    if tf >= frame then
+      for i = 1, math.floor(tf / frame) do
+        Heartbeat:Fire()
+      end
+      tf = tf - frame * math.floor(tf / frame)
+    end
+  end)
+  function swait(num)
+    if num == 0 or num == nil then
+      Heartbeat.Event:wait()
+    else
+      for i = 1, num do
+        Heartbeat.Event:wait()
+      end
+    end
+  end
+  tool = Instance.new("Tool")
+  tool.CanBeDropped = false
+  tool.RequiresHandle = false
+  tool.TextureId = "rbxassetid://291302154"
+  tool.ToolTip = "NANI"
+  tool.Name = "AAAAAAAAAAAAAA"
+  tool.Parent = plr.Backpack
+  modz = Instance.new("Model")
+  modz.Name = "efx"
+  modz.Parent = chr
+  RSC0 = CFrame.new(1, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  RSC1 = CFrame.new(-0.5, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  LSC0 = CFrame.new(-1, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  LSC1 = CFrame.new(0.5, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  RHC0 = CFrame.new(1, -1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  RHC1 = CFrame.new(0.5, 1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  LHC0 = CFrame.new(-1, -1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  RJC1 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  LHC1 = CFrame.new(-0.5, 1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  NC0 = CFrame.new(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  NC1 = CFrame.new(0, -0.5, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  RJC0 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  local nscale = Instance.new("NumberValue")
+  nscale.Value = 1
+  nscale.Parent = nil
+  RightShoulderC0 = CFrame.new(1.5 * nscale.Value, 0.5 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  RightShoulderC1 = CFrame.new(0, 0.5 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  LeftShoulderC0 = CFrame.new(-1.5 * nscale.Value, 0.5 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  LeftShoulderC1 = CFrame.new(0, 0.5 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  RightHipC0 = CFrame.new(0.5 * nscale.Value, -1 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  RightHipC1 = CFrame.new(0, 1 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+  LeftHipC0 = CFrame.new(-0.5 * nscale.Value, -1 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  LeftHipC1 = CFrame.new(0 * nscale.Value, 1 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+  RootJointC0 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  RootJointC1 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  NeckC0 = CFrame.new(0, 1 * nscale.Value, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  NeckC1 = CFrame.new(0, -0.5 * nscale.Value, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  nscale.Changed:connect(function()
+    RightShoulderC0 = CFrame.new(1.5 * nscale.Value, 0.5 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+    RightShoulderC1 = CFrame.new(0, 0.5 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+    LeftShoulderC0 = CFrame.new(-1.5 * nscale.Value, 0.5 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+    LeftShoulderC1 = CFrame.new(0, 0.5 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+    RightHipC0 = CFrame.new(0.5 * nscale.Value, -1 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+    RightHipC1 = CFrame.new(0, 1 * nscale.Value, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0)
+    LeftHipC0 = CFrame.new(-0.5 * nscale.Value, -1 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+    LeftHipC1 = CFrame.new(0 * nscale.Value, 1 * nscale.Value, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0)
+    RootJointC0 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+    RootJointC1 = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+    NeckC0 = CFrame.new(0, 1 * nscale.Value, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+    NeckC1 = CFrame.new(0, -0.5 * nscale.Value, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0)
+  end)
+  RS = tors:FindFirstChild("Right Shoulder")
+  LS = tors:FindFirstChild("Left Shoulder")
+  RH = tors:FindFirstChild("Right Hip")
+  LH = tors:FindFirstChild("Left Hip")
+  RJ = hrp:FindFirstChild("RootJoint")
+  N = tors:FindFirstChild("Neck")
+  cf = CFrame.new
+  ang = CFrame.Angles
+  rd = math.rad
+  rd2 = math.random
+  function nooutline(p)
+    p.TopSurface, p.BottomSurface, p.LeftSurface, p.RightSurface, p.FrontSurface, p.BottomSurface = 10, 10, 10, 10, 10, 10
+  end
+  function makepart(color, name, reflec, trans, mater, parnt, cfram)
+    local port = Instance.new("Part")
+    port.BrickColor = BrickColor.new(color)
+    port.Name = name
+    port.Transparency = trans
+    nooutline(port)
+    port.Reflectance = reflec
+    port.Material = mater
+    port.Anchored = false
+    port.CanCollide = false
+    port.Locked = true
+    port.Size = Vector3.new(0.2, 0.2, 0.2)
+    port.Parent = parnt
+    return port
+  end
+  function makemesh(meshtype, scale, meshid, parent)
+    local mes = Instance.new("SpecialMesh")
+    mes.MeshType = meshtype
+    mes.Scale = scale
+    if meshtype == "FileMesh" then
+      mes.MeshId = meshid
+    end
+    mes.Parent = parent
+    return mes
+  end
+  function makeweld(parent, p0, p1, c0, c1)
+    local wel = Instance.new("Weld")
+    wel.Part0 = p0
+    wel.Part1 = p1
+    wel.C0 = c0
+    if c1 ~= nil then
+      wel.C1 = c1
+    end
+    wel.Parent = parent
+    return wel
+  end
+  local lauf1 = Instance.new("Sound")
+  lauf1.SoundId = "rbxassetid://137473066"
+  lauf1.Volume = 1.5
+  lauf1.Pitch = 2
+  lauf1.Parent = hrp
+  function lerpz(joint, prop, cfrmz, alp)
+    joint[prop] = joint[prop]:lerp(cfrmz, alp)
+  end
+  lerpz(RJ, "C0", RJC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(N, "C0", NC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(RS, "C0", RSC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(RS, "C1", RSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(LS, "C0", LSC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(LS, "C1", LSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(RH, "C0", RHC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(RH, "C1", RHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(LH, "C0", LHC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  lerpz(LH, "C1", LHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.3)
+  function resetlerp()
+    RJ.C0 = RJC0
+    RJ.C1 = RJC1
+    N.C0 = NC0
+    N.C1 = NC1
+    RS.C0 = RSC0
+    RS.C1 = RSC1
+    LS.C0 = LSC0
+    LS.C1 = LSC1
+    RH.C0 = RHC0
+    RH.C1 = RHC1
+    LH.C0 = LHC0
+    LH.C1 = LHC1
+  end
+  function test()
+    if selected == false or activu == true then
+      return
+    end
+    if ragged == false then
+      ragged = true
+      human.PlatformStand = true
+      if rarm and tors:FindFirstChild("Right Shoulder") then
+        tors:FindFirstChild("Right Shoulder"):Destroy()
+        makegloo(tors, RightShoulderC0, RightShoulderC1, tors, rarm, "Right Shoulder")
+        maketouchy(rarm, rarm, CFrame.new(0, 0.5, 0))
+      end
+      if larm and tors:FindFirstChild("Left Shoulder") then
+        tors:FindFirstChild("Left Shoulder"):Destroy()
+        makegloo(tors, LeftShoulderC0, LeftShoulderC1, tors, larm, "Left Shoulder")
+        maketouchy(larm, larm, CFrame.new(0, 0.5, 0))
+      end
+      if rleg and tors:FindFirstChild("Right Hip") then
+        tors:FindFirstChild("Right Hip"):Destroy()
+        makegloo(tors, RightHipC0, RightHipC1, tors, rleg, "Right Hip")
+        maketouchy(rleg, rleg, CFrame.new(0, 0.5, 0))
+      end
+      if lleg and tors:FindFirstChild("Left Hip") then
+        tors:FindFirstChild("Left Hip"):Destroy()
+        makegloo(tors, LeftHipC0, LeftHipC1, tors, lleg, "Left Hip")
+        maketouchy(lleg, lleg, CFrame.new(0, 0.5, 0))
+      end
+    elseif ragged == true then
+      ragged = false
+      human.Jump = true
+      if rarm and tors:FindFirstChild("Right Shoulder") then
+        tors:FindFirstChild("Right Shoulder"):Destroy()
+        makejoint(tors, RSC0, RSC1, tors, rarm, "Right Shoulder")
+        rarm:FindFirstChild("touchy"):Destroy()
+      end
+      if larm and tors:FindFirstChild("Left Shoulder") then
+        tors:FindFirstChild("Left Shoulder"):Destroy()
+        makejoint(tors, LSC0, LSC1, tors, larm, "Left Shoulder")
+        larm:FindFirstChild("touchy"):Destroy()
+      end
+      if rleg and tors:FindFirstChild("Right Hip") then
+        tors:FindFirstChild("Right Hip"):Destroy()
+        makejoint(tors, RHC0, RHC1, tors, rleg, "Right Hip")
+        rleg:FindFirstChild("touchy"):Destroy()
+      end
+      if lleg and tors:FindFirstChild("Left Hip") then
+        tors:FindFirstChild("Left Hip"):Destroy()
+        makejoint(tors, LHC0, LHC1, tors, lleg, "Left Hip")
+        lleg:FindFirstChild("touchy"):Destroy()
+      end
+      RS = tors:FindFirstChild("Right Shoulder")
+      LS = tors:FindFirstChild("Left Shoulder")
+      RH = tors:FindFirstChild("Right Hip")
+      LH = tors:FindFirstChild("Left Hip")
+      RJ = hrp:FindFirstChild("RootJoint")
+      N = tors:FindFirstChild("Neck")
+    end
+  end
+  function makegloo(paren, co, ci, parto, parti, nam)
+    local gloo = Instance.new("Glue")
+    gloo.Name = nam
+    gloo.C0 = co
+    gloo.C1 = ci
+    gloo.Part0 = parto
+    gloo.Part1 = parti
+    gloo.Parent = paren
+  end
+  function makejoint(paren, co, ci, parto, parti, nam)
+    local gloo = Instance.new("Motor6D")
+    gloo.Name = nam
+    gloo.C0 = co
+    gloo.C1 = ci
+    gloo.Part0 = parto
+    gloo.Part1 = parti
+    gloo.Parent = paren
+  end
+  function maketouchy(parent, limb, cframe)
+    local pr = Instance.new("Part")
+    pr.Name = "touchy"
+    pr.Size = Vector3.new(1 * nscale.Value, 1 * nscale.Value, 1 * nscale.Value)
+    pr.Transparency = 1
+    pr.CustomPhysicalProperties = PhysicalProperties.new(0.55, 0.3, 0.5)
+    pr.CanCollide = true
+    pr.Anchored = false
+    pr.Parent = parent
+    local w = Instance.new("Weld")
+    w.Part0 = pr
+    w.Part1 = limb
+    w.C0 = cframe
+    w.Parent = pr
+  end
+  local clibat, spec
+  local dipperhat = chr:FindFirstChild("DXD_DipperHat")
+  local dipperrot
+  if dipperhat then
+    dipperrot = dipperhat.Handle.HatAttachment.Rotation
+  end
+  function bat()
+    if selected == false or activu == true then
+      return
+    end
+    if batting == false then
+      batting = true
+      do
+        local bmod = Instance.new("Model")
+        bmod.Name = "bmodel"
+        bmod.Parent = chr
+        local hnd = makepart("Br. yellowish green", "hnd", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local hmes = makemesh("Head", Vector3.new(2, 9, 2), nil, hnd)
+        local hwel = makeweld(hnd, hnd, rarm, ang(rd(90), rd(0), rd(0)) * cf(0, 1, 0), nil)
+        local pt1 = makepart("Bright yellow", "pt1", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p1m = makemesh("Head", Vector3.new(2.5, 2.5, 2.5), nil, pt1)
+        local p1w = makeweld(pt1, pt1, hnd, ang(rd(0), rd(0), rd(0)) * cf(0, 1, 0), nil)
+        local pt2 = makepart("Bright yellow", "pt2", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p2m = makemesh("FileMesh", Vector3.new(0.375, 0.375, 0.375), "rbxassetid://250640098", pt2)
+        p2m.TextureId = "rbxassetid://250639536"
+        local p2w = makeweld(pt2, pt2, hnd, ang(rd(180), rd(180), rd(0)) * cf(0, 1.225, 0.075), nil)
+        local pt3 = makepart("Bright yellow", "pt3", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p3m = makemesh("Head", Vector3.new(2.5, 2.5, 2.5), nil, pt3)
+        local p3w = makeweld(pt3, pt3, hnd, ang(rd(0), rd(0), rd(0)) * cf(0, -1, 0), nil)
+        local pt4 = makepart("Bright yellow", "pt4", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p4m = makemesh("FileMesh", Vector3.new(0.025, 0.025, 0.025), "rbxassetid://703458158", pt4)
+        local p4w = makeweld(pt4, pt4, hnd, ang(rd(180), rd(0), rd(0)) * cf(0, -1.25, 0), nil)
+        local pt5 = makepart("Bright yellow", "pt5", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p5m = makemesh("Cylinder", Vector3.new(21.5, 6.25, 6.25), nil, pt5)
+        local p5w = makeweld(pt5, pt5, hnd, ang(rd(0), rd(0), rd(90)) * cf(0, -4.025, 0), nil)
+        local pt6 = makepart("Bright yellow", "pt6", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p6m = makemesh("Head", Vector3.new(6.5, 6.5, 6.5), nil, pt6)
+        local p6w = makeweld(pt6, pt6, hnd, ang(rd(0), rd(0), rd(0)) * cf(0, -6.05, 0), nil)
+        local pt7 = makepart("Bright yellow", "pt7", 0, 0, "SmoothPlastic", bmod, rarm.CFrame)
+        local p7m = makemesh("FileMesh", Vector3.new(0.95, 0.95, 0.95), "rbxassetid://272942659", pt7)
+        p7m.TextureId = "rbxassetid://272942750"
+        local p7w = makeweld(pt7, pt7, hnd, ang(rd(0), rd(90), rd(0)) * cf(0, -6.2, 0), nil)
+        local swingwoo = Instance.new("Sound")
+        swingwoo.SoundId = "rbxassetid://10209640"
+        swingwoo.Pitch = rd2(10, 11) / 10
+        swingwoo.Name = "sweae"
+        swingwoo.Volume = 1
+        swingwoo.Parent = hrp
+        clibat = tool.Activated:connect(function()
+          if selected == false or activu == true or ragged == true then
+            return
+          end
+          activu = true
+          for _ = 1, 5 do
+            swait()
+            lerpz(RJ, "C0", RJC0 * cf(0, 0.5, 0) * ang(rd(-20), rd(10), rd(-40)), 0.7)
+            lerpz(N, "C0", NC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(RS, "C0", RSC0 * cf(0, 0, 0) * ang(rd(20), rd(-20), rd(179)), 0.7)
+            lerpz(RS, "C1", RSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(LS, "C0", LSC0 * cf(0, 0, 0) * ang(rd(-20), rd(20), rd(30)), 0.7)
+            lerpz(LS, "C1", LSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(RH, "C0", RHC0 * cf(0, 0, 0) * ang(rd(-10), rd(10), rd(-30)), 0.7)
+            lerpz(RH, "C1", RHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(LH, "C0", LHC0 * cf(0, 0, 0) * ang(rd(-10), rd(-20), rd(-110)), 0.7)
+            lerpz(LH, "C1", LHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+          end
+          local bon = Instance.new("Sound")
+          bon.SoundId = "rbxassetid://135436482"
+          bon.Pitch = rd2(10, 12) / 10
+          bon.Volume = 1
+          bon.Parent = hrp
+          game.Debris:AddItem(bon, 1)
+          bon:Play()
+          swingwoo:Play()
+          for X = 1, 5 do
+            swait()
+            if X > 1 then
+              hito(pt5, 5, 10, 0.2, hrp.CFrame.lookVector * 25, Vector3.new(0, rd2(-5, 5), rd2(-40, 40)))
+            end
+            lerpz(RJ, "C0", RJC0 * cf(0, -0.5, 0) * ang(rd(60), rd(-10), rd(30)), 0.7)
+            lerpz(N, "C0", NC0 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(RS, "C0", RSC0 * cf(0, 0, 0) * ang(rd(20), rd(20), rd(40)), 0.7)
+            lerpz(RS, "C1", RSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(LS, "C0", LSC0 * cf(0, 0, 0) * ang(rd(-70), rd(20), rd(30)), 0.7)
+            lerpz(LS, "C1", LSC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(RH, "C0", RHC0 * cf(0, 0, 0) * ang(rd(20), rd(-40), rd(80)), 0.7)
+            lerpz(RH, "C1", RHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+            lerpz(LH, "C0", LHC0 * cf(0, 0, 0) * ang(rd(-10), rd(-20), rd(60)), 0.7)
+            lerpz(LH, "C1", LHC1 * cf(0, 0, 0) * ang(rd(0), rd(0), rd(0)), 0.7)
+          end
+          activu = false
+        end)
+        spec = mouse.KeyDown:connect(function(keya)
+          if selected == false or activu == true or ragged == true then
+            return
+          end
+          if keya == "e" then
+            activu = true
+            local speed = human.WalkSpeed
+            human.WalkSpeed = 0
+            human:SetStateEnabled(3, false)
+            local function expa()
+              local sond = Instance.new("Sound")
+              sond.Volume = 1.25
+              sond.Pitch = 1
+              sond.EmitterSize = 15
+              sond.SoundId = "rbxassetid://315152748"
+              sond.Parent = pt6
+              sond:Play()
+              for _ = 1, 3 do
+                swait()
+                hmes.Scale = hmes.Scale:lerp(Vector3.new(6, 27, 6), 0.7)
+                p1m.Scale = p1m.Scale:lerp(Vector3.new(7.5, 7.5, 7.5), 0.7)
+                p1w.C0 = p1w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, 3, 0), 0.7)
+                p2m.Scale = p2m.Scale:lerp(Vector3.new(1.125, 1.125, 1.125), 0.7)
+                p2w.C0 = p2w.C0:lerp(ang(rd(180), rd(180), rd(0)) * cf(0, 3.6750000000000003, 0.22499999999999998), 0.7)
+                p3m.Scale = p3m.Scale:lerp(Vector3.new(7.5, 7.5, 7.5), 0.7)
+                p3w.C0 = p3w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, -3, 0), 0.7)
+                p4m.Scale = p4m.Scale:lerp(Vector3.new(0.07500000000000001, 0.07500000000000001, 0.07500000000000001), 0.7)
+                p4w.C0 = p4w.C0:lerp(ang(rd(180), rd(0), rd(0)) * cf(0, -3.75, 0), 0.7)
+                p5m.Scale = p5m.Scale:lerp(Vector3.new(64.5, 18.75, 18.75), 0.7)
+                p5w.C0 = p5w.C0:lerp(ang(rd(0), rd(0), rd(90)) * cf(0, -12.075000000000001, 0), 0.7)
+                p6m.Scale = p6m.Scale:lerp(Vector3.new(19.5, 19.5, 19.5), 0.7)
+                p6w.C0 = p6w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, -18.15, 0), 0.7)
+                p7m.Scale = p7m.Scale:lerp(Vector3.new(2.8499999999999996, 2.8499999999999996, 2.8499999999999996), 0.7)
+                p7w.C0 = p7w.C0:lerp(ang(rd(0), rd(90), rd(0)) * cf(0, -18.6, 0), 0.7)
+              end
+              for _ = 1, 5 do
+                swait()
+                hmes.Scale = hmes.Scale:lerp(Vector3.new(4, 18, 4), 0.7)
+                p1m.Scale = p1m.Scale:lerp(Vector3.new(5, 5, 5), 0.7)
+                p1w.C0 = p1w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, 2, 0), 0.7)
+                p2m.Scale = p2m.Scale:lerp(Vector3.new(0.75, 0.75, 0.75), 0.7)
+                p2w.C0 = p2w.C0:lerp(ang(rd(180), rd(180), rd(0)) * cf(0, 2.45, 0.15), 0.7)
+                p3m.Scale = p3m.Scale:lerp(Vector3.new(5, 5, 5), 0.7)
+                p3w.C0 = p3w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, -2, 0), 0.7)
+                p4m.Scale = p4m.Scale:lerp(Vector3.new(0.05, 0.05, 0.05), 0.7)
+                p4w.C0 = p4w.C0:lerp(ang(rd(180), rd(0), rd(0)) * cf(0, -2.5, 0), 0.7)
+                p5m.Scale = p5m.Scale:lerp(Vector3.new(43, 12.5, 12.5), 0.7)
+                p5w.C0 = p5w.C0:lerp(ang(rd(0), rd(0), rd(90)) * cf(0, -8.05, 0), 0.7)
+                p6m.Scale = p6m.Scale:lerp(Vector3.new(13, 13, 13), 0.7)
+                p6w.C0 = p6w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, -12.1, 0), 0.7)
+                p7m.Scale = p7m.Scale:lerp(Vector3.new(1.9, 1.9, 1.9), 0.7)
+                p7w.C0 = p7w.C0:lerp(ang(rd(0), rd(90), rd(0)) * cf(0, -12.4, 0), 0.7)
+              end
+              sond.Pitch = 0.75
+              sond:Play()
+              for _ = 1, 3 do
+                swait()
+                hmes.Scale = hmes.Scale:lerp(Vector3.new(12, 54, 12), 0.7)
+                p1m.Scale = p1m.Scale:lerp(Vector3.new(15, 15, 15), 0.7)
+                p1w.C0 = p1w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, 6, 0), 0.7)
+                p2m.Scale = p2m.Scale:lerp(Vector3.new(2.25, 2.25, 2.25), 0.7)
+                p2w.C0 = p2w.C0:lerp(ang(rd(180), rd(180), rd(0)) * cf(0, 7.3500000000000005, 0.44999999999999996), 0.7)
+                p3m.Scale = p3m.Scale:lerp(Vector3.new(15, 15, 15), 0.7)
+                p3w.C0 = p3w.C0:lerp(ang(rd(0), rd(0), rd(0)) * cf(0, -6, 0), 0.7)
+                p4m.Scale = p4m.Scale:lerp(Vector3.new(0.15000000000000002, 0.15000000000000002, 0.15000000000000002), 0.7)
+                p4w.C0 = p4w.C0:lerp(ang(rd(180), rd(0), rd(0)) * cf(0, -7.5, 0), 0.7)
+                p5m.Scale = p5m.Scale:lerp(Vector3.new(129, 37.5, 37.5), 0.7)
+                p5w.C0 = p5w.C0:lerp(ang(rd(0), rd(0), rd(90)) * cf(0, -24.150000000000002, 0), 0.7)
+                p6m.Scale = p6m.Scale:lerp(Vector3.new(39, 39, 39), 0.7

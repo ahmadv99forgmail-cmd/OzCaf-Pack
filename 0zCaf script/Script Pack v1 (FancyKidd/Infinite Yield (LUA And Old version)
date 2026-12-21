@@ -1,0 +1,295 @@
+local gui = Instance.new("ScreenGui")
+gui.Name = "patrickGui"
+gui.Parent = game.CoreGui
+
+--///patrick gui maker///--
+
+
+-- put your mainframe into the screengui that I have made (frame.Parent = gui) 
+
+local Topbar = Instance.new("Frame")
+Topbar.Size = UDim2.new(0.0, 461, 0.0, 22)
+Topbar.Position = UDim2.new(0.3, -78, 0.0, -13)
+Topbar.BackgroundColor3 = Color3.new(0, 0, 0)
+Topbar.BorderColor3 = Color3.new(0, 0, 0)
+Topbar.BorderSizePixel = 0
+Topbar.Active = true
+Topbar.BackgroundTransparency = 0 
+Topbar.Draggable = true
+Topbar.Parent = gui
+
+local White = Instance.new("Frame")
+White.Size = UDim2.new(0.9, 46, 0.9, 2)
+White.Position = UDim2.new(0.0, 0, 0.0, 0)
+White.BackgroundColor3 = Color3.new(1, 1, 1)
+White.BorderColor3 = Color3.new(0, 0, 0)
+White.BorderSizePixel = 0
+White.Active = false
+White.BackgroundTransparency = 0.8
+White.Draggable = true
+White.Parent = Topbar
+
+local Black = Instance.new("Frame")
+Black.Size = UDim2.new(0.9, 46, 0.9, 2)
+Black.Position = UDim2.new(0.0, 0, 0.0, 0)
+Black.BackgroundColor3 = Color3.new(0, 0, 0)
+Black.BorderColor3 = Color3.new(0, 0, 0)
+Black.BorderSizePixel = 0
+Black.Active = false
+Black.BackgroundTransparency = 0.9
+Black.Draggable = true
+Black.Parent = Topbar
+
+local Inf = Instance.new("TextLabel")
+Inf.Size = UDim2.new(0.9, 46, 0.9, 2)
+Inf.Position = UDim2.new(0.0, 0, 0.0, 0)
+Inf.BackgroundColor3 = Color3.new(0, 0, 0)
+Inf.BorderColor3 = Color3.new(0, 0, 0)
+Inf.BorderSizePixel = 0
+Inf.Text = "Infinite Yield [BETA]"
+Inf.BackgroundTransparency = 1
+Inf.TextColor3 = Color3.new(1, 1, 1)
+Inf.TextSize = 8
+Inf.Parent = Topbar
+
+local X = Instance.new("TextLabel")
+X.Size = UDim2.new(0.0, 19, 0.9, -2)
+X.Position = UDim2.new(0.9, 24, 0.0, 2)
+X.BackgroundColor3 = Color3.new(1, 0, 0)
+X.BorderColor3 = Color3.new(0, 0, 0)
+X.BorderSizePixel = 0
+X.Text = ""
+X.BackgroundTransparency = 0 
+X.TextColor3 = Color3.new(255, 255, 255)
+X.TextSize = 1
+X.Parent = Topbar
+
+local bla = Instance.new("TextButton")
+bla.Size = UDim2.new(0.9, 2, 0.9, 2)
+bla.Position = UDim2.new(0.0, 0, 0.0, 0)
+bla.BackgroundColor3 = Color3.new(0, 0, 0)
+bla.BorderColor3 = Color3.new(0, 0, 0)
+bla.BorderSizePixel = 0
+bla.Text = ""
+bla.BackgroundTransparency = 0.7
+bla.TextColor3 = Color3.new(255, 255, 255)
+bla.TextSize = 1
+bla.Parent = X
+
+local bal = Instance.new("Frame")
+bal.Size = UDim2.new(0.0, 19, 0.9, -2)
+bal.Position = UDim2.new(0.9, 3, 0.0, 2)
+bal.BackgroundColor3 = Color3.new(0, 0, 0)
+bal.BorderColor3 = Color3.new(0, 0, 0)
+bal.BorderSizePixel = 0
+bal.Active = false
+bal.BackgroundTransparency = 0 
+bal.Draggable = true
+bal.Parent = Topbar
+
+local mini = Instance.new("TextLabel")
+mini.Size = UDim2.new(0.9, 2, 0.9, 2)
+mini.Position = UDim2.new(0.0, 0, 0.0, 0)
+mini.BackgroundColor3 = Color3.new(1, 1, 1)
+mini.BorderColor3 = Color3.new(0, 0, 0)
+mini.BorderSizePixel = 0
+mini.Text = ""
+mini.BackgroundTransparency = 0.6
+mini.TextColor3 = Color3.new(255, 255, 255)
+mini.TextSize = 1
+mini.Parent = bal
+
+local Main = Instance.new("Frame")
+Main.Size = UDim2.new(0.9, 46, 0.0, 244)
+Main.Position = UDim2.new(0.0, 0, 0.9, 2)
+Main.BackgroundColor3 = Color3.new(0, 0, 0)
+Main.BorderColor3 = Color3.new(0, 0, 0)
+Main.BorderSizePixel = 0
+Main.Active = false
+Main.BackgroundTransparency = 0
+Main.Draggable = true
+Main.Parent = Topbar
+
+local whi = Instance.new("Frame")
+whi.Size = UDim2.new(0.9, 46, 0.9, 25)
+whi.Position = UDim2.new(0.0, 0, 0.0, 0)
+whi.BackgroundColor3 = Color3.new(1, 1, 1)
+whi.BorderColor3 = Color3.new(0, 0, 0)
+whi.BorderSizePixel = 0
+whi.Active = false
+whi.BackgroundTransparency = 0.8
+whi.Draggable = true
+whi.Parent = Main
+
+local blo = Instance.new("Frame")
+blo.Size = UDim2.new(0.9, 46, 0.9, 25)
+blo.Position = UDim2.new(0.0, 0, 0.0, 0)
+blo.BackgroundColor3 = Color3.new(0, 0, 0)
+blo.BorderColor3 = Color3.new(0, 0, 0)
+blo.BorderSizePixel = 0
+blo.Active = false
+blo.BackgroundTransparency = 0.9
+blo.Draggable = true
+blo.Parent = Main
+
+
+local aho = Instance.new("Frame")
+aho.Size = UDim2.new(0.2, 28, 0.9, 22)
+aho.Position = UDim2.new(0.7, 16, 0.0, 0)
+aho.BackgroundColor3 = Color3.new(0, 0, 0)
+aho.BorderColor3 = Color3.new(0, 0, 0)
+aho.BorderSizePixel = 0
+aho.Active = false
+aho.BackgroundTransparency = 0 
+aho.Draggable = true
+aho.Parent = Main
+
+local Pjl = Instance.new("Frame")
+Pjl.Size = UDim2.new(0.9, 12, 0.9, 25)
+Pjl.Position = UDim2.new(0.0, 0, 0.0, 0)
+Pjl.BackgroundColor3 = Color3.new(0.3, 0.3, 0.3, 0)
+Pjl.BorderColor3 = Color3.new(0, 0, 0)
+Pjl.BorderSizePixel = 0
+Pjl.Active = false
+Pjl.BackgroundTransparency = 0.5
+Pjl.Draggable = true
+Pjl.Parent = aho
+
+local Sea = Instance.new("Frame")
+Sea.Size = UDim2.new(0.6, 57, 0.0, 23)
+Sea.Position = UDim2.new(0.0, 3, 0.0, 0)
+Sea.BackgroundColor3 = Color3.new(0, 0, 0)
+Sea.BorderColor3 = Color3.new(0, 0, 0)
+Sea.BorderSizePixel = 0
+Sea.Active = true
+Sea.BackgroundTransparency = 0 
+Sea.Draggable = true
+Sea.Parent = Main
+
+local Sea1 = Instance.new("Frame")
+Sea1.Size = UDim2.new(0.9, 33, 0.9, 3)
+Sea1.Position = UDim2.new(0.0, 0, 0.0, 0)
+Sea1.BackgroundColor3 = Color3.new(0.3, 0.3, 0.3, 0)
+Sea1.BorderColor3 = Color3.new(0, 0, 0)
+Sea1.BorderSizePixel = 0
+Sea1.Active = false
+Sea1.BackgroundTransparency = 0.5
+Sea1.Draggable = true
+Sea1.Parent = Sea
+
+local Search = Instance.new("TextBox")
+Search.Size = UDim2.new(0.9, 4, 0.9, 2)
+Search.Position = UDim2.new(0.0, 29, 0.0, 0)
+Search.BackgroundColor3 = Color3.new(0, 0, 0)
+Search.BorderColor3 = Color3.new(0, 0, 0)
+Search.BorderSizePixel = 0
+Search.Text = "Search"
+Search.TextColor3 = Color3.new(255, 255, 255)
+Search.BackgroundTransparency = 1
+Search.Font = Enum.Font.Code
+Search.TextSize = 12
+Search.Parent = Sea
+Search.TextXAlignment = Enum.TextXAlignment.Left
+
+local ImageLabel = Instance.new("ImageLabel")
+ImageLabel.Size = UDim2.new(0.0, 21, 0.0, 20)
+ImageLabel.Position = UDim2.new(0.0, 3, 0.0, 3)
+ImageLabel.BackgroundColor3 = Color3.new(0, 0, 0)
+ImageLabel.ImageColor3 = Color3.new(1, 1, 1)
+ImageLabel.Image = "rbxassetid://169476802"
+ImageLabel.ImageTransparency = 0
+ImageLabel.Parent = Sea
+
+ImageLabel.BackgroundTransparency = 1
+
+local Co = Instance.new("Frame")
+Co.Size = UDim2.new(0.9, 4, 0.0, 23)
+Co.Position = UDim2.new(0.0, 4, 0.0, 4)
+Co.BackgroundColor3 = Color3.new(1, 1, 1)
+Co.BorderColor3 = Color3.new(0, 0, 0)
+Co.BorderSizePixel = 0
+Co.Active = false
+Co.BackgroundTransparency = 0.8
+Co.Draggable = true
+Co.Parent = aho
+
+local ikp = Instance.new("Frame")
+ikp.Size = UDim2.new(0.9, 9, 0.0, 21)
+ikp.Position = UDim2.new(0.0, 1, 0.0, 1)
+ikp.BackgroundColor3 = Color3.new(0, 0, 0)
+ikp.BorderColor3 = Color3.new(0, 0, 0)
+ikp.BorderSizePixel = 0
+ikp.Active = false
+ikp.BackgroundTransparency = 0 
+ikp.Draggable = true
+ikp.Parent = Co
+
+local ksp = Instance.new("Frame")
+ksp.Size = UDim2.new(0.9, 9, 0.0, 21)
+ksp.Position = UDim2.new(0.0, 1, 0.0, 1)
+ksp.BackgroundColor3 = Color3.new(1, 1, 1)
+ksp.BorderColor3 = Color3.new(0, 0, 0)
+ksp.BorderSizePixel = 0
+ksp.Active = false
+ksp.BackgroundTransparency = 0.8
+ksp.Draggable = true
+ksp.Parent = Co
+
+local Commads = Instance.new("TextLabel")
+Commads.Size = UDim2.new(0.9, 9, 0.0, 21)
+Commads.Position = UDim2.new(0.0, 1, 0.0, 1)
+Commads.BackgroundColor3 = Color3.new(0, 0, 0)
+Commads.BorderColor3 = Color3.new(0, 0, 0)
+Commads.BorderSizePixel = 0
+Commads.Text = "Commands"
+Commads.BackgroundTransparency = 0.9
+Commads.TextColor3 = Color3.new(255, 255, 255)
+Commads.TextSize = 8
+Commads.Parent = Co
+
+local Cu = Instance.new("Frame")
+Cu.Size = UDim2.new(0.5, 102, 0.5, 94)
+Cu.Position = UDim2.new(0.0, 4, 0.0, 25)
+Cu.BackgroundColor3 = Color3.new(0, 0, 0)
+Cu.BorderColor3 = Color3.new(0, 0, 0)
+Cu.BorderSizePixel = 0
+Cu.Active = false
+Cu.BackgroundTransparency = 0 
+Cu.Draggable = true
+Cu.Parent = Main
+
+local ci = Instance.new("Frame")
+ci.Size = UDim2.new(0.9, 33, 0.9, 22)
+ci.Position = UDim2.new(0.0, 0, 0.0, 0)
+ci.BackgroundColor3 = Color3.new(0.3, 0.3, 0.3, 0)
+ci.BorderColor3 = Color3.new(0, 0, 0)
+ci.BorderSizePixel = 0
+ci.Active = false
+ci.BackgroundTransparency = 0.5
+ci.Draggable = true
+ci.Parent = Cu
+
+local Scr = Instance.new("ScrollingFrame")
+Scr.Size = UDim2.new(0.5, 102, 0.5, 94)
+Scr.Position = UDim2.new(0.0, 4, 0.0, 25)
+Scr.BackgroundColor3 = Color3.new(0.3, 0.3, 0.3, 0)
+Scr.BorderColor3 = Color3.new(0, 0, 0)
+Scr.BorderSizePixel = 0
+Scr.Parent = Main
+Scr.CanvasSize = UDim2.new(0.0, 0, 7.0, 0)
+Scr.ScrollBarThickness = 8
+
+Scr.BackgroundTransparency = 1
+
+local Com1 = Instance.new("TextLabel")
+Com1.Size = UDim2.new(0.9, 0, 0.0, 19)
+Com1.Position = UDim2.new(0.0, 0, 0.0, 0)
+Com1.BackgroundColor3 = Color3.new(0, 0, 0)
+Com1.BorderColor3 = Color3.new(0, 0, 0)
+Com1.BorderSizePixel = 0
+Com1.Text = "cmds / commands"
+Com1.BackgroundTransparency = 1
+Com1.TextColor3 = Color3.new(255, 255, 255)
+Com1.TextSize = 11
+Com1.Parent = Scr
+Com1.TextXAlignment = Enum.TextXAlignment.Left
