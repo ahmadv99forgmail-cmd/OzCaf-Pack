@@ -1,0 +1,143 @@
+--Converted
+
+--By team secret 
+
+--pls don't leak and don't give to goodrc7
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "ss"
+gui.Parent = game.CoreGui
+
+local Main = Instance.new("Frame")
+Main.Size = UDim2.new(0.0, 431, 0.0, 236)
+Main.Position = UDim2.new(0.2, 35, 0.0, 5)
+Main.BackgroundColor3 = Color3.new(0.1, 0, 0.9, 0)
+Main.BorderColor3 = Color3.new(0.0, 0, 0.0, 0)
+Main.BorderSizePixel = 0
+Main.Active = true
+Main.BackgroundTransparency = 0 
+Main.Draggable = true
+Main.Parent = gui
+
+local Black = Instance.new("Frame")
+Black.Size = UDim2.new(0.9, 44, 0.9, 24)
+Black.Position = UDim2.new(0.0, 0, 0.0, 0)
+Black.BackgroundColor3 = Color3.new(0, 0, 0)
+Black.BorderColor3 = Color3.new(0, 0, 0)
+Black.BorderSizePixel = 0
+Black.Active = false
+Black.BackgroundTransparency = 0.3
+Black.Draggable = true
+Black.Parent = Main
+
+local Project = Instance.new("TextLabel")
+Project.Size = UDim2.new(0.2, 0, 0.1, 3)
+Project.Position = UDim2.new(0.0, 0, 0.0, 0)
+Project.BackgroundColor3 = Color3.new(0, 0, 0)
+Project.BorderColor3 = Color3.new(0, 0, 0)
+Project.BorderSizePixel = 0
+Project.Text = "PROJECT"
+Project.BackgroundTransparency = 1
+Project.TextColor3 = Color3.new(255, 255, 255)
+Project.Font = Enum.Font.BuilderSansExtraBold
+Project.TextSize = 17
+Project.Parent = Main
+
+local sonic = Instance.new("TextLabel")
+sonic.Size = UDim2.new(0.2, 0, 0.1, 2)
+sonic.Position = UDim2.new(0.3, -3, 0.0, 0)
+sonic.BackgroundColor3 = Color3.new(0, 0, 0)
+sonic.BorderColor3 = Color3.new(0, 0, 0)
+sonic.BorderSizePixel = 0
+sonic.Text = "SONICELIJAHMANIA BETA"
+sonic.BackgroundTransparency = 1
+sonic.TextColor3 = Color3.new(0, 1, 1)
+sonic.TextSize = 10
+sonic.Parent = Main
+
+local Scripts = Instance.new("TextLabel")
+Scripts.Size = UDim2.new(0.8, 70, 0.1, 6)
+Scripts.Position = UDim2.new(0.0, 9, 0.3, -20)
+Scripts.BackgroundColor3 = Color3.new(0.2, 0.6, 0.9, 0)
+Scripts.BorderColor3 = Color3.new(0, 0, 0)
+Scripts.BorderSizePixel = 0
+Scripts.Text = "SCRIPTS"
+Scripts.BackgroundTransparency = 0 
+Scripts.TextColor3 = Color3.new(255, 255, 255)
+Scripts.TextSize = 11
+Scripts.Parent = Main
+
+local HUB = Instance.new("TextLabel")
+HUB.Size = UDim2.new(0.8, 70, 0.1, 6)
+HUB.Position = UDim2.new(0.0, 9, 0.3, 17)
+HUB.BackgroundColor3 = Color3.new(0.2, 0.6, 0.9, 0)
+HUB.BorderColor3 = Color3.new(0, 0, 0)
+HUB.BorderSizePixel = 0
+HUB.Text = "HUBS"
+HUB.BackgroundTransparency = 0 
+HUB.TextColor3 = Color3.new(255, 255, 255)
+HUB.TextSize = 11
+HUB.Parent = Main
+
+local Log = Instance.new("TextLabel")
+Log.Size = UDim2.new(0.8, 70, 0.1, 6)
+Log.Position = UDim2.new(0.0, 9, 0.5, 7)
+Log.BackgroundColor3 = Color3.new(0.2, 0.6, 0.9, 0)
+Log.BorderColor3 = Color3.new(0, 0, 0)
+Log.BorderSizePixel = 0
+Log.Text = "CHANGELOG"
+Log.BackgroundTransparency = 0 
+Log.TextColor3 = Color3.new(255, 255, 255)
+Log.TextSize = 11
+Log.Parent = Main
+
+local mini = Instance.new("TextLabel")
+mini.Size = UDim2.new(0.0, 19, 0.1, 3)
+mini.Position = UDim2.new(0.9, 20, 0.0, 0)
+mini.BackgroundColor3 = Color3.new(0, 0, 0)
+mini.BorderColor3 = Color3.new(0, 0, 0)
+mini.BorderSizePixel = 0
+mini.Text = "-"
+mini.BackgroundTransparency = 1
+mini.TextColor3 = Color3.new(255, 255, 255)
+mini.TextSize = 11
+mini.Parent = Main
+
+local credits = Instance.new("TextLabel")
+credits.Size = UDim2.new(0.8, 70, 0.1, 6)
+credits.Position = UDim2.new(0.0, 9, 0.7, -4)
+credits.BackgroundColor3 = Color3.new(0.2, 0.6, 0.9, 0)
+credits.BorderColor3 = Color3.new(0, 0, 0)
+credits.BorderSizePixel = 0
+credits.Text = "CREDITS"
+credits.BackgroundTransparency = 0 
+credits.TextColor3 = Color3.new(255, 255, 255)
+credits.TextSize = 11
+credits.Parent = Main
+
+local down = Instance.new("TextLabel")
+down.Size = UDim2.new(0.5, 99, 0.2, -19)
+down.Position = UDim2.new(0.0, 90, 0.8, 26)
+down.BackgroundColor3 = Color3.new(0, 0, 0)
+down.BorderColor3 = Color3.new(0, 0, 0)
+down.BorderSizePixel = 0
+down.Text = "Made by HacksProfound#4864, Ui Made by Enable#6969 Costom Front From SonicEliiahmania"
+down.BackgroundTransparency = 1
+down.TextColor3 = Color3.new(255, 255, 255)
+down.TextSize = 8
+down.Parent = Main
+down.TextXAlignment = Enum.TextXAlignment.Left
+down.TextYAlignment = Enum.TextYAlignment.Top
+down.TextWrapped = true
+
+local R6andRe = Instance.new("TextLabel")
+R6andRe.Size = UDim2.new(0.1, 0, 0.1, -6)
+R6andRe.Position = UDim2.new(0.8, 39, 0.8, 32)
+R6andRe.BackgroundColor3 = Color3.new(0, 0, 0)
+R6andRe.BorderColor3 = Color3.new(0, 0, 0)
+R6andRe.BorderSizePixel = 0
+R6andRe.Text = "R6  RE"
+R6andRe.BackgroundTransparency = 1
+R6andRe.TextColor3 = Color3.new(255, 255, 255)
+R6andRe.TextSize = 9
+R6andRe.Parent = Main

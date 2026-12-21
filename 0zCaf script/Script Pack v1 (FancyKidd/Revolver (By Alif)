@@ -1,0 +1,123 @@
+-- By Alif
+
+local tool = Instance.new("Tool")
+tool.Name = "Revolver"
+tool.RequiresHandle = false
+tool.CanBeDropped = false
+
+tool.Equipped:Connect(function() print("Revolver equipped") end)
+
+local handle = Instance.new("Part")
+handle.Name = "Handle"
+handle.Size = Vector3.new(0.45, 1.18, 2.28)
+handle.CanCollide = false
+handle.Anchored = false
+handle.Parent = tool
+
+tool.Grip = handle.CFrame
+
+local mesh = Instance.new("SpecialMesh")
+mesh.Name = "Mesh"
+mesh.MeshId = "rbxassetid://97886770"
+mesh.TextureId = "rbxassetid://97886770"
+mesh.Scale = Vector3.new(1.8, 1.8, 1.8)
+mesh.Parent = handle
+
+local fireSound = Instance.new("Sound")
+fireSound.SoundId = "rbxassetid://10209803"
+fireSound.Parent = handle
+
+local reloadSound = Instance.new("Sound")
+reloadSound.SoundId = "rbxassetid://6336569579"
+reloadSound.Parent = handle
+
+local ammo = 8
+local reloading = false
+
+local function spawnEffect()
+	local effectPart = Instance.new("Part")
+	effectPart.Name = "bullets"
+	effectPart.Shape = Enum.PartType.Cylinder
+	effectPart.Size = Vector3.new(0.335, 0.156, 3.736)
+	effectPart.Color = Color3.fromRGB(255, 255, 0)
+	effectPart.Material = Enum.Material.Ground
+	effectPart.Anchored = false
+	effectPart.CastShadow = false
+	effectPart.Position = handle.Position + Vector3.new(0, handle.Size.Y/2 + effectPart.Size.Y/2, 0)
+	effectPart.Parent = workspace
+	delay(3, function()
+		effectPart:Destroy()
+	end)
+end
+
+local function createAttachmentEffect()
+	local attachment = Instance.new("Attachment")
+	attachment.Name = "attachment0"
+	attachment.Parent = handle
+
+	local decal = Instance.new("Decal")
+	decal.Texture = "rbxassetid://14152393574"
+	decal.Parent = attachment
+
+	local pointLight = Instance.new("PointLight")
+	pointLight.Color = Color3.fromRGB(255, 255, 0)
+	pointLight.Range = 12
+	pointLight.Parent = attachment
+
+	wait(0.2)
+	decal:Destroy()
+	pointLight:Destroy()
+end
+
+local function reload()
+	reloading = true
+	tool.Enabled = false
+	reloadSound:Play()
+	wait(3)
+	ammo = 8
+	tool.Enabled = true
+	reloading = false
+end
+
+local function handleShot(hit)
+	local targetPlayer = game.Players:GetPlayerFromCharacter(hit.Parent)
+	if targetPlayer and targetPlayer.Character then
+		local humanoid = hit.Parent:FindFirstChild("Humanoid")
+		if humanoid then
+			local damage = 40
+			-- Check if the shot hits the head
+			if hit.Name == "Head" then
+				damage = 0
+			end
+			humanoid:TakeDamage(damage)
+		end
+	end
+end
+
+tool.Activated:Connect(function()
+	if ammo > 0 and not reloading then
+		ammo = ammo - 1
+		fireSound:Play()
+		spawnEffect()
+		createAttachmentEffect()
+
+		-- Raycast to check where the shot hits
+		local ray = Ray.new(handle.Position, handle.CFrame.LookVector * 50)
+		local hit, position = workspace:FindPartOnRay(ray, tool.Parent)
+		if hit then
+			handleShot(hit)
+		end
+
+		if ammo == 0 then
+			reload()
+		end
+	end
+end)
+
+tool.Parent = game.Players.LocalPlayer.Backpack
+
+game:GetService("UserInputService").InputBegan:Connect(function(input)
+	if input.KeyCode == Enum.KeyCode.R and not reloading then
+		reload()
+	end
+end)

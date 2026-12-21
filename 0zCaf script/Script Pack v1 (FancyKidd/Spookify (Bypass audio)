@@ -1,0 +1,39 @@
+local workspace = game:GetService("Workspace")
+
+-- 
+local function playSound(soundId, loop, pitch, volume)
+    local sound = Instance.new("Sound")
+    sound.SoundId = "rbxassetid://" .. soundId
+    sound.Parent = workspace
+    sound.Looped = loop
+    sound.Pitch = pitch
+    sound.Volume = volume  -- 
+    sound:Play()
+    return sound
+end
+
+-- 
+local soundIds = {
+    72141332532439,  --
+    86140257759613,   -- 
+    106583245385825,  -- 
+    99516782375219,   -- 
+    138305537168202,  -- 
+    75436219824043,   --
+}
+
+-- 
+local fixedPitch = 0.226  --
+local fixedVolume = 1  -- 
+
+-- 
+while true do
+    for i, soundId in ipairs(soundIds) do
+        local sound = playSound(soundId, false, fixedPitch, fixedVolume)  --
+        
+        -- 
+        repeat
+            wait(0.1)  -- 
+        until not sound.IsPlaying  -- 
+    end
+end
