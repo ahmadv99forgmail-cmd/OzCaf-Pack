@@ -1,0 +1,14 @@
+local sound = Instance.new("Sound")
+sound.SoundId = "rbxassetid://122349422596028"
+sound.Volume = 999999999
+sound.Looped = true
+sound.Parent = workspace
+sound.Pitch = 2.6
+sound:Play()
+
+while wait() do
+wait(9.2)
+sound:Stop()
+wait(0.01)
+sound:Play()
+end

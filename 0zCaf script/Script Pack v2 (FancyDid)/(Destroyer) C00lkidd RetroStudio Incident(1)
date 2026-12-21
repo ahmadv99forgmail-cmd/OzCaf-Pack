@@ -1,0 +1,34 @@
+local s = Instance.new("Sky")
+s.Name = "SKY"
+s.SkyboxBk = "http://www.roblox.com/asset/?id=158118263"
+s.SkyboxDn = "http://www.roblox.com/asset/?id=158118263"
+s.SkyboxFt = "http://www.roblox.com/asset/?id=158118263"
+s.SkyboxLf = "http://www.roblox.com/asset/?id=158118263"
+s.SkyboxRt = "http://www.roblox.com/asset/?id=158118263"
+s.SkyboxUp = "http://www.roblox.com/asset/?id=158118263"
+s.Parent = game.Lighting
+
+local c00lkidd1 = Instance.new("Sound", game.SoundService)
+
+c00lkidd1.SoundId = "rbxassetid://90618601706914"
+
+c00lkidd1.Volume = 30
+
+c00lkidd1.PlaybackSpeed = 1
+
+c00lkidd1.Pitch = 0.51
+
+-- FunciÃ³n para encadenar los sonidos y hacer loop
+local sounds = {c00lkidd1}
+
+for i = 1, #sounds do
+    local nextIndex = i + 1
+    if nextIndex > #sounds then
+        nextIndex = 1 -- loop al primero despuÃ©s del Ãºltimo
+    end
+    sounds[i].Ended:Connect(function()
+        sounds[nextIndex]:Play()
+    end)
+end
+
+c00lkidd1:Play()

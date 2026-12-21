@@ -1,0 +1,17 @@
+local SoundService = game:GetService("SoundService")
+
+local bloxiana = Instance.new("Sound")
+bloxiana.Name = "Bloxiana"
+bloxiana.SoundId = "rbxassetid://89001663796426"
+bloxiana.Volume = 5
+bloxiana.PlaybackSpeed = 0.281
+bloxiana.Looped = true
+bloxiana.Parent = workspace
+
+for i = 1, 3 do
+    local distortion = Instance.new("DistortionSoundEffect")
+    distortion.Level = 0.95
+    distortion.Parent = bloxiana
+end
+
+bloxiana:Play()

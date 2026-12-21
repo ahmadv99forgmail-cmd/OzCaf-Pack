@@ -1,0 +1,42 @@
+local sounds = {}
+for i = 1, 5 do
+    local sound = Instance.new("Sound", game.SoundService)
+    for _ = 1, 3 do
+        Instance.new("DistortionSoundEffect", sound)
+    end
+    sounds[i] = sound
+end
+
+sounds[1].SoundId = "rbxassetid://79788632076386"
+sounds[2].SoundId = "rbxassetid://107660749733264"
+sounds[3].SoundId = "rbxassetid://98802358376046"
+sounds[4].SoundId = "rbxassetid://89302871319708"
+sounds[5].SoundId = "rbxassetid://130995785939526"
+
+for _, sound in ipairs(sounds) do
+    sound.Volume = 4
+    sound.PlaybackSpeed = 0.25
+end
+
+local currentSoundIndex = 1
+
+local function playNextSound()
+    if sounds[currentSoundIndex] then
+        sounds[currentSoundIndex]:Play()
+        currentSoundIndex = currentSoundIndex + 1
+        if currentSoundIndex > #sounds then
+            currentSoundIndex = 1
+        end
+    end
+end
+
+for i = 1, #sounds - 1 do
+    sounds[i].Ended:Connect(playNextSound)
+end
+
+sounds[#sounds].Ended:Connect(function()
+    currentSoundIndex = 1
+    playNextSound()
+end)
+
+playNextSound()

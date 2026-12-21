@@ -1,0 +1,7 @@
+Spooky = Instance.new("Sound", game.Workspace)
+Spooky.Name = "Spooky"
+Spooky.SoundId = "rbxassetid://123744226884947"
+Spooky.Volume = 5
+Spooky.Looped = true
+Spooky.Pitch = 1.00
+Spooky:Play()

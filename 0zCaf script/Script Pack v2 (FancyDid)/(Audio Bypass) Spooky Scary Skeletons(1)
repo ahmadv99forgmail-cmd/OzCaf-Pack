@@ -1,0 +1,16 @@
+local DistortionLevel = 0.200
+
+local c00lkidd1 = Instance.new("Sound", game.SoundService)
+
+local d1 = Instance.new("DistortionSoundEffect", c00lkidd1)
+d1.Level = DistortionLevel
+
+c00lkidd1.SoundId = "rbxassetid://71956674693421"
+
+c00lkidd1.Volume = 1
+
+c00lkidd1.PlaybackSpeed = 1.1
+
+c00lkidd1.Looped = true
+
+c00lkidd1:Play()

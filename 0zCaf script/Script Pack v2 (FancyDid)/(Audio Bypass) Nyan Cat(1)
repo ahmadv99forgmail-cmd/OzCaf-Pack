@@ -1,0 +1,9 @@
+-- Nyan >:D
+local Nyan = Instance.new("Sound")
+Nyan.Parent = game.workspace
+Nyan.SoundId = "rbxassetid://103141168562348"
+Nyan.Volume = 10
+Nyan.Pitch = 0.3
+Nyan.Name = "Nyan>_<"
+Nyan.Looped = true
+Nyan:Play()

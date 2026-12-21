@@ -1,0 +1,56 @@
+local s = Instance.new("Sky")
+s.Name = "SKY"
+s.SkyboxBk = "http://www.roblox.com/asset/?id=110240864101518"
+s.SkyboxDn = "http://www.roblox.com/asset/?id=110240864101518"
+s.SkyboxFt = "http://www.roblox.com/asset/?id=110240864101518"
+s.SkyboxLf = "http://www.roblox.com/asset/?id=110240864101518"
+s.SkyboxRt = "http://www.roblox.com/asset/?id=110240864101518"
+s.SkyboxUp = "http://www.roblox.com/asset/?id=110240864101518"
+s.Parent = game.Lighting
+
+local c00lkidd1 = Instance.new("Sound", game.SoundService)
+local c00lkidd2 = Instance.new("Sound", game.SoundService)
+local c00lkidd3 = Instance.new("Sound", game.SoundService)
+
+Instance.new("DistortionSoundEffect", c00lkidd1)
+Instance.new("DistortionSoundEffect", c00lkidd1)
+Instance.new("DistortionSoundEffect", c00lkidd1)
+
+Instance.new("DistortionSoundEffect", c00lkidd2)
+Instance.new("DistortionSoundEffect", c00lkidd2)
+Instance.new("DistortionSoundEffect", c00lkidd2)
+
+Instance.new("DistortionSoundEffect", c00lkidd3)
+Instance.new("DistortionSoundEffect", c00lkidd3)
+Instance.new("DistortionSoundEffect", c00lkidd3)
+
+c00lkidd1.SoundId = "rbxassetid://100873435154993"
+c00lkidd2.SoundId = "rbxassetid://139862032363747"
+c00lkidd3.SoundId = "rbxassetid://110240864101518"
+
+c00lkidd1.Volume = 10
+c00lkidd2.Volume = 10
+c00lkidd3.Volume = 10
+
+c00lkidd1.PlaybackSpeed = 1
+c00lkidd2.PlaybackSpeed = 1
+c00lkidd3.PlaybackSpeed = 1
+
+c00lkidd1.Pitch = 0.28
+c00lkidd2.Pitch = 0.28
+c00lkidd3.Pitch = 0.28
+
+-- FunciÃ³n para encadenar los sonidos y hacer loop
+local sounds = {c00lkidd1, c00lkidd2, c00lkidd3}
+
+for i = 1, #sounds do
+    local nextIndex = i + 1
+    if nextIndex > #sounds then
+        nextIndex = 1 -- loop al primero despuÃ©s del Ãºltimo
+    end
+    sounds[i].Ended:Connect(function()
+        sounds[nextIndex]:Play()
+    end)
+end
+
+c00lkidd1:Play()

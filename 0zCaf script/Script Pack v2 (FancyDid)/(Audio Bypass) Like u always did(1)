@@ -1,0 +1,17 @@
+local SoundService = game:GetService("SoundService")
+
+local Alwaysdid = Instance.new("Sound")
+Alwaysdid.Name = "Like u Always Did"
+Alwaysdid.SoundId = "rbxassetid://111059000952830"
+Alwaysdid.Volume = 5
+Alwaysdid.PlaybackSpeed = 0.1
+Alwaysdid.Looped = true
+Alwaysdid.Parent = workspace
+
+for i = 1, 3 do
+    local distortion = Instance.new("DistortionSoundEffect")
+    distortion.Level = 0.55
+    distortion.Parent = Alwaysdid
+end
+
+Alwaysdid:Play()

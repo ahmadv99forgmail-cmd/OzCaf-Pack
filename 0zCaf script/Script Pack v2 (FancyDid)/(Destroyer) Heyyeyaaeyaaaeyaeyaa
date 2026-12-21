@@ -1,0 +1,56 @@
+-- Made By SadRC7
+local DistortionLevel = 1
+local SoundService = game:GetService("SoundService")
+
+local soundIds = {
+	"rbxassetid://115071890756069",
+	"rbxassetid://76836453796187",
+	"rbxassetid://104015836286035",
+}
+
+local heyyeyaaeyaaaeyaeyaa = {}
+
+for i = 1, 3 do
+	local s = Instance.new("Sound", SoundService)
+	s.SoundId = soundIds[i]
+	s.Volume = 100
+	s.PlaybackSpeed = 0.2
+	local d = Instance.new("DistortionSoundEffect", s)
+	d.Level = DistortionLevel
+	heyyeyaaeyaaaeyaeyaa[i] = s
+end
+
+for i = 1, #heyyeyaaeyaaaeyaeyaa do
+	local nextSound = heyyeyaaeyaaaeyaeyaa[i % #heyyeyaaeyaaaeyaeyaa + 1]
+	heyyeyaaeyaaaeyaeyaa[i].Ended:Connect(function()
+		nextSound:Play()
+	end)
+end
+
+heyyeyaaeyaaaeyaeyaa[1]:Play()
+wait()
+local s = Instance.new("Sky")
+s.Parent = game.Lighting
+s.Name = "awesome skybox"
+
+local ids = {
+	131113891981699,
+	133474339417575,
+	129044968087720,
+	87352374628441,
+	105575536041791,
+	73598238943236
+}
+
+while true do
+	for _, id in ipairs(ids) do
+		s.SkyboxBk = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxDn = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxFt = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxLf = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxRt = "http://www.roblox.com/asset/?id=" .. id
+		s.SkyboxUp = "http://www.roblox.com/asset/?id=" .. id
+		wait(0.1)
+	end
+end
+
