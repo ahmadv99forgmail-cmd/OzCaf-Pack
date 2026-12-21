@@ -1,0 +1,219 @@
+getfenv().rs = game:GetService'ReplicatedStorage'
+getfenv().rq = rs:WaitForChild'HDAdminHDClient'.Signals.RequestCommandSilent
+getfenv().plr = game:GetService'Players'.LocalPlayer
+gb = plr.Backpack:FindFirstChild'SuperFlyGoldBoombox'
+if not gb then rq:InvokeServer';gear me 212641536'
+gb = plr.Backpack:WaitForChild('SuperFlyGoldBoombox', 1)
+end
+wait(1.1)
+spawn(function() rq:InvokeServer';btools me' end) wait(0.5)
+chr = plr.Character
+hum = chr['Humanoid']
+hed = chr['Head']        tool=nil
+chr.Animate.Disabled = false
+for i,v in plr:GetDescendants() do
+if v.Name == "SyncAPI" then
+tool = v.Parent
+end
+end
+for i,v in rs:GetDescendants() do
+if v.Name == "SyncAPI" then
+tool = v.Parent
+end
+end
+remote = tool.SyncAPI.ServerEndpoint
+function _(args) remote:InvokeServer(unpack(args)) end
+function SetCollision(v0,v1) local v2={[1]="SyncCollision",[2]={[1]={Part=v0,CanCollide=v1}}};_(v2);end function SetAnchor(v3,v4) local v5={[1]="SyncAnchor",[2]={[1]={Part=v4,Anchored=v3}}};_(v5);end function CreatePart(v6,v7) local v8={[1]="CreatePart",[2]="Normal",[3]=v6,[4]=v7};_(v8);end function DestroyPart(v9) local v10={[1]="Remove",[2]={[1]=v9}};_(v10);end function MovePart(v11,v12) local v13={[1]="SyncMove",[2]={[1]={Part=v11,CFrame=v12}}};_(v13);end function smoothMove(v14,v15) tweenInfo=TweenInfo.new(0.5,Enum.EasingStyle.Linear);local v16=game:GetService("TweenService"):Create(v14,tweenInfo,{CFrame=v15});v16:Play();v16.Completed:Connect(function() local v99={[1]="SyncMove",[2]={[1]={Part=v14,CFrame=v15}}};_(v99);end);end function Resize(v17,v18,v19) local v20={[1]="SyncResize",[2]={[1]={Part=v17,CFrame=v19,Size=v18}}};_(v20);end function AddMesh(v21) local v22={[1]="CreateMeshes",[2]={[1]={Part=v21}}};_(v22);end function reflect(v23,v24) local v25={[1]="SyncMaterial",[2]={[1]={Part=v23,Reflectance=v24}}};_(v25);end function SetMesh(v26,v27,v28) local v29={[1]="SyncMesh",[2]={[1]={Part=v26,MeshId="rbxassetid://"   .. v27 ,Offset=v28}}};_(v29);end function SetTexture(v30,v31) local v32={[1]="SyncMesh",[2]={[1]={Part=v30,TextureId="rbxassetid://"   .. v31 }}};_(v32);end function breakWelds(v33) local v34={};for v100,v101 in ipairs(v33:GetDescendants()) do if (v101:IsA("WeldConstraint") or v101:IsA("Weld") or v101:IsA("Motor6D")) then table.insert(v34,v101);end end if ( #v34==0) then return false;end local v35={"RemoveWelds",v34};_(v35);return true;end function SetName(v36,v37) local v38={[1]="SetName",[2]={[1]=v36},[3]=v37};_(v38);end function MeshResize(v39,v40) local v41={[1]="SyncMesh",[2]={[1]={Part=v39,Scale=v40}}};_(v41);end function Weld(v42,v43,v44) local v45={[1]="CreateWelds",[2]={[1]=v42,[2]=v43},[3]=v44};_(v45);end function SetLocked(v46,v47) local v48={[1]="SetLocked",[2]={[1]=v46},[3]=v47};_(v48);end function SetTrans(v49,v50) local v51={[1]="SyncMaterial",[2]={[1]={Part=v49,Transparency=v50}}};_(v51);end function SetM3sh(v52,v53) local v54={[1]="SyncMesh",[2]={[1]={Part=v52,MeshId=v53}}};_(v54);end function SetTexture(v55,v56) local v57={[1]="SyncMesh",[2]={[1]={Part=v55,TextureId="rbxassetid://"   .. v56 }}};_(v57);end function SetT3xture(v58,v59) local v60={[1]="SyncMesh",[2]={[1]={Part=v58,TextureId=v59}}};_(v60);end function ClonePart(v61,v62) local v63={[1]="Clone",[2]={[1]=v61},[3]=v62};return remote:InvokeServer(unpack(v63));end function sound(v64,v65,v66) a=gb;r=a.Handle;a.Parent=chr;spawn(function() SetTrans(r,1);end);local v70={"Activate",vector.create(0,0,0)};a:WaitForChild("Remote"):FireServer(unpack(v70));wait(0.7);local v70={"PlaySong",v64};a:WaitForChild("Remote"):FireServer(unpack(v70));ClonePart(r,v65);wait(0.3);a.Parent=plr.Backpack;w=v65.Handle;spawn(function() SetAnchor(true,w);end);spawn(function() SetTrans(w,1);end);spawn(function() Resize(w,Vector3.new(),v65.CFrame);end);spawn(function() SetName(w,v66);end);spawn(function() Weld(w,v65,v65);end);wait(0.2);task.spawn(function() SetAnchor(false,w);end);local v73=w.Sound;end function mate(v74,v75) local v76={[1]="SyncMaterial",[2]={[1]={Part=v74,Material=v75}}};_(v76);end function CreateSpotlight(v77) local v78={[1]="CreateLights",[2]={[1]={Part=v77,LightType="SpotLight"}}};_(v78);end function SyncLighting(v79,v80) local v81={[1]="SyncLighting",[2]={[1]={Part=v79,LightType="SpotLight",Brightness=v80}}};_(v81);end function Color(v82,v83) local v84={[1]="SyncColor",[2]={[1]={Part=v82,Color=v83,UnionColoring=false}}};_(v84);end function SpawnDecal(v85,v86) local v87={[1]="CreateTextures",[2]={[1]={Part=v85,Face=v86,TextureType="Decal"}}};_(v87);end function AddDecal(v88,v89,v90) local v91={[1]="SyncTexture",[2]={[1]={Part=v88,Face=v90,TextureType="Decal",Texture="rbxasset://"   .. v89 }}};_(v91);end function AddD3cal(v92,v93,v94) local v95={[1]="SyncTexture",[2]={[1]={Part=v92,Face=v94,TextureType="Decal",Texture=v93}}};_(v95);end function light(v96) local v97={"CreateLights",{{Part=v96,LightType="PointLight"}}};_(v97);local v98={"SyncLighting",{{Part=v96,LightType="PointLight",Color=Color3.fromRGB(155,0,255),Range=10,Brightness=7}}};_(v98);end
+for i,v in chr:GetDescendants() do
+if v:IsA("BasePart") then
+task.defer(function()
+SetTrans(v,1)
+end)
+end
+end
+for i,v in chr:GetDescendants() do
+if v:IsA("Decal") then
+task.defer(function()
+DestroyPart(v)
+end)
+end
+end
+for i,v in chr:GetDescendants() do
+if v:IsA("BasePart") then
+v.Anchored=true
+end
+end
+--sound(1080752200,chr.HumanoidRootPart,"Static")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/franserelse-dotcom/GavindR-gui/refs/heads/main/Nah"))()
+cf=CFrame.new()
+local larm = chr["Left Arm"]
+local rarm = chr["Right Arm"]
+local lleg = chr["Left Leg"]
+local rleg = chr["Right Leg"]
+local trs= chr.Torso
+local hd = chr.Head
+nlarm = remote:InvokeServer("CreatePart","Normal",cf,chr)
+nrarm = remote:InvokeServer("CreatePart","Normal",cf,chr)
+nlleg = remote:InvokeServer("CreatePart","Normal",cf,chr)
+nrleg = remote:InvokeServer("CreatePart","Normal",cf,chr)
+ntrs = remote:InvokeServer("CreatePart","Normal",cf,chr)
+nhd = remote:InvokeServer("CreatePart","Normal",cf,chr)
+task.defer(function()
+Resize(nlarm, larm.Size, larm.CFrame)
+end)
+task.defer(function()
+Resize(nrarm, rarm.Size, rarm.CFrame)
+end)
+task.defer(function()
+Resize(nlleg, lleg.Size, lleg.CFrame)
+end)
+task.defer(function()
+Resize(nrleg, rleg.Size, rleg.CFrame)
+end)
+task.defer(function()
+Resize(ntrs, trs.Size, trs.CFrame)
+end)
+task.defer(function()
+Resize(nhd, hd.Size, hd.CFrame)
+end)
+task.defer(function()
+Color(nlarm, larm.Color)
+end)
+task.defer(function()
+Color(nrarm, rarm.Color)
+end)
+task.defer(function()
+Color(nlleg, lleg.Color)
+end)
+task.defer(function()
+Color(nrleg, rleg.Color)
+end)
+task.defer(function()
+Color(ntrs, trs.Color)
+end)
+task.defer(function()
+Color(nhd, hd.Color)
+end)
+task.defer(function()
+SetCollision(nlarm, false)
+end)
+task.defer(function()
+SetCollision(nrarm, false)
+end)
+task.defer(function()
+SetCollision(nlleg, false)
+end)
+task.defer(function()
+SetCollision(nrleg, false)
+end)
+task.defer(function()
+SetCollision(ntrs, false)
+end)
+task.defer(function()
+SetCollision(nhd, false)
+end)
+task.defer(function()
+SetCollision(Neon, false)
+end)
+task.defer(function()
+SetCollision(Scythe1, false)
+end)
+task.defer(function()
+AddMesh(nhd)
+end)
+task.defer(function()
+MeshResize(nhd, Vector3.new(1.25,1.25,1.25))
+end)
+if hd:FindFirstChildOfClass'SpecialMesh' then
+if hd:FindFirstChildOfClass'SpecialMesh'.MeshType == Enum.MeshType.FileMesh then
+mesh=hd:FindFirstChildOfClass'SpecialMesh'
+task.defer(function() SetM3sh(nhd,mesh.MeshId) end)
+task.defer(function()
+MeshResize(nhd,mesh.Scale)
+end)
+end
+end
+task.defer(function()
+SpawnDecal(nhd,Enum.NormalId.Front)
+end)
+if hd:FindFirstChildOfClass("Decal") then
+local face = hd:FindFirstChildOfClass("Decal")
+if face.Texture ~= "rbxasset://textures/face.png" then
+task.defer(function() AddD3cal(nhd, face.Texture, Enum.NormalId.Front) end)
+else
+task.defer(function()
+AddDecal(nhd, "textures/face.png", Enum.NormalId.Front)
+end)
+end
+end
+local accs = {}
+for i,v in chr:GetDescendants() do
+if v:IsA("Accessory") then
+if v:FindFirstChild("Handle") then
+local orig = v.Handle:FindFirstChildOfClass("SpecialMesh")
+local acc = remote:InvokeServer("CreatePart","Normal",cf,chr)
+task.defer(function() AddMesh(acc) end)
+task.defer(function() SetM3sh(acc,orig.MeshId) end)
+task.defer(function() SetCollision(acc,false) end)
+task.defer(function() SetT3xture(acc,orig.TextureId) end)
+task.defer(function() MeshResize(acc,orig.Scale) end)
+table.insert(accs, {acc = v,part = acc,lcf =v.Handle.CFrame})
+end 
+end
+end
+task.defer(function()
+AddMesh(nlarm)
+end)
+task.defer(function()
+SetMesh(nlarm,"127739625807358")
+end)
+task.defer(function()
+AddMesh(nrarm)
+end)
+task.defer(function()
+SetMesh(nrarm,"127739625807358")
+end)
+task.defer(function()
+AddMesh(ntrs)
+end)
+task.defer(function()
+SetMesh(ntrs,"2027989253")
+end)
+task.defer(function()
+AddMesh(nlleg)
+end)
+task.defer(function()
+SetMesh(nlleg,"127739625807358")
+end)
+task.defer(function()
+AddMesh(nrleg)
+end)
+task.defer(function()
+SetMesh(nrleg,"127739625807358")
+end)
+game:GetService'RunService'.Heartbeat:connect(function(fps)
+local smoothFactor = math.clamp(fps * 120, 0, 1)
+hd1 = hd.CFrame:Lerp(hd.CFrame, smoothFactor)
+trs1 = trs.CFrame:Lerp(trs.CFrame, smoothFactor)
+larm1 = larm.CFrame:Lerp(larm.CFrame, smoothFactor)
+rarm1 = rarm.CFrame:Lerp(rarm.CFrame, smoothFactor)
+lleg1 = lleg.CFrame:Lerp(lleg.CFrame, smoothFactor)
+rleg1 = rleg.CFrame:Lerp(rleg.CFrame, smoothFactor)
+task.defer(function() MovePart(nhd,hd1) end)
+task.defer(function() MovePart(ntrs,trs1) end)
+task.defer(function() MovePart(nlarm,larm1) end)
+task.defer(function() MovePart(nrarm,rarm1) end)
+task.defer(function() MovePart(nlleg,lleg1) end)
+task.defer(function() MovePart(nrleg,rleg1) end)
+for _, data in pairs(accs) do
+local tcf = data.acc.Handle.CFrame
+data.lcf = data.lcf:Lerp(tcf, 1)
+task.defer(function() MovePart(data.part, data.lcf) end)
+end
+end)
+task.wait()
+for i,v in chr:GetDescendants() do
+if v:IsA("BasePart") then
+v.Anchored = false
+    end
+end

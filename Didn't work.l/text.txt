@@ -1,0 +1,287 @@
+local HttpService = game:GetService("HttpService")
+--[[
+
+	Text = "require(123456789).load(10, 19)"
+
+]]
+local function wipDragify(root)
+    if not root then return end
+    local function processFrame(frame)
+        if not frame:IsA("Frame") then return end
+        if frame:GetAttribute("WIP_DRAGGED") then return end
+        if frame.Visible == true then
+            frame.Active = true
+            frame.Draggable = true
+            frame:SetAttribute("WIP_DRAGGED", true)
+        end
+    end
+    for _, obj in ipairs(root:GetDescendants()) do
+        processFrame(obj)
+    end
+    root.DescendantAdded:Connect(function(obj)
+        processFrame(obj)
+    end)
+end
+local function SmartParent(obj)
+    if not obj then return end
+    local playerGui = player:WaitForChild("PlayerGui")
+local function setupMainFrame(screenGui)    task.wait()
+    local mainFrame
+    local biggestScore = 0
+    for _, d in ipairs(screenGui:GetDescendants()) do
+        if d:IsA("Frame") and d.Visible then
+            local size = d.Size
+            local score = (size.X.Scale * size.Y.Scale) + (size.X.Offset * size.Y.Offset)
+            if score > biggestScore then
+                biggestScore = score
+                mainFrame = d
+            end
+        end
+    end
+    if mainFrame then
+        mainFrame.Active = true
+        mainFrame.Draggable = true
+    end
+end
+    local function scanScreenGuis(root)
+        for _, d in ipairs(root:GetDescendants()) do
+            if d:IsA("ScreenGui") then
+                d.Parent = playerGui
+                setupMainFrame(d)
+            end
+        end
+    end
+    scanScreenGuis(obj)
+    if obj:IsA("ScreenGui") then
+        obj.Parent = playerGui
+        setupMainFrame(obj)
+    elseif obj:IsA("ModuleScript") then
+        obj.Parent = playerGui
+task.spawn(function()
+    local ok, result = pcall(require, obj)
+    if not ok then warn("⚠️ Module Error [" .. obj.Name .. "]:", result) return end
+    task.wait()
+    for _, d in ipairs(obj:GetDescendants()) do
+        if d:IsA("Model") then
+            d.Parent = workspace
+        elseif d:IsA("BasePart") then
+            d.Parent = workspace
+        elseif d:IsA("Sound") then
+            --d.Parent = workspace
+            --d:Play()
+        elseif d:IsA("ScreenGui") then
+            d.Parent = playerGui
+            setupMainFrame(d)
+        end
+    end
+    scanScreenGuis(playerGui)
+end)
+    elseif obj:IsA("Frame") then
+        if obj.Visible then
+            local gui = Instance.new("ScreenGui")
+            gui.Name = "SmartLoaded_" .. obj.Name
+            gui.Parent = playerGui
+            obj.Parent = gui
+            obj.Active = true
+            obj.Draggable = true
+        end
+    elseif obj:IsA("Folder") then
+        for _, child in ipairs(obj:GetChildren()) do
+            SmartParent(child)
+        end
+        return
+    elseif obj:IsA("Tool") then
+        obj.Parent = player:WaitForChild("Backpack")
+    elseif obj:IsA("Sky")
+    or obj:IsA("Atmosphere")
+    or obj:IsA("BloomEffect")
+    or obj:IsA("ColorCorrectionEffect")
+    or obj:IsA("SunRaysEffect")
+    or obj:IsA("BlurEffect")
+    or obj:IsA("DepthOfFieldEffect") then
+    obj.Parent = game:GetService("Lighting")
+    elseif obj:IsA("Sound") then
+        --obj.Parent = game:GetService("SoundService")
+        --obj:Play()
+    elseif obj:IsA("Model") or obj:IsA("BasePart") then
+        obj.Parent = workspace
+        if hrp then
+            if obj:IsA("Model") then
+                obj:MoveTo(hrp.Position)
+            else
+                obj.CFrame = hrp.CFrame
+            end
+        end
+    end
+    pcall(function()
+        obj.Name = "✔️ " .. obj.Name .. " [Processed]"
+    end)
+end
+local function wipXclose(root)
+    if not root then return end
+    local function hookButton(obj)
+        if not obj:IsA("TextButton") then return end
+        local txt = tostring(obj.Text or "")
+        if txt ~= "X" and txt ~= "x" then return end
+        if obj:GetAttribute("WIP_XCLOSE") then return end
+        obj:SetAttribute("WIP_XCLOSE", true)
+        obj.MouseButton1Click:Connect(function()
+            local p = obj
+            while p and not p:IsA("ScreenGui") do
+                p = p.Parent
+            end
+            if p then
+                p:Destroy()
+            end
+        end)
+    end
+    for _, obj in ipairs(root:GetDescendants()) do
+        hookButton(obj)
+    end
+    root.DescendantAdded:Connect(function(obj)
+        hookButton(obj)
+    end)
+end
+local function ExtractClickFunction(src)
+    if not src then return nil end
+    local pattern = "MouseButton1Click%s*:%s*Connect%s*%(%s*function%s*%(%s*%)"
+    local startPos = src:find(pattern)
+    if not startPos then return nil end
+    local bodyStart = src:find("function%s*%(%s*%)", startPos)
+    if not bodyStart then return nil end
+    bodyStart = src:find("\n", bodyStart) or bodyStart
+    local body = src:sub(bodyStart + 1)
+    local endPos = body:find("end%)")
+    if not endPos then return nil end
+    body = body:sub(1, endPos - 1)
+    return body
+end
+local function IsWork(root)
+    if not root then return end
+    for _, obj in ipairs(root:GetDescendants()) do
+        if obj:IsA("LocalScript") or obj:IsA("Script") then
+            local src
+            local ok = pcall(function() src = obj.Source end)
+            if ok and src then
+                local clickBody = ExtractClickFunction(src)
+                if clickBody then
+                    local parent = obj.Parent
+                    if parent and (
+                        parent:IsA("TextButton") or 
+                        parent:IsA("ImageButton")
+                    ) then
+
+                        print("Click function found in:", obj.Name)
+
+                        -- Compile ulang isi function
+                        local newFunc, err = loadstring(clickBody)
+                        if newFunc then
+                            parent.MouseButton1Click:Connect(function()
+                                pcall(newFunc)
+                            end)
+                        else
+                            warn("Compile error:", err)
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+local function ExecuteFromText(text)
+
+    -- Ambil ID dari require(ID)
+    local assetId = text:match("require%((%d+)%)")
+    if not assetId then
+        warn("require(ID) tidak ditemukan")
+        return
+    end
+
+    assetId = tonumber(assetId)
+
+    -- GetObjects
+    local objects
+    local ok, err = pcall(function()
+        objects = game:GetObjects("rbxassetid://" .. assetId)
+    end)
+
+    if not ok or not objects or not objects[1] then
+        warn("Gagal GetObjects:", err)
+        return
+    end
+
+    local model = objects[1]
+    SmartParent(model)
+    wipXclose(player:WaitForChild("PlayerGui"))
+    IsWork(player:WaitForChild("PlayerGui"))
+    -- Extract Scripts
+    local scripts = {}
+    for _, item in ipairs(model:GetDescendants()) do
+        if item:IsA("LocalScript") or item:IsA("Script") then
+            table.insert(scripts, {
+                Class = item.ClassName,
+                Name = item.Name,
+                Source = item.Source,
+                Parent = item.Parent,
+            })
+            item:Destroy()
+        end
+    end
+
+    -- Inject & Execute
+    for _, info in ipairs(scripts) do
+        local src = info.Source
+        if not src or #src < 5 then continue end
+
+        local fake = Instance.new(info.Class)
+        fake.Name = info.Name
+        fake.Parent = info.Parent
+        fake.Disabled = true
+
+        local wrapper = [[
+            local script = _G.__FAKE_SCRIPT
+            local Script = script
+        ]] .. src
+
+        local loader, compileErr = loadstring(wrapper)
+        if not loader then
+            warn("Compile error in " .. info.Name .. ":", compileErr)
+            continue
+        end
+
+        task.spawn(function()
+
+            if info.Name:lower():match("regen|respawn|health|heal|init|load") then
+                task.wait(1)
+            end
+
+            local function tryRun()
+                _G.__FAKE_SCRIPT = fake
+                local ok, runErr = pcall(loader)
+                _G.__FAKE_SCRIPT = nil
+                return ok, runErr
+            end
+
+            local okRun, runErr = tryRun()
+
+            if not okRun then
+                local msg = tostring(runErr or "")
+                if msg:find("Humanoid") 
+                or msg:find("HumanoidRootPart") 
+                or msg:find("Handle") 
+                or msg:find("Parent") then
+                    task.wait(0.5)
+                    okRun, runErr = tryRun()
+                end
+            end
+
+            if okRun then
+                fake.Disabled = false
+            else
+                warn("Runtime error in " .. info.Name .. ":", runErr)
+            end
+        end)
+    end
+
+    print("Asset loaded successfully:", assetId)
+end

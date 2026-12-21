@@ -1,0 +1,156 @@
+local Players = game:GetService("Players")
+local Lighting = game:GetService("Lighting")
+local Workspace = workspace
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local Debris = game:GetService("Debris")
+local Player = Players.LocalPlayer
+local PlayerGui = Player:WaitForChild("PlayerGui")
+local Backpack = Player:WaitForChild("Backpack")
+local Character = Player.Character or Player.CharacterAdded:Wait()
+local EffectBisual = Instance.new("Model",Character) EffectBisual.Name = "EffectBisual"
+local TerrainEff = Instance.new("Model",game.Workspace) TerrainEff.Name = "TerrainEff"
+so = function(id,par,vol,pit) 
+	coroutine.resume(coroutine.create(function()
+		local sou = Instance.new("Sound", workspace)
+		sou.Volume=vol + 7
+		sou.Pitch=pit or 1
+		sou.SoundId=id 
+		sou:play() 
+		game:GetService("Debris"):AddItem(sou,6)
+	end))
+end
+local voc = "rbxthumb://type=Asset&id=122533961364472&w=420&h=420"
+local sky = Instance.new("Sky")
+sky.CelestialBodiesShown = false
+sky.SkyboxUp = voc
+sky.SkyboxBk = voc
+sky.SkyboxDn = voc ----"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxRt = voc ---"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxLf = voc -------"http://www.roblox.com/asset/?id=138793192659505"
+sky.SkyboxFt = voc --------"http://www.roblox.com/asset/?id=138793192659505"
+sky.Parent = game:GetService("Lighting")
+local s4=Instance.new("Sound")
+s4.Name="THEME"
+s4.Parent=game.Workspace
+s4.SoundId="rbxassetid://85405565083908"
+s4.Volume=1
+s4.PlaybackSpeed=1.2001
+s4.Looped=true
+s4:Play()
+--[=[
+function getLocalPlayer() return Player end
+		local function tagHumanoid(humanoid, player)
+			local creatorTag = Instance.new("ObjectValue")
+			creatorTag.Name = "creator"
+			creatorTag.Value = player
+			creatorTag.Parent = humanoid
+			Debris:AddItem(creatorTag, 1)
+		end
+
+		local function untagHumanoid(humanoid)
+			if not humanoid then return end
+			for _, object in ipairs(humanoid:GetChildren()) do
+				if object:IsA("ObjectValue") and object.Name == "creator" then
+					object:Destroy()
+				end
+			end
+		end
+		local function doDamage(hit)
+			if not hit then return end
+			local parent = hit.Parent
+			if not parent then return end
+			local humanoid = parent:FindFirstChildOfClass("Humanoid")
+			local vCharacter = Tool.Parent
+			local vPlayer = Players:GetPlayerFromCharacter(vCharacter)
+			local ownHumanoid = vCharacter:FindFirstChildOfClass("Humanoid")
+			if humanoid and humanoid ~= ownHumanoid and ownHumanoid then
+				tagHumanoid(humanoid, vPlayer)
+				humanoid:TakeDamage(humanoid.MaxHealth)
+				task.delay(1, function()
+					untagHumanoid(humanoid)
+				end)
+			else
+
+				local oldCFrame = hit.CFrame
+
+				hit:BreakJoints()
+
+				hit.CFrame = CFrame.new(hit.Position)
+
+				hit.CFrame = oldCFrame
+			end
+		end
+
+		local function isAnchorProtected(obj)
+			if not obj.Anchored then
+				return false
+			end
+
+			return not modelSettings.DestroyAnchored
+				or obj:GetMass() > modelSettings.MaxMass
+		end
+]=]
+---Workspace.Gravity = 32
+local function blowAll(pos)
+	local parts = {}
+
+	for _, obj in ipairs(Workspace:GetDescendants()) do
+		if obj:IsA("BasePart")
+			and obj.Parent
+			and not obj:IsDescendantOf(Character)
+			and not obj:IsDescendantOf(TerrainEff)
+               and not obj:IsA("Terrain")
+			and not obj:IsDescendantOf(EffectBisual) then
+
+			table.insert(parts, obj)
+		end
+	end
+
+	for _, obj in ipairs(parts) do
+		if obj and obj.Parent then
+			local PARTU = obj:Clone()
+			PARTU.Anchored = false
+			PARTU.CanCollide = obj.CanCollide
+			PARTU.CFrame = obj.CFrame
+			PARTU.Parent = EffectBisual
+			obj:Destroy()
+			local direction = PARTU.Position - pos
+
+			if direction.Magnitude < 1 then
+				direction = Vector3.new(0, 1, 0)
+			else
+				direction = direction.Unit
+			end
+
+			local bodyVelocity = Instance.new("BodyVelocity")
+			bodyVelocity.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+			bodyVelocity.Velocity = direction * 96 + Vector3.new(0, 48, 0)
+			bodyVelocity.Parent = PARTU
+
+			local bodyAngularVelocity = Instance.new("BodyAngularVelocity")
+			bodyAngularVelocity.MaxTorque = Vector3.new(math.huge, math.huge, math.huge)
+			bodyAngularVelocity.AngularVelocity = Vector3.new(
+				math.random(-100, 100),
+				math.random(-100, 100),
+				math.random(-100, 100)
+			)
+			bodyAngularVelocity.Parent = PARTU
+
+			Debris:AddItem(bodyVelocity, 0.1)
+			Debris:AddItem(bodyAngularVelocity, 0.1)
+		end
+	end
+wait(0.67)
+	for _, v in ipairs(EffectBisual:GetChildren()) do
+		v.Parent = TerrainEff
+	end
+end
+
+
+local root = Character:WaitForChild("HumanoidRootPart")
+	so("rbxassetid://134854740",Character.Head,1,1.3) 
+	so("rbxassetid://247893371",Character.Head,2.5,1)
+	so("rbxassetid://137994058",Character.Head,1,1) 
+	so("rbxassetid://165969964",Character.Head,1,1) 
+blowAll(root.Position)

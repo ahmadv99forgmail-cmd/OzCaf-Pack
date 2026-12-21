@@ -1,0 +1,81 @@
+--//Made By 0zcaf A.K.A gavindrgb27\\--
+
+local p9=game:GetService("Players")
+local l2=game:GetService("Lighting")
+local w0=workspace
+local plr = p9.LocalPlayer
+local PlrName = plr.Name
+local char = plr.Character
+local PlrGui = plr:WaitForChild("PlayerGui")
+local Backpack = plr:WaitForChild("Backpack")
+local Debris = game:GetService("Debris")
+local MainAsset = game:GetObjects("rbxassetid://137653616442306")[1]
+Worship = MainAsset["Worship"]
+same = Worship["same"]
+local a = Worship
+a.Parent = Backpack
+local EffectBisual = Instance.new("Model",Character) EffectBisual.Name = "EffectBisual"
+local TerrainEff = Instance.new("Model",game.Workspace) TerrainEff.Name = "TerrainEff"
+local function ANCHORD6EIDY7777767SHV(part, velocity, angularVelocity, duration)
+	if not part or not part.Parent then return end
+   local PARTU = part:Clone() part:Destroy() PARTU.Parent = char:WaitForChild("EffectBisual") PARTU.Anchored = false
+	local bodyVelocity = Instance.new("BodyVelocity")
+	bodyVelocity.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+	bodyVelocity.Velocity = velocity
+	bodyVelocity.Parent = PARTU
+	local bodyAngularVelocity = Instance.new("BodyAngularVelocity")
+	bodyAngularVelocity.MaxTorque = Vector3.new(math.huge, math.huge, math.huge)
+	bodyAngularVelocity.AngularVelocity = angularVelocity
+	bodyAngularVelocity.Parent = PARTU
+	Debris:AddItem(bodyVelocity, duration or 0.1)
+	Debris:AddItem(bodyAngularVelocity, duration or 0.1)
+   wait(0.67)
+ --- EffectBisual.Parent = TerrainEff
+  for i,v in pairs(EffectBisual:GetChildren()) do
+      v.Parent = TerrainEff
+  end
+ ---  g=EffectBisual:Clone()
+ ---  g.Parent = Character
+end
+so = function(id,par,vol,pit) 
+	coroutine.resume(coroutine.create(function()
+		local sou = Instance.new("Sound", workspace)
+		sou.Volume=vol + 7
+		sou.Pitch=pit or 1
+		sou.SoundId=id 
+		sou:play() 
+		game:GetService("Debris"):AddItem(sou,6)
+	end))
+end
+on = false
+same.Parent.Activated:Connect(function()
+	if on == true then return end
+	on = true
+	local dad = same.Parent.Parent
+	dad.Humanoid:LoadAnimation(same.Parent.oof):Play()
+	game:GetService'Chat':Chat(dad.Head, ("PRAISE ALLAH "..tostring(math.random(2000)).." TIMES A DAY!!!! ALLAH AKBAR"), "Red")
+	wait'5'
+		local sad = Instance.new'Part'
+		sad.Position = dad.Head.Position + Vector3.new(math.random(15), math.random(15), math.random(15))
+		sad.Size = Vector3.new(1,1,1)
+		sad.CanCollide = false
+      sad.Transparency = 0.97
+		function blow(part, distance)		if not part or not part.Parent then return end
+					if distance <= 20 then
+						part:BreakJoints()
+						local direction = part.Position - dad.Head.Position
+						if direction.Magnitude > 0 then
+							direction = direction.Unit
+						else
+							direction = Vector3.zero
+						end
+	            	ANCHORD6EIDY7777767SHV(part, direction * 96 + Vector3.new(0, 48, 0), Vector3.new(70, 70, 70), 0.1)
+            	end
+       end
+    blow(sad, 20)
+	dad:BreakJoints()
+	so("rbxassetid://134854740",dad.Head,1,1.3) 
+	so("rbxassetid://247893371",dad.Head,2.5,1)
+	so("rbxassetid://137994058",dad.Head,1,1) 
+	so("rbxassetid://165969964",dad.Head,1,1) 
+end)
