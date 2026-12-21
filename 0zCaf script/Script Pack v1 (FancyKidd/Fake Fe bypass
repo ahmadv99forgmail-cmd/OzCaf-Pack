@@ -1,0 +1,1 @@
+game:GetObjects("rbxassetid://change to any require script id")[1].Parent = game.Players.LocalPlayer.PlayerGui
