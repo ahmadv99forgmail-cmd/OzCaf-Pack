@@ -1,0 +1,394 @@
+--[[
+Linear > Kecepatan konstan
+Sine > Halus/lembut
+Quad > Halus dan umum
+Quart > Lebih kuat
+Quint > Sangat kuat
+Exponential > Akselerasi/deselerasi ekstrem
+Circular > Gerakan melengkung halus
+Back > Sedikit mundur lalu maju / overshoot
+Bounce > Efek memantul
+Elastic > Efek pegas
+]]
+local Players = game:GetService("Players")
+local UIS = game:GetService("UserInputService")
+local player = Players.LocalPlayer
+local char = player.Character or player.CharacterAdded:Wait()
+local hrp = char:WaitForChild("HumanoidRootPart")
+player.CharacterAdded:Connect(function(newChar)
+    char = newChar
+    hrp = newChar:WaitForChild("HumanoidRootPart")
+end)
+local RunService = game:GetService("RunService")
+local rGaTP = "a3"
+local tweenInfo = TweenInfo.new(0.72, Enum.EasingStyle.Bounce, Enum.EasingDirection.Out)
+player.CharacterAdded:Connect(function(char) character = char hrp = char:WaitForChild("HumanoidRootPart") end)
+local gui = Instance.new("ScreenGui")
+gui.ResetOnSpawn = false
+gui.Parent = gethui()
+local main = Instance.new("Frame", gui)
+main.Size = UDim2.fromOffset(300, 360)
+main.Position = UDim2.fromScale(0.35, 0.25)
+main.BackgroundColor3 = Color3.fromRGB(25,25,25)
+main.BorderSizePixel = 0
+main.Active = true
+main.Draggable = true
+local corner = Instance.new("UICorner", main)
+corner.CornerRadius = UDim.new(0, 12)
+local title = Instance.new("TextLabel", main)
+title.Size = UDim2.fromOffset(300, 40)
+title.Text = "TELEPORT GUI"
+title.TextColor3 = Color3.new(1,1,1)
+title.BackgroundTransparency = 1
+title.Font = Enum.Font.GothamBold
+title.TextSize = 16
+local addBtn = Instance.new("TextButton", main)
+addBtn.Position = UDim2.fromOffset(10, 50)
+addBtn.Size = UDim2.fromOffset(280, 35)
+addBtn.Text = "+ Add Destination"
+addBtn.Font = Enum.Font.Gotham
+addBtn.TextSize = 14
+addBtn.TextColor3 = Color3.new(1,1,1)
+addBtn.BackgroundColor3 = Color3.fromRGB(45,45,45)
+Instance.new("UICorner", addBtn)
+local toggleBtn = Instance.new("TextButton", main)
+toggleBtn.Position = UDim2.fromOffset(10, 310)
+toggleBtn.Size = UDim2.fromOffset(280, 35)
+toggleBtn.Text = "Teleport Mode: Instant"
+toggleBtn.Font = Enum.Font.GothamBold
+toggleBtn.TextSize = 14
+toggleBtn.TextColor3 = Color3.new(1,1,1)
+toggleBtn.BackgroundColor3 = Color3.fromRGB(70,70,70)
+Instance.new("UICorner", toggleBtn)
+local list = Instance.new("ScrollingFrame", main)
+list.Position = UDim2.fromOffset(10, 95)
+list.Size = UDim2.fromOffset(280, 250)
+list.CanvasSize = UDim2.new(0,0,0,0)
+list.ScrollBarImageTransparency = 0.5
+list.BackgroundTransparency = 1
+toggleBtn.ZIndex = 10
+list.ZIndex = 1
+local layout = Instance.new("UIListLayout", list)
+layout.Padding = UDim.new(0,8)
+local destinations = {}
+local function refreshCanvas()
+	list.CanvasSize = UDim2.fromOffset(0, layout.AbsoluteContentSize.Y + 10)
+end
+layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(refreshCanvas)
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local function cr()
+    seat = Instance.new("Seat")
+    seat.Name = "Part"
+    seat.Size = Vector3.new(2, 0.5, 2)
+    seat.Position = player.Character["HumanoidRootPart"].Position + Vector3.new(0,-9,0)
+    seat.Color = Color3.fromRGB(218, 0, 0)
+    seat.Material = Enum.Material.Plastic
+    seat.Anchored = false
+    seat.CanCollide = true
+    seat.Parent = workspace
+    return seat
+end
+
+local function bypasszzTP(part, targetPos, duration, lockY)
+    TweenService = game:GetService("TweenService")
+    if not part or not part:IsA("BasePart") then return end
+    local currentPos = part.Position
+    local x = targetPos.X
+    local y = lockY and currentPos.Y or targetPos.Y
+    local z = targetPos.Z
+    local goal = {CFrame = CFrame.new(x, y, z)}
+    local tweenInfo = TweenInfo.new(duration, Enum.EasingStyle.Linear, Enum.EasingDirection.In)
+    local tween = TweenService:Create(part, tweenInfo, goal)
+    tween:Play()
+    return tween
+end
+
+local function walkTo(pos, speed)
+    local character = player.Character or player.CharacterAdded:Wait()
+    local humanoid = character:WaitForChild("Humanoid")
+    local root = character:WaitForChild("HumanoidRootPart")
+    humanoid.WalkSpeed = speed
+    local target = Vector3.new(pos.X,root.Position.Y,pos.Z)
+    humanoid:MoveTo(target)
+    local finished = humanoid.MoveToFinished:Wait()
+    return finished
+end
+
+local Noclip = nil
+local Clip = nil
+function noclip()
+	Clip = false
+	local function Nocl()
+		if Clip == false and game.Players.LocalPlayer.Character ~= nil then
+			for _,v in pairs(game.Players.LocalPlayer.Character:GetDescendants()) do
+				if v:IsA('BasePart') and v.CanCollide and v.Name ~= floatName then
+					v.CanCollide = false
+				end
+			end
+		end
+		wait(0.21) -- basic optimization
+	end
+	Noclip = game:GetService('RunService').Stepped:Connect(Nocl)
+end
+function clip()
+	if Noclip then Noclip:Disconnect() end
+	Clip = true
+end
+function sh()
+        local animateScript = char:FindFirstChild("Animate")
+        if animateScript then
+            animateScript.Enabled = false
+        end
+        
+        local humanoid = char:FindFirstChildOfClass("Humanoid")
+        if humanoid then
+            local animator = humanoid:FindFirstChildOfClass("Animator")
+            if animator then
+                for _, track in ipairs(animator:GetPlayingAnimationTracks()) do
+                    track:Stop()
+                end
+            end
+        end
+end
+
+function hs()
+        local animateScript = char:FindFirstChild("Animate")
+        if animateScript then
+            animateScript.Enabled = true
+        end
+end
+floating = false
+local beganListener: RBXScriptConnection
+local endListener: RBXScriptConnection
+local floatingFunc: RBXScriptConnection
+local UserInputService = game:GetService("UserInputService")
+
+function float()
+	local pchar = player.Character
+	floatName = "FloatingY7"
+	floating = true
+	if pchar and not pchar:FindFirstChild(floatName) then
+		task.spawn(function()
+			local floatPoint = -3.1
+			local floatPart = Instance.new('Part')
+			floatPart.Name = floatName
+			floatPart.Parent = pchar
+			floatPart.Transparency = 1
+			floatPart.Size = Vector3.new(2, 0.2, 1.5)
+			floatPart.Anchored = true
+			beganListener = UserInputService.InputBegan:Connect(function(key, processed)
+				if processed then return end
+				if key.KeyCode == Enum.KeyCode.Q then
+					floatPoint -= 0.5
+				end
+				if key.KeyCode == Enum.KeyCode.E then
+					floatPoint += 1.5
+				end
+			end)
+			endListener = UserInputService.InputEnded:Connect(function(key, processed)
+				if processed then return end
+				if key.KeyCode == Enum.KeyCode.Q then
+					floatPoint += 0.5
+				end
+				if key.KeyCode == Enum.KeyCode.E then
+					floatPoint -= 1.5
+				end
+			end)
+			floatDied = speaker.Character:FindFirstChildOfClass('Humanoid').Died:Connect(function()
+				floatingFunc:Disconnect()
+				floatPart:Destroy()
+				floatDied:Disconnect()
+				beganListener:Disconnect()
+				endListener:Disconnect()
+				floatName = nil
+			end)
+			local function floatPadLoop()
+				if pchar:FindFirstChild(floatName) and getRoot(pchar) then
+					floatPart.CFrame = getRoot(pchar).CFrame * CFrame.new(0, floatPoint, 0)
+				else
+					floatingFunc:Disconnect()
+					floatPart:Destroy()
+					floatDied:Disconnect()
+					beganListener:Disconnect()
+					endListener:Disconnect()
+					floatName = nil
+				end
+			end			
+			floatingFunc = RunService.PreAnimation:Connect(floatPadLoop)
+		end)
+	end
+end
+function HhHHHhHHshkKontol()
+       local real = hrp.Position
+       hrp.CFrame = CFrame.new(real + Vector3.new(0,9,0))
+      end
+function unfloat()
+	floating = false
+	local pchar = speaker.Character
+	if pchar:FindFirstChild(floatName) then
+		pchar:FindFirstChild(floatName):Destroy()
+	end
+	if floatDied then
+		floatingFunc:Disconnect()
+		floatDied:Disconnect()
+		beganListener:Disconnect()
+		endListener:Disconnect()
+		floatName = nil
+	end
+end
+
+local function st(pose)
+    local character = player.Character or player.CharacterAdded:Wait()
+    local humanoid = character:WaitForChild("Humanoid")
+	if rGaTP == "a2" then
+		local tween = game:GetService("TweenService"):Create(hrp, tweenInfo, {CFrame = CFrame.new(pose + Vector3.new(0,3,0))})
+		tween:Play()
+   elseif rGaTP == "a1" then
+    seat = cr()
+    seat.CFrame = character:GetPivot() * CFrame.new(0, -2.5, 0)
+    weld = Instance.new("WeldConstraint")
+    weld.Name = "yea"
+    weld.Part0 = hrp
+    weld.Part1 = seat
+    weld.Parent = seat
+    humanoid.Sit = true
+    hrp.CFrame = CFrame.new(pose + Vector3.new(0,3,0))
+    task.wait(0.5)
+    if humanoid and humanoid.Parent then
+        humanoid.Sit = false
+        humanoid:ChangeState(Enum.HumanoidStateType.GettingUp)
+    end
+    seat:Destroy()
+    elseif rGaTP == "a3" then
+       hrp.CFrame = CFrame.new(pose + Vector3.new(0,3,0))
+    elseif rGaTP == "aa4" then
+      HhHHHhHHshkKontol()
+       task.wait(0.03)
+       bypasszzTP(character.HumanoidRootPart, pose, 5, false)
+    elseif rGaTP == "a4" then
+       bypasszzTP(character.HumanoidRootPart, pose, 2, false)
+ 	elseif rGaTP == "a5" then
+	 	local tween = game:GetService("TweenService"):Create(hrp, TweenInfo.new(3.8, Enum.EasingStyle.Circular, Enum.EasingDirection.InOut), {CFrame = CFrame.new(pose + Vector3.new(0,1,0))})
+ 		tween:Play()
+     elseif rGaTP == "a6" then
+         local currentWalk = humanoid.WalkSpeed
+         float() noclip() sh()
+         local finished = walkTo(pose, 50)
+         if finished then
+             humanoid.WalkSpeed = 0
+             wait(1.2)
+             clip() hs() unfloat()
+             humanoid.WalkSpeed = currentWalk
+             wait(3)
+         end
+     end
+
+end
+
+
+
+local function createDestination(name, position)
+	local frame = Instance.new("Frame", list)
+	frame.Size = UDim2.fromOffset(280, 110)
+	frame.BackgroundColor3 = Color3.fromRGB(35,35,35)
+	frame.BorderSizePixel = 0
+	Instance.new("UICorner", frame)
+	local nameBox = Instance.new("TextBox", frame)
+	nameBox.Text = name
+	nameBox.PlaceholderText = "Destination Name"
+	nameBox.Size = UDim2.fromOffset(260, 25)
+	nameBox.Position = UDim2.fromOffset(10, 5)
+	nameBox.BackgroundColor3 = Color3.fromRGB(45,45,45)
+	nameBox.TextColor3 = Color3.new(1,1,1)
+	nameBox.Font = Enum.Font.Gotham
+	nameBox.TextSize = 13
+	Instance.new("UICorner", nameBox)
+	local posBox = Instance.new("TextBox", frame)
+	posBox.Text = tostring(position)
+	posBox.Size = UDim2.fromOffset(260, 25)
+	posBox.Position = UDim2.fromOffset(10, 35)
+	posBox.BackgroundColor3 = Color3.fromRGB(45,45,45)
+	posBox.TextColor3 = Color3.new(1,1,1)
+	posBox.Font = Enum.Font.Code
+	posBox.TextSize = 12
+	Instance.new("UICorner", posBox)
+	local tpBtn = Instance.new("TextButton", frame)
+	tpBtn.Text = "TP"
+	tpBtn.Size = UDim2.fromOffset(55, 30)
+	tpBtn.Position = UDim2.fromOffset(10, 70)
+	tpBtn.BackgroundColor3 = Color3.fromRGB(0,170,255)
+	tpBtn.TextColor3 = Color3.new(1,1,1)
+	Instance.new("UICorner", tpBtn)
+	local runBtn = Instance.new("TextButton", frame)
+	runBtn.Text = "SAVENP"
+	runBtn.Size = UDim2.fromOffset(55, 30)
+	runBtn.Position = UDim2.fromOffset(70, 70)
+	runBtn.BackgroundColor3 = Color3.fromRGB(0,200,100)
+	runBtn.TextColor3 = Color3.new(1,1,1)
+	Instance.new("UICorner", runBtn)
+	local copyBtn = Instance.new("TextButton", frame)
+	copyBtn.Text = "COPY"
+	copyBtn.Size = UDim2.fromOffset(55, 30)
+	copyBtn.Position = UDim2.fromOffset(130, 70)
+	copyBtn.BackgroundColor3 = Color3.fromRGB(170,170,0)
+	copyBtn.TextColor3 = Color3.new(1,1,1)
+	Instance.new("UICorner", copyBtn)
+	local delBtn = Instance.new("TextButton", frame)
+	delBtn.Text = "X"
+	delBtn.Size = UDim2.fromOffset(55, 30)
+	delBtn.Position = UDim2.fromOffset(195, 70)
+	delBtn.BackgroundColor3 = Color3.fromRGB(255,80,80)
+	delBtn.TextColor3 = Color3.new(1,1,1)
+	Instance.new("UICorner", delBtn)
+	tpBtn.MouseButton1Click:Connect(function()
+		st(position)
+	end)
+	runBtn.MouseButton1Click:Connect(function()
+		if hrp then
+			position = hrp.Position
+			posBox.Text = tostring(position)
+		end
+	end)
+	copyBtn.MouseButton1Click:Connect(function()
+		if setclipboard then
+			setclipboard(posBox.Text)
+		end
+	end)
+
+	delBtn.MouseButton1Click:Connect(function()
+		frame:Destroy()
+	end)
+end
+
+local count = 0
+addBtn.MouseButton1Click:Connect(function()
+	count += 1
+	createDestination("Destination "..count, hrp.Position)
+end)
+
+local modes = {"a1", "a2", "a3", "a4", "a5", "a6", "aa4"}
+local modeIndex = 1
+
+toggleBtn.MouseButton1Click:Connect(function()
+    modeIndex += 1
+    if modeIndex > #modes then
+        modeIndex = 1
+    end
+    rGaTP = modes[modeIndex]
+    if rGaTP == "a1" then
+        toggleBtn.Text = "Teleport Mode: Safe Instant"
+    elseif rGaTP == "a2" then
+        toggleBtn.Text = "Teleport Mode: Tween"
+    elseif rGaTP == "a4" then
+        toggleBtn.Text = "Teleport Mode: Linear"
+    elseif rGaTP == "aa4" then
+        toggleBtn.Text = "Teleport Mode: Slow Linear"
+    elseif rGaTP == "a6" then
+        toggleBtn.Text = "Teleport Mode: walkTo"
+    elseif rGaTP == "a5" then
+        toggleBtn.Text = "Teleport Mode: Slow Tween"
+    elseif rGaTP == "a3" then
+        toggleBtn.Text = "Teleport Mode: Instant"
+    end
+end)
